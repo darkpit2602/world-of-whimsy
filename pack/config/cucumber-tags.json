@@ -1,0 +1,20 @@
+{
+  "__comment": "Instructions: https://blakesmods.com/docs/cucumber/tags-config",
+  "c:ingots/constantan": "null",
+  "c:gems/sapphire": "null",
+  "c:ingots/electrum": "oritech:electrum_ingot",
+  "c:silicon": "ae2:silicon",
+  "c:gems/apatite": "null",
+  "c:ingots/silver": "null",
+  "c:dusts/saltpeter": "null",
+  "c:ingots/platinum": "oritech:platinum_ingot",
+  "c:ingots/graphite": "bigreactors:graphite_ingot",
+  "c:ingots/aluminum": "null",
+  "c:ingots/iridium": "null",
+  "c:ingots/invar": "null",
+  "c:gems/ruby": "null",
+  "c:dusts/niter": "null",
+  "c:rubbers": "null",
+  "c:gems/peridot": "null",
+  "c:ingots/nickel": "oritech:nickel_ingot"
+}

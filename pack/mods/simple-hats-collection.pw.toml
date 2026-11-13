@@ -1,0 +1,13 @@
+name = "Simple Hats Collection"
+filename = "simplehatscollection-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DTu5bnpl/versions/4VPe43SG/simplehatscollection-neoforge-1.21.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "c4b16d1d2e5c1095fec29d37a71772f2c29fce029a405a79dc6d75528fdee90ae93d2ecd1176862f16c23fcef853b24ad99ac858c6a7c9b8193438d5a3540784"
+
+[update]
+[update.modrinth]
+mod-id = "DTu5bnpl"
+version = "4VPe43SG"

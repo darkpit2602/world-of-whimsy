@@ -1,0 +1,343 @@
+{
+	"chapter.13478842DD48FE0D.chapter_subtitle": [
+		"Storage, logistics and autocrafting"
+	]
+	"chapter.13478842DD48FE0D.title": "Applied Energistics 2"
+	"chapter_group.20A3BF10FF493301.title": "Tech"
+	"quest.105AAE61B22C9006.quest_desc": [
+		"Inscribe a Singularity between the Calculation and Engineering presses."
+	]
+	"quest.105AAE61B22C9006.title": "Accumulation Press"
+	"quest.10723283C0F978F3.quest_desc": [
+		"Annihilation planes break blocks and pick up items; Formation planes place blocks or drop items."
+	]
+	"quest.10723283C0F978F3.title": "Planes"
+	"quest.10FBBF0C8269B38B.quest_desc": [
+		"A storage cell with a built-in terminal and battery. A backpack that searches itself."
+	]
+	"quest.10FBBF0C8269B38B.title": "Portable Cell"
+	"quest.11937D37086C196B.quest_desc": [
+		"Blank cards that become upgrades. Basic for simple devices, Advanced for the fancy ones."
+	]
+	"quest.11937D37086C196B.title": "Upgrade Cards"
+	"quest.11BC5E9CA695EA71.quest_desc": [
+		"Water isn't hot enough for this one. Toss Sky Stone, iron and Charged Certus into lava together to forge Sky Steel."
+	]
+	"quest.11BC5E9CA695EA71.title": "Sky Steel"
+	"quest.11D52374089F6B17.title": "Bigger Pockets"
+	"quest.11E1084061FB9A1C.quest_desc": [
+		"Your whole network in your pocket. Link it in the access point and recharge it in a Charger."
+	]
+	"quest.11E1084061FB9A1C.title": "Wireless Crafting Terminal"
+	"quest.11F3D4B08EE73C8A.quest_desc": [
+		"Keeps a stock of items available to pipes and machines, and lets other mods push items in."
+	]
+	"quest.11F3D4B08EE73C8A.title": "ME Interface"
+	"quest.1299B0E1C01FE451.quest_desc": [
+		"Show a live count of one item on a wall; the conversion monitor also lets you grab or dump it by clicking."
+	]
+	"quest.1299B0E1C01FE451.title": "Storage Monitors"
+	"quest.1325EFF17946EA20.quest_desc": [
+		"Energy cells buffer AE for big networks. The dense version is also needed for wireless terminals."
+	]
+	"quest.1325EFF17946EA20.title": "Energy Storage"
+	"quest.133347913B877C3C.quest_desc": [
+		"1k: browse your network, take and store items, auto-pickup."
+	]
+	"quest.133347913B877C3C.title": "Suit Up"
+	"quest.1365F29121BCEDB5.quest_desc": [
+		"Larger crafting storage handles longer recipe chains."
+	]
+	"quest.1365F29121BCEDB5.title": "Bigger Plans"
+	"quest.1387FD9C9EFF69F4.quest_desc": [
+		"Holds patterns and sends ingredients to whatever it touches - an assembler or any machine."
+	]
+	"quest.1387FD9C9EFF69F4.title": "Pattern Provider"
+	"quest.14106FB1BEC8739A.quest_desc": [
+		"Put a storage component in the condenser and feed it a lot of cobblestone. Needed for Quantum Bridges and MEGA's Accumulation Press."
+	]
+	"quest.14106FB1BEC8739A.title": "Singularity"
+	"quest.1452FF6E9858788B.quest_desc": [
+		"Budding certus grows new crystals like amethyst. Never break a Flawless one - it can't be moved with a pickaxe and only degrades."
+	]
+	"quest.1452FF6E9858788B.title": "Budding Certus"
+	"quest.146DB3C9CAC22CF9.quest_desc": [
+		"Request something from the terminal and watch it craft itself. That moment is the heart of AE2."
+	]
+	"quest.146DB3C9CAC22CF9.title": "Hands Free"
+	"quest.14BA52D0E157FBE0.quest_desc": [
+		"A single-cell, all-in-one storage block. A taste of ME before building a full network."
+	]
+	"quest.14BA52D0E157FBE0.title": "ME Chest"
+	"quest.150A9C2793FFF6F9.quest_desc": [
+		"Keeps every chunk of the network loaded. Great for remote bases."
+	]
+	"quest.150A9C2793FFF6F9.title": "Spatial Anchor"
+	"quest.1516A47FD96C4078.quest_desc": [
+		"The guide's recommended starter cell: a good balance of bytes and item types."
+	]
+	"quest.1516A47FD96C4078.title": "4k Storage Cell"
+	"quest.152ACC6EEA0D9459.quest_desc": [
+		"Edit every pattern in every provider from one screen."
+	]
+	"quest.152ACC6EEA0D9459.title": "Pattern Access Terminal"
+	"quest.15479F2086E0E9A1.quest_desc": [
+		"Make a 256k storage cell, the largest cell AE2 makes on its own. Equal Distribution and Void Cards help big cells hold many different items without overflowing."
+	]
+	"quest.15479F2086E0E9A1.quest_subtitle": "The biggest AE2 cell"
+	"quest.15479F2086E0E9A1.title": "256k Storage"
+	"quest.154DA974AACEA9CE.quest_desc": [
+		"These cores put items into and pull items out of the network. Terminals, interfaces and buses all use them."
+	]
+	"quest.154DA974AACEA9CE.title": "Formation & Annihilation"
+	"quest.1572E25FA791885A.quest_desc": [
+		"Fuzzy ignores damage, Inverter flips whitelists, Overflow Destruction deletes farm excess, Equal Distribution spreads items across cells."
+	]
+	"quest.1572E25FA791885A.title": "Filtering Tricks"
+	"quest.16103FCDBAB5D935.quest_desc": [
+		"Two 3×3 rings with a link in the middle connect networks across any distance or dimension."
+	]
+	"quest.16103FCDBAB5D935.title": "Quantum Network Bridge"
+	"quest.16965EAB92D3E236.quest_desc": [
+		"Upgrade diamond tools with fluix using the smithing template."
+	]
+	"quest.16965EAB92D3E236.title": "Fluix Tools"
+	"quest.16A20E68B5DD6CC6.quest_desc": [
+		"Smart cables light up to show channel use. Dense cable carries 32 channels - the trunk lines of your network."
+	]
+	"quest.16A20E68B5DD6CC6.title": "Smart & Dense Cable"
+	"quest.16A9493BD431D669.quest_desc": [
+		"Acceleration Cards make devices work faster; Capacity Cards add filter slots."
+	]
+	"quest.16A9493BD431D669.title": "Speed & Capacity"
+	"quest.16DE748C94A370A7.quest_desc": [
+		"Your window into the network. Place it on a cable and search everything you own."
+	]
+	"quest.16DE748C94A370A7.title": "ME Terminal"
+	"quest.1733BB1D8B71CCF2.quest_desc": [
+		"A pair of P2P tunnels carries 32 channels through one cable. Link the pair with a Memory Card."
+	]
+	"quest.1733BB1D8B71CCF2.title": "P2P Tunnels"
+	"quest.17BE7D7B0D776FF6.quest_desc": [
+		"Anchors stop unwanted connections, facades hide cables behind blocks, and the Color Applicator repaints cables in place."
+	]
+	"quest.17BE7D7B0D776FF6.title": "Cable Tidying"
+	"quest.17C06901D179B075.quest_desc": [
+		"Certus dust plus glass. Used in Energy Acceptors, cell housings and Growth Accelerators."
+	]
+	"quest.17C06901D179B075.title": "Quartz Glass"
+	"quest.189FD5567B7FADD2.quest_desc": [
+		"Drive, terminal, energy acceptor and cells on one powered cable. You have searchable storage!"
+	]
+	"quest.189FD5567B7FADD2.title": "It's Alive!"
+	"quest.18A0516DB3329325.quest_desc": [
+		"Encode recipes onto blank patterns. Crafting patterns cover the grid; processing patterns cover machines."
+	]
+	"quest.18A0516DB3329325.title": "Patterns"
+	"quest.18A2E241A3DD798A.quest_desc": [
+		"Empties or fills storage cells in bulk - perfect for upgrading old cells."
+	]
+	"quest.18A2E241A3DD798A.title": "ME IO Port"
+	"quest.18D6F5D8218F6F2C.quest_desc": [
+		"Drop Charged Certus, Redstone and Nether Quartz into water together. The result is Fluix - the lifeblood of every ME network."
+	]
+	"quest.18D6F5D8218F6F2C.title": "Fluix Crystal"
+	"quest.18DC0462D5357580.quest_desc": [
+		"AE2 turns your chests into a searchable digital network. Hover any AE2 item and hold the guide key (G by default) to open its in-game guide page."
+	]
+	"quest.18DC0462D5357580.quest_subtitle": "Matter. Energy. Order."
+	"quest.18DC0462D5357580.title": "Applied Energistics 2"
+	"quest.1911D729A8504EBC.quest_desc": [
+		"A wrench with a pocket. Shift-click any network part to see channel and power diagnostics."
+	]
+	"quest.1911D729A8504EBC.title": "Network Tool"
+	"quest.1959715BAC180829.quest_desc": [
+		"Placed next to budding certus, an accelerator makes crystals grow dramatically faster. Build a few - this is your quartz farm."
+	]
+	"quest.1959715BAC180829.title": "Growth Accelerator"
+	"quest.19F9A751722585C5.quest_desc": [
+		"Each co-processor lets a CPU push one more pattern at once; the monitor shows what it's making."
+	]
+	"quest.19F9A751722585C5.title": "Co-Processing"
+	"quest.1A01B401D4DB437D.quest_desc": [
+		"Carries power between AE2 devices without channels, and is needed for glass cable."
+	]
+	"quest.1A01B401D4DB437D.title": "Quartz Fiber"
+	"quest.1A3AA0B3CAA3BAF3.quest_desc": [
+		"Lets export buses and interfaces request crafts when items run out."
+	]
+	"quest.1A3AA0B3CAA3BAF3.title": "Crafting Card"
+	"quest.1A43C53697B2961E.quest_desc": [
+		"A storage component inside an Item Cell Housing. Components upgrade 1k → 4k → 16k → 64k → 256k."
+	]
+	"quest.1A43C53697B2961E.title": "Your First Storage Cell"
+	"quest.1B25F421ADF83157.quest_desc": [
+		"Turns any container - chests, Sophisticated Storage, a Mekanism bin - into part of your network."
+	]
+	"quest.1B25F421ADF83157.title": "Storage Bus"
+	"quest.1B99A957FBE330F1.quest_desc": [
+		"256k: your network in every dimension."
+	]
+	"quest.1B99A957FBE330F1.title": "Everywhere at Once"
+	"quest.1BB5F07E59242D9F.quest_desc": [
+		"Iron, copper and a piston. The Inscriber presses materials into circuits using the presses from the cube."
+	]
+	"quest.1BB5F07E59242D9F.title": "The Inscriber"
+	"quest.1C2920437A3014A3.quest_desc": [
+		"Vibrant glass glows; Charged Quartz Fixtures are tiny torches. Pretty bases matter in a forever pack."
+	]
+	"quest.1C2920437A3014A3.title": "Decorative Quartz"
+	"quest.1C3BFACDCC33C4AF.quest_desc": [
+		"Put an assembler next to a provider and crafting patterns craft themselves."
+	]
+	"quest.1C3BFACDCC33C4AF.title": "Molecular Assembler"
+	"quest.1C56BCBFAE7708F5.quest_desc": [
+		"Converts FE from other mods into AE. Works as a full block or a flat cable part (swap in a crafting grid)."
+	]
+	"quest.1C56BCBFAE7708F5.title": "Energy Acceptor"
+	"quest.1CF036AD2D12D3AF.quest_desc": [
+		"A multiblock that plans and tracks crafting jobs. Every request needs a free CPU."
+	]
+	"quest.1CF036AD2D12D3AF.title": "Crafting CPU"
+	"quest.1CF6785D68516B40.quest_desc": [
+		"Past 8 devices you need a Controller. Each face sends out 32 channels. Learning how channels route is the core puzzle of AE2."
+	]
+	"quest.1CF6785D68516B40.quest_subtitle": "ME Controller"
+	"quest.1CF6785D68516B40.title": "Overcoming Limits"
+	"quest.1D32F3406BC6439D.quest_desc": [
+		"The backbone of nearly every MEGA device."
+	]
+	"quest.1D32F3406BC6439D.title": "Accumulation Processor"
+	"quest.1D997D025B413B8E.quest_desc": [
+		"16k: request autocrafting jobs from anywhere."
+	]
+	"quest.1D997D025B413B8E.title": "Remote Requests"
+	"quest.1DD24FDE084438BF.quest_desc": [
+		"4k: a crafting grid that pulls from your network."
+	]
+	"quest.1DD24FDE084438BF.title": "Crafting on the Go"
+	"quest.1E1168620223C708.quest_desc": [
+		"At the heart of every meteorite sits a Mysterious Cube. Breaking it gives all four Inscriber presses. They're reusable, and the Inscriber can copy them with an iron block."
+	]
+	"quest.1E1168620223C708.title": "The Mysterious Cube"
+	"quest.1E4EDAB09B59A301.quest_desc": [
+		"Your first storage cells are filling up. Build a 16k storage cell: four times the space of a 4k."
+	]
+	"quest.1E4EDAB09B59A301.quest_subtitle": "Room to grow"
+	"quest.1E4EDAB09B59A301.title": "16k Storage"
+	"quest.1E7BF0B774490B27.quest_desc": [
+		"Crushes junk into Matter Balls and, given enough storage, Singularities."
+	]
+	"quest.1E7BF0B774490B27.title": "Matter Condenser"
+	"quest.1EBFEE507AD39025.quest_desc": [
+		"The Export Bus pushes items into a machine; the Import Bus pulls results back out. Try it on a furnace first."
+	]
+	"quest.1EBFEE507AD39025.title": "Import & Export"
+	"quest.1F052EDB5FB937BE.quest_desc": [
+		"Make a 64k storage cell. Big cells are the heart of a big storage system."
+	]
+	"quest.1F052EDB5FB937BE.quest_subtitle": "Bigger and better"
+	"quest.1F052EDB5FB937BE.title": "64k Storage"
+	"quest.20583F415FCE15A2.quest_desc": [
+		"Harvest fully grown certus clusters for crystals; unfinished buds drop dust. Both are everywhere in AE2 recipes."
+	]
+	"quest.20583F415FCE15A2.title": "Certus Quartz"
+	"quest.2559BD721DF941BF.quest_desc": [
+		"64k: crafting alerts, whole-dimension range, slow recharge near Wireless Access Points."
+	]
+	"quest.2559BD721DF941BF.title": "Long Range"
+	"quest.25FE431F55802D4D.quest_desc": [
+		"AE2 has a few odd tools: a zappy staff, a block heater/cooler and a gun that fires matter balls."
+	]
+	"quest.25FE431F55802D4D.title": "The... Weapons?"
+	"quest.2734755DE7F3D167.quest_desc": [
+		"The wrench rotates and dismantles AE2 machines; the cutting knife works with the Name Press."
+	]
+	"quest.2734755DE7F3D167.title": "Quartz Tools"
+	"quest.3773660D7582C43A.quest_desc": [
+		"A terminal with a crafting grid that pulls ingredients straight from storage."
+	]
+	"quest.3773660D7582C43A.title": "Crafting Terminal"
+	"quest.3B1A9F2E1D5F18B9.quest_desc": [
+		"Cables link everything together and carry up to 8 channels each. Dye them to keep networks separate."
+	]
+	"quest.3B1A9F2E1D5F18B9.title": "Glass Cable"
+	"quest.3B95A65309371679.quest_desc": [
+		"Logic (gold), Calculation (certus) and Engineering (diamond). Press the circuit, then combine it with redstone and printed silicon."
+	]
+	"quest.3B95A65309371679.title": "Processors"
+	"quest.4000F2D1083831DE.quest_desc": [
+		"Charge a vanilla compass and it points at the nearest Mysterious Cube."
+	]
+	"quest.4000F2D1083831DE.title": "Meteorite Compass"
+	"quest.40985E8E0310B4E4.quest_desc": [
+		"Optional: build an inscriber line so processors make themselves. The AE2 guide's 'Processor Automation' page has a compact design."
+	]
+	"quest.40985E8E0310B4E4.title": "Automate Processors"
+	"quest.421507986A96959E.quest_desc": [
+		"An ender pearl coated in fluix. Needed for wireless receivers and quantum links."
+	]
+	"quest.421507986A96959E.title": "Fluix Pearl"
+	"quest.449E058D7BAD17FD.quest_desc": [
+		"Partition cells to accept only certain items, and install upgrade cards into them."
+	]
+	"quest.449E058D7BAD17FD.title": "Cell Workbench"
+	"quest.500BE1121574E2E9.quest_desc": [
+		"Meteorites leave big craters of dark Sky Stone. Mine into one and bring back some Sky Stone - you'll need it for Controllers and MEGA alloys later."
+	]
+	"quest.500BE1121574E2E9.quest_subtitle": "Find a meteorite crater"
+	"quest.500BE1121574E2E9.title": "Fallen Star"
+	"quest.5A38B63B2AFAF61C.quest_desc": [
+		"Smelt certus dust into Silicon, then press it with the Silicon Press. Every processor needs one."
+	]
+	"quest.5A38B63B2AFAF61C.title": "Printed Silicon"
+	"quest.5AE52D395B30A81C.quest_desc": [
+		"Broadcasts your network to wireless terminals in range. Wireless Boosters extend that range."
+	]
+	"quest.5AE52D395B30A81C.title": "Wireless Access Point"
+	"quest.5B4E742C63C95A18.quest_desc": [
+		"Holds up to 10 storage cells. This is where your items actually live."
+	]
+	"quest.5B4E742C63C95A18.title": "ME Drive"
+	"quest.5BE880F79D4A8BE6.quest_desc": [
+		"Pylons frame a space; the IO port captures everything inside onto a spatial cell - even flawless budding certus."
+	]
+	"quest.5BE880F79D4A8BE6.title": "Spatial IO"
+	"quest.5D752EF3BBAF2BC4.quest_desc": [
+		"MEGA components need their own MEGA housing - and pack far more into each drive slot."
+	]
+	"quest.5D752EF3BBAF2BC4.quest_subtitle": "One million bytes"
+	"quest.5D752EF3BBAF2BC4.title": "You've Gone MEGA"
+	"quest.5F6E6245254932C6.quest_desc": [
+		"Iron and copper make a Charger. Power it with a Wooden Crank by hand, or pipe in FE from Mekanism, Oritech or Create's Alternator."
+	]
+	"quest.5F6E6245254932C6.title": "The Charger"
+	"quest.630BF479615A556B.quest_desc": [
+		"Same components, different housing - now your network stores fluids too."
+	]
+	"quest.630BF479615A556B.title": "Fluid Storage"
+	"quest.6520E450655EFB7E.quest_desc": [
+		"Level emitters output redstone when stock crosses a threshold. Redstone Cards and Toggle Buses let that signal switch parts of the network."
+	]
+	"quest.6520E450655EFB7E.title": "Redstone Control"
+	"quest.659E69EC0F58B65E.quest_desc": [
+		"Charge certus crystals in the Charger. They're the key ingredient for Fluix and for repairing budding blocks."
+	]
+	"quest.659E69EC0F58B65E.title": "Charged Certus"
+	"quest.6844AC26B7C446E1.quest_desc": [
+		"Right-click a P2P with an energy cable, chest, bucket or redstone to retune it. One cable, many jobs."
+	]
+	"quest.6844AC26B7C446E1.title": "Tunnel Vision"
+	"quest.6E4A7A913F15B457.quest_desc": [
+		"The Vibration Chamber burns fuel; the Crystal Resonance Generator makes a little power for free. Either can run a small network."
+	]
+	"quest.6E4A7A913F15B457.title": "Off-Grid Power"
+	"quest.74F0FF751A124B94.quest_desc": [
+		"A wearable wireless terminal. Wear the full set to browse your network from anywhere in range - pickups go straight into storage. It runs on its own battery: charge it in a Charger or any item charger."
+	]
+	"quest.74F0FF751A124B94.title": "ME Cell Suit"
+	"quest.78E6E7DE30A79B80.quest_desc": [
+		"Drop a Singularity and ender dust together and set off Tiny TNT nearby. You get a matched pair."
+	]
+	"quest.78E6E7DE30A79B80.title": "Quantum Entanglement"
+}
