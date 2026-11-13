@@ -1,0 +1,3 @@
+# Runtime files mods write into config/ while the game runs: caches, indexes, locks. Not settings.
+config/ars_nouveau/search_index/
+config/xaeropatreon.txt

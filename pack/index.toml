@@ -709,26 +709,6 @@ file = "config/ars_nouveau/rewind.toml"
 hash = "927983e00266b0b3af2d78c1d5c10e791ed052e3cd8e525cc1bdb773845e921e"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_b.cfe"
-hash = "37317c1165b80db25d5a5abfc08173d25ff4b3b615ebfb3d572de21b409e382c"
-
-[[files]]
-file = "config/ars_nouveau/search_index/_b.cfs"
-hash = "e623d2eb0e88eedcc1f116cf134b9d12b7f258903555dc7d2ecc96386f687fb0"
-
-[[files]]
-file = "config/ars_nouveau/search_index/_b.si"
-hash = "9248e3563726153af38980a8102bdcc0bc9277075a37ccf9abe6f9d84a35dba1"
-
-[[files]]
-file = "config/ars_nouveau/search_index/segments_c"
-hash = "ffd1ace8faa288c070aeb4e16136517270c6681153ab5b81a952c6bb96082884"
-
-[[files]]
-file = "config/ars_nouveau/search_index/write.lock"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
 file = "config/ars_nouveau/wololo.toml"
 hash = "d97f22e6a2dda9ad91f1dab25b2a700ed87a4d91a9420e576e9516c8476603f4"
 
@@ -1571,10 +1551,6 @@ hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
 [[files]]
 file = "config/xaerohud.txt"
 hash = "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c"
-
-[[files]]
-file = "config/xaeropatreon.txt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "defaultconfigs/naturalist-server.toml"
