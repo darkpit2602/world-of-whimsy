@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "whimsychristmas:candy_cane_red",
+      "required": false
+    },
+    {
+      "id": "whimsychristmas:candy_cane_green",
+      "required": false
+    },
+    {
+      "id": "whimsychristmas:candy_cane_gold",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Oritech's resource node boulders (deepslate lumps with diamond, gold and emerald ore on the surface, with a resource
+node under them for Oritech's drill) were too common: Juliet, 2026-11-30, "a LOT rarer". These files override
+Oritech's placed features with five times their rarity: common 350 -> 1750, other 380 -> 1900, rare 500 -> 2500
+chunks (Oritech 1.2.13's own files, only "chance" changed). The nodes under them are rarer too. Only newly made
+chunks change. Oritech's config can only turn the boulders off altogether (easyFindFeatures in oritech-common.toml).

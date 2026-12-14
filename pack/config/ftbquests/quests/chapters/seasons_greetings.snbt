@@ -1,0 +1,532 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "seasons_greetings"
+	group: "174428A3B3E35437"
+	icon: {
+		count: 1
+		id: "seasonsgreetings:wreath"
+	}
+	id: "16ECACF404E26EC5"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "106381DC34CD1F0C"
+			rewards: [
+				{
+					id: "1146B5FB80B97A92"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 16L
+					id: "479DD2BB278694FB"
+					item: {
+						count: 1
+						id: "seasonsgreetings:snow_bricks"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"106381DC34CD1F0C"
+			]
+			id: "1EC2144F26E2213E"
+			rewards: [
+				{
+					id: "1509BF757C9D246F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 8L
+					id: "5EFA6DAD6BB20963"
+					item: {
+						count: 1
+						id: "seasonsgreetings:icicle"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1EC2144F26E2213E"
+			]
+			id: "1A6D2810B05936A9"
+			rewards: [
+				{
+					id: "1F04BA5809023544"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "5C684F4B564D34A6"
+					item: {
+						count: 1
+						id: "seasonsgreetings:wreath"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1A6D2810B05936A9"
+			]
+			id: "3DA5EB91B8BC0EE9"
+			rewards: [
+				{
+					id: "3CB6DE30CCA692D2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 8L
+					id: "4DFC686F3AFFD420"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(seasonsgreetings:multicolor_lights)item(seasonsgreetings:red_lights)item(seasonsgreetings:white_lights)item(seasonsgreetings:green_lights))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"3DA5EB91B8BC0EE9"
+			]
+			id: "1190E66D39D40A0A"
+			rewards: [
+				{
+					id: "209BCA7D56E87FF3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "12425C93007E6C62"
+					item: {
+						count: 1
+						id: "whimsyplushies:snowman_plushie"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "19A21C1E1F72FC0E"
+					item: {
+						count: 1
+						id: "seasonsgreetings:packed_snow"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "128612F3FDDE128E"
+					item: {
+						count: 1
+						id: "seasonsgreetings:chiseled_snow"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1190E66D39D40A0A"
+			]
+			id: "1EFD2950069CBC21"
+			rewards: [
+				{
+					id: "154FA9ABCA8124DF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 4L
+					id: "7A1EBF1DB59C3506"
+					item: {
+						count: 1
+						id: "seasonsgreetings:chocolate"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1EFD2950069CBC21"
+			]
+			id: "1624CA182FBF6D25"
+			rewards: [
+				{
+					id: "19F3FD77C2CCAD5D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "157D7CCCE048DB0F"
+					item: {
+						count: 1
+						id: "seasonsgreetings:hot_cocoa"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1624CA182FBF6D25"
+			]
+			id: "5B3D9EEF8AEF25D0"
+			rewards: [
+				{
+					id: "6416D100495D5C39"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1B45DDBB33800F85"
+					item: {
+						count: 1
+						id: "seasonsgreetings:eggnog"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"5B3D9EEF8AEF25D0"
+			]
+			id: "263395E55EA102AB"
+			rewards: [
+				{
+					id: "13668FFA8C829F2D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 4L
+					id: "1B46FD6688114A99"
+					item: {
+						count: 1
+						id: "seasonsgreetings:gingerbread_cookie"
+					}
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"263395E55EA102AB"
+			]
+			id: "1B2ACE0269894705"
+			rewards: [
+				{
+					id: "16FB95AE0FC3544F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					count: 32L
+					id: "6032AD61143C545D"
+					item: {
+						count: 1
+						id: "seasonsgreetings:gingerbread_bricks"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1DBDC60D5C3B747A"
+					item: {
+						count: 1
+						id: "seasonsgreetings:gingerbread_door"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "138E27FCB63CF114"
+					item: {
+						count: 1
+						id: "seasonsgreetings:icing"
+					}
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1B2ACE0269894705"
+			]
+			id: "19630FA6E5767990"
+			rewards: [
+				{
+					id: "3C820CE13E20CE69"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 4L
+					id: "118B15C8A1466936"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(seasonsgreetings:red_gumdrop_block)item(seasonsgreetings:green_gumdrop_block)item(seasonsgreetings:yellow_gumdrop_block)item(seasonsgreetings:orange_gumdrop_block)item(seasonsgreetings:purple_gumdrop_block))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"19630FA6E5767990"
+			]
+			id: "1007C24414315FEF"
+			rewards: [
+				{
+					id: "5118DC03A4F73660"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 8L
+					id: "4EBE67A1561F2C82"
+					item: {
+						count: 1
+						id: "seasonsgreetings:peppermint_block"
+					}
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1007C24414315FEF"
+			]
+			id: "17A8C1D10862446F"
+			rewards: [
+				{
+					id: "1EEF1206EF057315"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1E08AA423674339A"
+					item: {
+						count: 1
+						id: "whimsyplushies:gingerbread_man_plushie"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "7E8057EAE586A642"
+					item: {
+						count: 1
+						id: "seasonsgreetings:gingerbread_man"
+					}
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"17A8C1D10862446F"
+			]
+			id: "7799BC299F4472BD"
+			rewards: [
+				{
+					id: "5F70C075AEDA3E8D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1660DA09A0F1783D"
+					item: {
+						count: 1
+						id: "seasonsgreetings:fruitcake"
+					}
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"7799BC299F4472BD"
+			]
+			id: "6F44F901A380C370"
+			rewards: [
+				{
+					id: "12153FEFB333B452"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 3L
+					id: "19FD88999762A235"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(seasonsgreetings:red_gift_box)item(seasonsgreetings:green_gift_box)item(seasonsgreetings:white_gift_box))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"6F44F901A380C370"
+			]
+			id: "1032CDAF96F1F646"
+			rewards: [
+				{
+					id: "1C238DDAC281CB20"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1DD6A37D93CB8884"
+					item: {
+						count: 1
+						id: "seasonsgreetings:christmas_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1032CDAF96F1F646"
+			]
+			id: "1170A1E3FFDB8BF0"
+			rewards: [
+				{
+					id: "3B558E0EFA5DCEA1"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "1FF3094677A47973"
+					item: {
+						count: 1
+						id: "whimsyplushies:christmas_tree_adorable"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.5d
+			tasks: [
+				{
+					id: "1E2798802D69FB85"
+					type: "checkmark"
+				}
+			]
+			x: 28.5d
+			y: 1.25d
+		}
+	]
+	progression_mode: "flexible"
+}

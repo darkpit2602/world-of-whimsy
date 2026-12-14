@@ -1,0 +1,8 @@
+{
+  "id": "harbinger_eye",
+  "rarity": "epic",
+  "loot_to_inject_id": "whimsy:boss_eyes/harbinger_eye",
+  "loot_tables_id": [
+    "cataclysm:entities/the_harbinger"
+  ]
+}

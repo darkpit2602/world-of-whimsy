@@ -1,0 +1,24 @@
+{
+  "type": "productivebees:bee_breeding",
+  "parent1": "productivebees:nickel",
+  "parent2": "productivebees:fluxite",
+  "offspring": "productivebees:energite",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    },
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "productivebees:nickel"
+    },
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "productivebees:fluxite"
+    },
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "productivebees:energite"
+    }
+  ]
+}

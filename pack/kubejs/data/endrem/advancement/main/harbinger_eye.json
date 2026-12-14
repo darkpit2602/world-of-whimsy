@@ -1,0 +1,36 @@
+{
+  "parent": "endrem:main/wither_eye",
+  "display": {
+    "icon": {
+      "id": "endrem:harbinger_eye",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.whimsy.boss_eyes.harbinger.title"
+    },
+    "description": {
+      "translate": "advancements.whimsy.boss_eyes.harbinger.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "harbinger_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:harbinger_eye"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "harbinger_eye"
+    ]
+  ]
+}

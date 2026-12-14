@@ -1,0 +1,517 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "backpacks"
+	group: "7FD6D59BBBDC0E33"
+	icon: {
+		count: 1
+		id: "sophisticatedbackpacks:backpack"
+	}
+	id: "5132B641C9A5CCD9"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1AD320D77101D689"
+			rewards: [
+				{
+					id: "1EA74430C79D7210"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 1L
+					id: "1794709D3DDF0764"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1AD320D77101D689"
+			]
+			id: "12640ED8019C485E"
+			rewards: [
+				{
+					id: "1BD025F1AE3C682A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1B8C977DB9A085F4"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:copper_backpack"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "5B9B65DE5A9C7DE2"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:iron_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"12640ED8019C485E"
+			]
+			id: "505DF5EFE12BA128"
+			rewards: [
+				{
+					id: "1AAE501F98FF7F62"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "130342A178BCAFC1"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:gold_backpack"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "192483648DB4E84D"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:diamond_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"505DF5EFE12BA128"
+			]
+			id: "18A264B411658259"
+			rewards: [
+				{
+					id: "1AF5C2CCD6602D24"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "1BA6B2B049001653"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:netherite_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"1AD320D77101D689"
+			]
+			id: "1E47821550176A4D"
+			rewards: [
+				{
+					id: "1DC9F26A3A4898D0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 4L
+					id: "55C06DF9FA19A0E4"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:upgrade_base"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1E47821550176A4D"
+			]
+			id: "1AC4CACBF994C62A"
+			rewards: [
+				{
+					id: "477D43117AF79B82"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "13FDC9052AC3D4D7"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:pickup_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "36C368283DD4E831"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:magnet_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1E47821550176A4D"
+			]
+			id: "17EB2648E4C1AE6D"
+			rewards: [
+				{
+					id: "6B82C7FA1785D5C0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7DF7FE35F2741E9E"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1E47821550176A4D"
+			]
+			id: "1421BE7258386D15"
+			optional: true
+			rewards: [
+				{
+					id: "1B87599A3D8981DE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1706067FD2A171F7"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:tool_swapper_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1E47821550176A4D"
+			]
+			id: "59EA20B533FF7EDC"
+			rewards: [
+				{
+					id: "7B16E699B9179704"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7A95E9FA4485C1A0"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:crafting_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "12D9193BEF134925"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:smelting_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1E47821550176A4D"
+			]
+			id: "1A7C830BF036F584"
+			optional: true
+			rewards: [
+				{
+					id: "3F8B5F64D983FFA4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "152F0D6CF9F2AB11"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:refill_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "150B71B8A0FC3C9D"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:restock_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1E47821550176A4D"
+			]
+			id: "1B42FD74689B433B"
+			rewards: [
+				{
+					id: "184ED8033128BA63"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "14A27FF1F5881A27"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_starter_tier"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1CCA693E3F1B9129"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1E47821550176A4D"
+			]
+			id: "7C7D0939792D5D51"
+			optional: true
+			rewards: [
+				{
+					id: "1BA1124393DC84A1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1E42E2518211C7D0"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:tank_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "356B874BC52B64F5"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:battery_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1E47821550176A4D"
+			]
+			id: "7D149D2CBD83318F"
+			optional: true
+			rewards: [
+				{
+					id: "1EB143D9A02665E7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1F3BEF25699D1BC7"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:mob_catcher_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1E47821550176A4D"
+			]
+			id: "129F267B184BDF3A"
+			optional: true
+			rewards: [
+				{
+					id: "19F8A93AAEB0F59D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "13005ACE2186FA77"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:jukebox_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"18A264B411658259"
+			]
+			id: "63050511396C37EF"
+			optional: true
+			rewards: [
+				{
+					id: "64F553C4A6A34B30"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "56EF2829DD932796"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:everlasting_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"18A264B411658259"
+			]
+			id: "1170B18EC3644877"
+			rewards: [
+				{
+					id: "14F051DE321668BA"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "755AEAD11C2B591D"
+					item: {
+						count: 1
+						id: "whimsyplushies:backpack_adorable"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			tasks: [
+				{
+					count: 1L
+					id: "70DF2053D98B6B95"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:inception_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 6.25d
+		}
+	]
+	progression_mode: "flexible"
+}

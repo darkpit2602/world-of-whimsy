@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "betternether:crimson_glowing_woods",
+      "required": false
+    },
+    {
+      "id": "betternether:crimson_pinewood",
+      "required": false
+    },
+    {
+      "id": "betternether:old_warped_woods",
+      "required": false
+    },
+    {
+      "id": "betternether:flooded_deltas",
+      "required": false
+    }
+  ]
+}

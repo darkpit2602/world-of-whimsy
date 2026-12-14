@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "arsdelight"
+    }
+  ],
+  "item": "arsdelight:chimera_skewer",
+  "category": "main",
+  "price": 2,
+  "flavors": []
+}

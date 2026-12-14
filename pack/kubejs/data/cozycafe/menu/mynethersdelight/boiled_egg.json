@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mynethersdelight"
+    }
+  ],
+  "item": "mynethersdelight:boiled_egg",
+  "category": "main",
+  "price": 4,
+  "flavors": []
+}

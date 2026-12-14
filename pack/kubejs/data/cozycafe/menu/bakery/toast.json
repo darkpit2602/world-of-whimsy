@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bakery"
+    }
+  ],
+  "item": "bakery:toast",
+  "category": "main",
+  "price": 5,
+  "product_type": "farmer",
+  "flavors": []
+}

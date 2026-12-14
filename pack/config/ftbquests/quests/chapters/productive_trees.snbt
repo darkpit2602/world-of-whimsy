@@ -1,0 +1,537 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "productive_trees"
+	group: "1646D25AFEB837DD"
+	icon: {
+		count: 1
+		id: "minecraft:oak_sapling"
+	}
+	id: "10BEDDE79D2796A6"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "14210FF7A0329ED0"
+			rewards: [
+				{
+					id: "1306C0467809FAD9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 1L
+					id: "72F316D43649B38F"
+					item: {
+						count: 1
+						id: "productivetrees:pollen_sifter"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1BB10693D6F95C57"
+					item: {
+						count: 1
+						id: "productivetrees:pollen"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"14210FF7A0329ED0"
+			]
+			id: "157ECF0FB91EAE6F"
+			rewards: [
+				{
+					id: "1C3DD05E5BABA616"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "119AFDA7CEB859FD"
+					item: {
+						count: 1
+						id: "productivetrees:red_delicious_apple_sapling"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "4556270E684E29F8"
+					item: {
+						count: 1
+						id: "productivetrees:red_delicious_apple_crate"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"14210FF7A0329ED0"
+			]
+			id: "42F12C7151F500AA"
+			rewards: [
+				{
+					id: "19E944C0A173F2F7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1DB326DD3489F375"
+					item: {
+						count: 1
+						id: "productivetrees:cacao_sapling"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"42F12C7151F500AA"
+			]
+			id: "6EBE5C35EB9D575B"
+			rewards: [
+				{
+					id: "123C332E9453A306"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4009FABBFB2B96F8"
+					item: {
+						count: 1
+						id: "whimsyplushies:coffee_cup_adorable"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "78185CC8608B561B"
+					item: {
+						count: 1
+						id: "productivetrees:coffea_sapling"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "133B995DD7C48C89"
+					item: {
+						count: 1
+						id: "productivetrees:roasted_coffee_bean"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"14210FF7A0329ED0"
+			]
+			hide_dependency_lines: true
+			id: "1E17228D2118D409"
+			optional: true
+			rewards: [
+				{
+					id: "1EC5581A09985483"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "112C8CBDEC489C89"
+					item: {
+						count: 1
+						id: "productivetrees:orange"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "158C7EA475E80B09"
+					item: {
+						count: 1
+						id: "productivetrees:lemon"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"14210FF7A0329ED0"
+			]
+			hide_dependency_lines: true
+			id: "38F5A27AE11708DC"
+			optional: true
+			rewards: [
+				{
+					id: "1439CD7EAC37113C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 4L
+					id: "1F2EA9465C8CB709"
+					item: {
+						count: 1
+						id: "productivetrees:roasted_almond"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "12F25161A9E07E55"
+					item: {
+						count: 1
+						id: "productivetrees:roasted_chestnut"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"14210FF7A0329ED0"
+			]
+			hide_dependency_lines: true
+			id: "1C9CC8AC4AA45711"
+			optional: true
+			rewards: [
+				{
+					id: "3FC773AF88CE9411"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "46F1650912003B37"
+					item: {
+						count: 1
+						id: "productivetrees:sugar_maple_sapling"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1669B9AC5CBD74B2"
+					item: {
+						count: 1
+						id: "productivetrees:maple_syrup"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"14210FF7A0329ED0"
+			]
+			hide_dependency_lines: true
+			id: "172C4E94C6E5FABD"
+			optional: true
+			rewards: [
+				{
+					id: "6FC8DB3F05D9459E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "16F42273076D43A2"
+					item: {
+						count: 1
+						id: "productivetrees:rubber_tree_sapling"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "11340DF8C695EA5A"
+					item: {
+						count: 1
+						id: "productivetrees:cured_rubber"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"14210FF7A0329ED0"
+			]
+			id: "1D02CDC6B03ED9DC"
+			rewards: [
+				{
+					id: "1F957EBE30FD2979"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7E670DABE2252DE5"
+					item: {
+						count: 1
+						id: "whimsyitems:flannel_red"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "1E6B6A1F176E0C33"
+					item: {
+						count: 1
+						id: "productivetrees:sawmill"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "35C32E59D209C7C2"
+					item: {
+						count: 1
+						id: "productivetrees:sawdust"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1D02CDC6B03ED9DC"
+			]
+			id: "3E13FE8D6439C089"
+			optional: true
+			rewards: [
+				{
+					id: "1CB785B77DA87B72"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "13E09E07F6285A10"
+					item: {
+						count: 1
+						id: "productivetrees:stripper"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1D02CDC6B03ED9DC"
+			]
+			id: "13DDE131A12A2B0D"
+			optional: true
+			rewards: [
+				{
+					id: "181A8F1287C3E142"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3315D276F69DF4F0"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1D02CDC6B03ED9DC"
+			]
+			id: "58E83F4DA77F8E20"
+			optional: true
+			rewards: [
+				{
+					id: "12864F92D9543414"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 2L
+					id: "15FCFF7B314E956B"
+					item: {
+						count: 1
+						id: "productivetrees:haematoxylin"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"14210FF7A0329ED0"
+				"2C25BAB4CD92084E"
+			]
+			hide_dependency_lines: true
+			id: "1EDBB6B61A910B3C"
+			rewards: [
+				{
+					id: "138E422895C99CFE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1B445991911AF3E0"
+					item: {
+						count: 1
+						id: "productivetrees:upgrade_pollen_sieve"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"157ECF0FB91EAE6F"
+			]
+			id: "2FC6D96C63E813D2"
+			optional: true
+			rewards: [
+				{
+					id: "118935B04C7831DA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "320033DB114BF3E7"
+					item: {
+						count: 1
+						id: "productivetrees:time_traveller_sapling"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1F3A15C78549B52D"
+					item: {
+						count: 1
+						id: "productivetrees:time_traveller_display"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"157ECF0FB91EAE6F"
+			]
+			id: "1BFF866F0FA1CA38"
+			optional: true
+			rewards: [
+				{
+					id: "18ADC14322125505"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2C467D4137F8D19D"
+					item: {
+						count: 1
+						id: "whimsyplushies:magic_sapling_adorable"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1476D2319852880A"
+					item: {
+						count: 1
+						id: "productivetrees:slimy_delight_sapling"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "21459E86FC12ADF0"
+					item: {
+						count: 1
+						id: "productivetrees:thunder_bolt_sapling"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.25d
+		}
+	]
+	progression_mode: "flexible"
+}

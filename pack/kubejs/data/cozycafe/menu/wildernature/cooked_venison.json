@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "wildernature"
+    }
+  ],
+  "item": "wildernature:cooked_venison",
+  "category": "main",
+  "price": 4,
+  "product_type": "farmer",
+  "flavors": []
+}

@@ -1,0 +1,9 @@
+{
+  "item": "minecraft:cooked_beef",
+  "category": "main",
+  "price": 3,
+  "flavors": [
+    "meat",
+    "hot"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "item": "croptopia:french_fries",
+  "category": "main",
+  "price": 128,
+  "flavors": []
+}

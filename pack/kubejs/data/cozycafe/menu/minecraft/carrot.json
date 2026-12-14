@@ -1,0 +1,10 @@
+{
+  "item": "minecraft:carrot",
+  "category": "main",
+  "item_render": "minecraft:carrot",
+  "price": 1,
+  "flavors": [
+    "vegan",
+    "cold"
+  ]
+}

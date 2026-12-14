@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "antarchy"
+    }
+  ],
+  "item": "antarchy:broodfruit_cobbler",
+  "category": "main",
+  "price": 50,
+  "flavors": []
+}

@@ -39,7 +39,7 @@
     "lectern": true,
     "entity_armor": true,
     "harvest_tool.creative": false,
-    "horse_stats": true,
+    "horse_stats": false,
     "item_tooltip": true,
     "entity_health": true,
     "enchantment_power": true,
@@ -89,9 +89,6 @@
     "wild_bush_tooltips": true,
     "hamster_genetics": true
   },
-  "balm": {
-    "jade": true
-  },
   "ae2": {
     "part_icon": true,
     "charger": true,
@@ -135,9 +132,6 @@
   },
   "supplementaries": {
     "hat_stand": true
-  },
-  "waystones": {
-    "waystone": true
   },
   "mysticalagriculture": {
     "infused_farmland": true,

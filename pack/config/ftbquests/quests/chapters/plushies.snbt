@@ -1,0 +1,340 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "plushies"
+	group: "37FD010C41D903AF"
+	icon: {
+		count: 1
+		id: "minecraft:white_wool"
+	}
+	id: "16634F0F62228030"
+	order_index: 3
+	quest_links: [
+		{
+			id: "6AF20B14206FE163"
+			linked_quest: "1C31A1AE7F8F485E"
+			x: -2.0d
+			y: -4.5d
+		}
+	]
+	quests: [
+		{
+			id: "198ECEE1911D3312"
+			rewards: [
+				{
+					id: "791B0EA1677FBE62"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1B329D1C97AFBC98"
+					item: {
+						count: 1
+						id: "whimsyplushies:labrador_yellow_plushie"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 8L
+					id: "199FD86049AF9801"
+					item: {
+						count: 1
+						id: "minecraft:bone"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"198ECEE1911D3312"
+			]
+			id: "468A9F984740F4CD"
+			optional: true
+			rewards: [
+				{
+					id: "3E4733CDA95EE44E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1A09DF6012512E56"
+					item: {
+						count: 1
+						id: "whimsyplushies:corgi_plushie"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1A475A49A9B8D995"
+					item: {
+						count: 1
+						id: "minecraft:lead"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"198ECEE1911D3312"
+			]
+			id: "112FAEB2E8F9F537"
+			optional: true
+			rewards: [
+				{
+					id: "1711DD50C3C99425"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7971A8B3A2A7D2E1"
+					item: {
+						count: 1
+						id: "whimsyplushies:pug_yellow_plushie"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "13074B3C67164D82"
+					item: {
+						count: 1
+						id: "minecraft:name_tag"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"198ECEE1911D3312"
+			]
+			id: "18F69C3DE9F2AC42"
+			optional: true
+			rewards: [
+				{
+					id: "117C58BB746EC67D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1CB554A0D1B99F21"
+					item: {
+						count: 1
+						id: "whimsyplushies:dalmatian_plushie"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1633E5B1480FAC1B"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"198ECEE1911D3312"
+			]
+			id: "1C95CD28321B3BE5"
+			optional: true
+			rewards: [
+				{
+					id: "2F14E73D54293D79"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "52360F5EB0C20FFF"
+					item: {
+						count: 1
+						id: "whimsyplushies:german_shepherd_plushie"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1150193BF659E2D9"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"198ECEE1911D3312"
+			]
+			id: "19DE8099380FDB65"
+			optional: true
+			rewards: [
+				{
+					id: "122394381B15A6CB"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "18B4B0E46E82787D"
+					item: {
+						count: 1
+						id: "whimsyplushies:bulldog_english_plushie"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "615FAAC14AB0F0A1"
+					item: {
+						count: 1
+						id: "farmersdelight:dog_food"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"198ECEE1911D3312"
+			]
+			id: "1EC70012E1230845"
+			optional: true
+			rewards: [
+				{
+					id: "749A034F457C4555"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "493A0A2534FAC7AF"
+					item: {
+						count: 1
+						id: "whimsyplushies:finnish_lapphund_ginger_plushie"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "123B874DED7715B5"
+					item: {
+						count: 1
+						id: "farm_and_charm:pet_bowl"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "10C325911E907513"
+					item: {
+						count: 1
+						id: "farm_and_charm:dog_food"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"198ECEE1911D3312"
+			]
+			id: "142D0A3871C4D526"
+			optional: true
+			rewards: [
+				{
+					id: "70669634F5886A1D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4933DACC795B25DB"
+					item: {
+						count: 1
+						id: "whimsyplushies:husky_black_plushie"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1FAB3A2464680B05"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"468A9F984740F4CD"
+				"112FAEB2E8F9F537"
+				"18F69C3DE9F2AC42"
+				"1C95CD28321B3BE5"
+				"19DE8099380FDB65"
+				"1EC70012E1230845"
+				"142D0A3871C4D526"
+			]
+			id: "12C87B8CF048E0C9"
+			optional: true
+			rewards: [
+				{
+					id: "1F94FB96A485347D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1762168409FCEF78"
+					item: {
+						count: 1
+						id: "whimsyplushies:poodle_white_plushie"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "17BCE3B0B8695BC8"
+					type: "checkmark"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+	]
+	progression_mode: "flexible"
+}

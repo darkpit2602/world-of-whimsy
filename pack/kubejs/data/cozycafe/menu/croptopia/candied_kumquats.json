@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "item": "croptopia:candied_kumquats",
+  "category": "main",
+  "price": 57,
+  "flavors": []
+}

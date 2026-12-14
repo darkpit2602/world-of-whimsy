@@ -1,0 +1,41 @@
+# World of Whimsy: Antarchy gear balance (2026-12-09, Juliet's plan A). Only the keys we change are here;
+# Antarchy fills in the rest with its defaults on first launch. Reasons and old values: kubejs/notes/antarchy_balance.txt
+# Tooltip damage = value + 1 (player base); Battle Axe uses the Netherite tier, so its tooltip = value + 5.
+
+[ultimateTools]
+	# 35 -> 14 tooltip (pack Boss tier, like the Incinerator)
+	swordAttackDamage = 13.0
+	# 25 -> 10
+	pickaxeAttackDamage = 9.0
+	# 43 -> 16
+	axeAttackDamage = 15.0
+	# 27 -> 10
+	shovelAttackDamage = 9.0
+
+[ultimateBow]
+	# 18 -> 9
+	attackDamage = 9.0
+
+[ultimateArmor]
+	# No free Protection/Fire/Projectile/Blast Protection V: enchant it like any armour
+	comesEnchanted = false
+	# 6/11/9/6 = 32 -> 4/9/7/6 = 26 (pack Endgame tier, ties Awakened Supremium: Juliet 2026-12-10: "raise those 4 so its a choice")
+	helmetArmor = 4
+	chestplateArmor = 9
+	leggingsArmor = 7
+	bootsArmor = 6
+	# 4.5 each (18): the mod's own value, Endgame tier
+	helmetToughness = 4.5
+	chestplateToughness = 4.5
+	leggingsToughness = 4.5
+	bootsToughness = 4.5
+	# 0.15 each (0.6) -> 0.125 each (0.5, like Awakened Supremium)
+	knockbackResistance = 0.125
+
+[battleAxe]
+	# 55 -> 18 tooltip (pack Boss heavy weapon)
+	attackDamage = 13.0
+
+[anvilCannon]
+	# 30 -> 20. Every shot uses up an anvil (31 iron), so it hits harder per shot than any Boss sword
+	impactDamage = 20.0

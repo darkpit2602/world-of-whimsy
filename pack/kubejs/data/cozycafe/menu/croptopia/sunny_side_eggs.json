@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "item": "croptopia:sunny_side_eggs",
+  "category": "main",
+  "price": 19,
+  "flavors": []
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "species"
+    }
+  ],
+  "item": "species:birtday_cake_slice",
+  "category": "dessert",
+  "price": 17,
+  "product_type": "farmer",
+  "flavors": []
+}

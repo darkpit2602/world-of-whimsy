@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "veggiesdelight"
+    }
+  ],
+  "item": "veggiesdelight:zucchini_quiche_slice",
+  "category": "main",
+  "price": 16,
+  "product_type": "farmer",
+  "flavors": []
+}

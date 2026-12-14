@@ -1,0 +1,39 @@
+{
+  "type": "productivebees:centrifuge",
+  "ingredient": {
+    "type": "productivebees:component",
+    "components": {
+      "productivebees:bee_type": "productivebees:candy_cane"
+    },
+    "items": "productivebees:configurable_honeycomb"
+  },
+  "outputs": [
+    {
+      "item": {
+        "item": "minecraft:sugar"
+      },
+      "chance": 0.5
+    },
+    {
+      "item": {
+        "item": "whimsychristmas:candy_cane"
+      },
+      "chance": 0.02
+    },
+    {
+      "item": {
+        "item": "productivebees:wax"
+      }
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "whimsychristmas"
+    },
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "productivebees:candy_cane"
+    }
+  ]
+}

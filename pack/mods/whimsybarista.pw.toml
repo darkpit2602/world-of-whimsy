@@ -1,0 +1,8 @@
+name = "Whimsy Barista"
+filename = "whimsybarista-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsybarista-v1.0.0/whimsybarista-1.0.0.jar"
+hash-format = "sha256"
+hash = "7bab604d7e3ad7fa42015a7fb106192714716576c9d4b0543d7d3bc47a66cd44"

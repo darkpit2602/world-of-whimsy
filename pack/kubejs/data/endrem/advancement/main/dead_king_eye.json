@@ -1,0 +1,36 @@
+{
+  "parent": "endrem:main/prowler_eye",
+  "display": {
+    "icon": {
+      "id": "endrem:dead_king_eye",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.whimsy.boss_eyes.dead_king.title"
+    },
+    "description": {
+      "translate": "advancements.whimsy.boss_eyes.dead_king.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "dead_king_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:dead_king_eye"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "dead_king_eye"
+    ]
+  ]
+}

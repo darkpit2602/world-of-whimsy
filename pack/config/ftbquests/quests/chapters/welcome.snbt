@@ -1,0 +1,386 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "welcome"
+	group: "11945DAFE294CA42"
+	icon: {
+		count: 1
+		id: "ftbquests:book"
+	}
+	id: "1CAE95B230F9B3C5"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "15EDAEAB1B9C7751"
+			rewards: [
+				{
+					id: "1DD6236CA72BD303"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "157E697C44D91F0E"
+					item: {
+						count: 8
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "5251C054A7185665"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"15EDAEAB1B9C7751"
+			]
+			id: "12E3A1E58354B3BA"
+			rewards: [
+				{
+					id: "14D5E8BCE9118E17"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "139B266563CA776D"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"12E3A1E58354B3BA"
+			]
+			id: "761D20B6CAEC6E8C"
+			rewards: [
+				{
+					id: "109EA41700C168E6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "44227E299DE6DB4A"
+					type: "checkmark"
+				}
+			]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"15EDAEAB1B9C7751"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:red_bed"
+			}
+			id: "1CB04F45B37BF562"
+			rewards: [
+				{
+					id: "19C021F3CA1FC5C1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1693EC2A1C2F42B0"
+					item: {
+						count: 16
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:adventure/sleep_in_bed"
+					criterion: ""
+					id: "12ACC479DD490E89"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"1CB04F45B37BF562"
+			]
+			id: "12DF2D024FB2605D"
+			rewards: [
+				{
+					id: "19B8D79F2920E422"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1C9EB584C74C88D2"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"12DF2D024FB2605D"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:bell"
+			}
+			id: "1969211F78DA3BEA"
+			rewards: [
+				{
+					id: "1194EA7F7386650E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1386B39A8F25055A"
+					structure: "#minecraft:village"
+					type: "structure"
+				}
+			]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"1969211F78DA3BEA"
+			]
+			id: "5E002050C54693A9"
+			rewards: [
+				{
+					id: "1F6F55654066B760"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "14178DD5B804E2E8"
+					item: {
+						count: 1
+						id: "whimsyplushies:villager_plushie"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2A09B51E8C26B781"
+					type: "checkmark"
+				}
+			]
+			x: 7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"12E3A1E58354B3BA"
+			]
+			id: "47C393E14BAEAA1F"
+			optional: true
+			rewards: [
+				{
+					id: "17CCAE000BB57A84"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1E07A6A8A773339E"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(create:andesite_alloy)item(ae2:certus_quartz_crystal)item(mekanism:ingot_osmium))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"12E3A1E58354B3BA"
+			]
+			id: "18E24408ED894613"
+			optional: true
+			rewards: [
+				{
+					id: "1F36A54DB5393ED7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "779922BA00329029"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(irons_spellbooks:copper_spell_book)item(ars_nouveau:novice_spell_book))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"12E3A1E58354B3BA"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			id: "7FB68F6DD3D7A6B4"
+			optional: true
+			rewards: [
+				{
+					id: "135D8E4727CBD31E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					advancement: "minecraft:husbandry/plant_seed"
+					criterion: ""
+					id: "14DDD71BFDE6CDA7"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"12E3A1E58354B3BA"
+			]
+			hide_dependency_lines: true
+			id: "16CEAD148514BC33"
+			optional: true
+			rewards: [
+				{
+					id: "1B315F2D3CCD6998"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1F0F4C52B5FB44D4"
+					item: {
+						count: 1
+						id: "farmersdelight:flint_knife"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"12E3A1E58354B3BA"
+			]
+			hide_dependency_lines: true
+			id: "2A9A3E4F99C362E0"
+			optional: true
+			rewards: [
+				{
+					id: "1D1C7757397F7608"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "65E14CC12E76129B"
+					item: {
+						count: 1
+						id: "minecraft:compass"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"12E3A1E58354B3BA"
+			]
+			hide_dependency_lines: true
+			id: "19FD683E69E7DE56"
+			optional: true
+			rewards: [
+				{
+					id: "3A33C7DC7A5DECF8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "627B9225663A9F30"
+					item: {
+						count: 1
+						id: "whimsytcg:critters_of_the_realm_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "148C074CD57CB1BE"
+					type: "checkmark"
+				}
+			]
+			x: 9.5d
+			y: 2.0d
+		}
+	]
+	progression_mode: "flexible"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "whimsy:disabled/croptopia_add_glowing_calamari_to_glowing_squid"
+    }
+  ],
+  "table": "croptopia:entities/glowing_squid_glowing_calamari_drop"
+}

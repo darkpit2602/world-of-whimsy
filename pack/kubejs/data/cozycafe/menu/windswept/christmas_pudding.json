@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "windswept"
+    }
+  ],
+  "item": "windswept:christmas_pudding",
+  "category": "dessert",
+  "price": 20,
+  "product_type": "farmer",
+  "flavors": []
+}

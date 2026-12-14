@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "item": "croptopia:tortilla",
+  "category": "main",
+  "price": 16,
+  "flavors": []
+}

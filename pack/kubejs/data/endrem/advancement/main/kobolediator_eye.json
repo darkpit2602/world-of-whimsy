@@ -1,0 +1,36 @@
+{
+  "parent": "endrem:main/amethyst_crab_eye",
+  "display": {
+    "icon": {
+      "id": "endrem:kobolediator_eye",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.whimsy.boss_eyes.kobolediator.title"
+    },
+    "description": {
+      "translate": "advancements.whimsy.boss_eyes.kobolediator.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kobolediator_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:kobolediator_eye"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "kobolediator_eye"
+    ]
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "item": "croptopia:hashed_brown",
+  "category": "main",
+  "price": 128,
+  "flavors": []
+}

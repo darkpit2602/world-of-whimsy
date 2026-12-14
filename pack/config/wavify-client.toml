@@ -1,0 +1,11 @@
+# Wavify: World of Whimsy settings (only the keys we change; NeoForge adds every other key with its default).
+# Beach and ocean waves, wet sand, wave sounds, boat wakes and swimming ripples stay on (defaults).
+
+[rivers]
+	# Streams Reflowing already gives rivers and streams their own current and foam.
+	enableRiverWaves = false
+
+[effects]
+	# Particular already draws waterfall spray and rain ripples.
+	waterfallMist = false
+	rainRipples = false

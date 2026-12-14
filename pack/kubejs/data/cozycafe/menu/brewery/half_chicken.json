@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewery"
+    }
+  ],
+  "item": "brewery:half_chicken",
+  "category": "main",
+  "price": 6,
+  "product_type": "farmer",
+  "flavors": []
+}

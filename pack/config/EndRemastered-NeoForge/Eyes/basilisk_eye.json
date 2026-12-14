@@ -1,0 +1,8 @@
+{
+  "id": "basilisk_eye",
+  "rarity": "rare",
+  "loot_to_inject_id": "whimsy:boss_eyes/basilisk_eye",
+  "loot_tables_id": [
+    "antarchy:entities/basilisk"
+  ]
+}

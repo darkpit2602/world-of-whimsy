@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "item": "farmersdelight:bacon_and_eggs",
+  "category": "main",
+  "price": 43,
+  "flavors": []
+}

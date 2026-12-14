@@ -1,0 +1,34 @@
+Antarchy balance pass (2026-12-09, branch feat/antarchy-balance). Values read from antarchy-2.5.2 with javap.
+Boss survey behind the gear numbers: workspace/boss-survey/ (REPORT.md, calc.py, bosses.json) on the MacBook.
+
+Juliet's picks:
+1. Mantis + Alpha Mantis in the Overworld: "EXTREMELY rare". Mantis weight 8 -> 1 (biome_modifier/mantis_spawns.json,
+   same biomes: forests, jungles, savannas, plains). Alpha Mantis stays weight 1 (the minimum) and
+   server_scripts/antarchy_alpha_mantis_rarity.js cancels 3 of 4 natural Overworld spawns. Both still live in Elythia.
+2. Kraken: kept. (Any squid or missile squid killed by a player with Bad Omen: 1/100 per Bad Omen level for one,
+   1/500 for ten. Plus the Elythia ritual.)
+3. Uranium + titanium ore: Elythia only (biome_modifier/ores_in_overworld.json = neoforge:none). Was 13 veins a
+   chunk in every Overworld biome.
+4. Gear, plan A (config/antarchy/antarchy_tools.toml). Tooltip = config value + 1; Battle Axe is on the Netherite
+   tier, so + 5.
+     Ultimate sword 35 -> 14, axe 43 -> 16, pickaxe 25 -> 10, shovel 27 -> 10, bow 18 -> 9 (pack Boss tier)
+     Ultimate armour 6/11/9/6 (32), toughness 18, KB 0.6, free Prot/Fire/Proj/Blast Prot V
+                 -> 4/9/7/4 (24), toughness 16, KB 0.4, no free enchantments
+     Battle Axe 55 -> 18
+     Big Bertha 62, Kraken's Grasp 40, Royal Guardian sword 111, Royal battleaxe 151, Royal armour: unchanged
+     (they need Antarchy bosses; the King has 3,400 hp and 30 armour)
+5. Missile squid and Dorrie: kept.
+6. Guns: Anvil Cannon 30 -> 20 per shot (each shot uses up an anvil, so it out-hits a Boss sword per shot).
+   R.P.O. Launcher, Squidzooka, rays and gravity gun unchanged (they need Elythia titanium/uranium now).
+Also kept: ants stealing food from chests, the Easter Bunny.
+Open: Duplicator Tree (copies diamond/netherite blocks), the portal gun moon pull (500 blocks). No change yet.
+
+Follow-up (2026-12-09, Juliet: "turn off the moon pull and block duplicator ores"):
+- config/antarchy/antarchy_misc.toml: portalGun.moonPullsBlocks = false (moon portals no longer pull up to 500 blocks).
+- data/antarchy/tags/block/duplicator_tree_blacklist.json adds #c:ores, #c:storage_blocks (diamond, netherite,
+  emerald... blocks), ancient debris and budding amethyst, so Duplicator Trees can't copy them. They still copy
+  ordinary building blocks.
+
+Armour paths (2026-12-10, Juliet: "raise those 4 so its a choice"): Ultimate armour 4/9/7/4 (24), toughness 16,
+KB 0.4 -> 4/9/7/6 (26), toughness 18, KB 0.5, the pack's Endgame tier, level with Awakened Supremium, Ignitium,
+Cursium and the Ars Elemental heavy sets. Weapons unchanged.

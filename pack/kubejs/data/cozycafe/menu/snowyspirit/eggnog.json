@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "snowyspirit"
+    }
+  ],
+  "item": "snowyspirit:eggnog",
+  "category": "drink",
+  "price": 4,
+  "product_type": "farmer",
+  "flavors": []
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "windswept"
+    }
+  ],
+  "item": "windswept:mutton_pie",
+  "category": "dessert",
+  "price": 10,
+  "product_type": "farmer",
+  "flavors": []
+}

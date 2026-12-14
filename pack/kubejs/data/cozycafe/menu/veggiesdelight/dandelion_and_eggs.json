@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "veggiesdelight"
+    }
+  ],
+  "item": "veggiesdelight:dandelion_and_eggs",
+  "category": "main",
+  "price": 43,
+  "product_type": "farmer",
+  "flavors": []
+}

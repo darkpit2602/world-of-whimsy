@@ -1,0 +1,955 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "ae2_addons"
+	group: "20A3BF10FF493301"
+	icon: {
+		count: 1
+		id: "megacells:item_storage_cell_1m"
+	}
+	id: "1155BBCF56A593BB"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"11E1084061FB9A1C"
+				"18A0516DB3329325"
+			]
+			id: "15B61762CA1C337D"
+			rewards: [
+				{
+					id: "121FA6D1C6640A4F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "14D2EDDEC53D67E4"
+					item: {
+						count: 1
+						id: "ae2wtlib:wireless_pattern_encoding_terminal"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"15B61762CA1C337D"
+			]
+			id: "5EAB1528F753957C"
+			rewards: [
+				{
+					id: "1EB618FBF2287102"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5EE1C901F34FC19D"
+					item: {
+						count: 1
+						id: "whimsyplushies:wireless_terminal_adorable"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "3B72356DB9B7D0B6"
+					item: {
+						count: 1
+						id: "ae2wtlib:wireless_universal_terminal"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"11E1084061FB9A1C"
+				"11937D37086C196B"
+			]
+			id: "100CEAFC0410727B"
+			rewards: [
+				{
+					id: "12A9596F65035FAC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "3BC038D81D93BC3A"
+					item: {
+						count: 1
+						id: "ae2wtlib:magnet_card"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"16103FCDBAB5D935"
+				"11E1084061FB9A1C"
+			]
+			id: "6E8F86BCCC8E2B6A"
+			rewards: [
+				{
+					id: "671268F0C2E600D8"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "14734F7DE5F39896"
+					item: {
+						count: 1
+						id: "ae2wtlib:quantum_bridge_card"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"18D6F5D8218F6F2C"
+			]
+			id: "501225C5BE9A0D1F"
+			rewards: [
+				{
+					id: "750A67F487769E6D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 4L
+					id: "1D3C3CC2741105D0"
+					item: {
+						count: 1
+						id: "appflux:redstone_crystal"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1CF2B88A10FA5248"
+					item: {
+						count: 1
+						id: "appflux:charged_redstone"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5F6E6245254932C6"
+				"1BB5F07E59242D9F"
+			]
+			id: "3332EE1EE88F5656"
+			rewards: [
+				{
+					id: "1C46304A8385556F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "18075C84F6BF4EF7"
+					item: {
+						count: 1
+						id: "appflux:energy_processor_press"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"501225C5BE9A0D1F"
+				"3332EE1EE88F5656"
+				"5A38B63B2AFAF61C"
+			]
+			id: "1F694EF8341D11D3"
+			rewards: [
+				{
+					id: "135DC2132BC80B00"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1A5951A33E716A7C"
+					item: {
+						count: 1
+						id: "appflux:energy_processor"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1F694EF8341D11D3"
+				"1C56BCBFAE7708F5"
+			]
+			id: "11FB9C90C0B107C1"
+			rewards: [
+				{
+					id: "1342BE4FCA9B2470"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "11200BBCD6F4C675"
+					item: {
+						count: 1
+						id: "appflux:flux_accessor"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1F694EF8341D11D3"
+				"17C06901D179B075"
+			]
+			id: "1D6E1FDD01DAEA26"
+			rewards: [
+				{
+					id: "2895CB09F19BA780"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "5A8CB9CE141B2885"
+					item: {
+						count: 1
+						id: "appflux:fe_cell_housing"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3408F5D8B6199DE7"
+					item: {
+						count: 1
+						id: "appflux:fe_1k_cell"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"11FB9C90C0B107C1"
+				"11937D37086C196B"
+			]
+			id: "1F6862E7AEF69482"
+			optional: true
+			rewards: [
+				{
+					id: "3D025B5017BB30AD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "10AB603830C1891B"
+					item: {
+						count: 1
+						id: "appflux:induction_card"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"189FD5567B7FADD2"
+				"684629F92027B8FC"
+			]
+			id: "1798A4093E99DB76"
+			rewards: [
+				{
+					id: "2147BCBADC727221"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "10C9BA6017D61CD3"
+					item: {
+						count: 1
+						id: "appmek:chemical_storage_cell_1k"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"189FD5567B7FADD2"
+			]
+			id: "4E075E17DF48DB86"
+			rewards: [
+				{
+					id: "157DDA781891970F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "3C6F85CC8CFC43D5"
+					item: {
+						count: 1
+						id: "appex:experience_storage_cell_1k"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 10.75d
+		}
+		{
+			dependencies: [
+				"4E075E17DF48DB86"
+			]
+			id: "165192DA8F1970FC"
+			optional: true
+			rewards: [
+				{
+					id: "104E6D9234EBA592"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "195680E32450ECB7"
+					item: {
+						count: 1
+						id: "appex:experience_acceptor"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"189FD5567B7FADD2"
+				"4324474D53BF27F2"
+			]
+			id: "182D604CD91BCE38"
+			rewards: [
+				{
+					id: "2F1CD51C250F6CCD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "170343CFB714F7CD"
+					item: {
+						count: 1
+						id: "arseng:source_storage_cell_1k"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"182D604CD91BCE38"
+			]
+			id: "104DB2114BB0F7B6"
+			rewards: [
+				{
+					id: "666AF2DBE6116936"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4DFE67958D8760C3"
+					item: {
+						count: 1
+						id: "arseng:source_acceptor"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"182D604CD91BCE38"
+			]
+			id: "16F25C84F9B74C42"
+			optional: true
+			rewards: [
+				{
+					id: "574C6F98AF1292C3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "15B31FC11DF9B49D"
+					item: {
+						count: 1
+						id: "arseng:me_source_jar"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 10.75d
+		}
+		{
+			dependencies: [
+				"1733BB1D8B71CCF2"
+				"1798A4093E99DB76"
+				"4E075E17DF48DB86"
+				"182D604CD91BCE38"
+			]
+			hide_dependency_lines: true
+			id: "2C49CBF929A6C8DA"
+			optional: true
+			rewards: [
+				{
+					id: "3D16F91009FCBEB5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1A20E48BA72644D6"
+					item: {
+						count: 1
+						id: "appmek:chemical_p2p_tunnel"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "664309D3375DFE43"
+					item: {
+						count: 1
+						id: "appex:experience_p2p_tunnel"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "232A24C09136D10D"
+					item: {
+						count: 1
+						id: "arseng:source_p2p_tunnel"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "13DC61C26DCDF4CC"
+					item: {
+						count: 1
+						id: "arseng:spell_p2p_tunnel"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"1D32F3406BC6439D"
+				"1CF036AD2D12D3AF"
+			]
+			id: "16BD81F491F5C916"
+			rewards: [
+				{
+					id: "3E6E89E222697CCE"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "17D0A9CB0159D62A"
+					item: {
+						count: 1
+						id: "megacells:mega_crafting_unit"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "14622E22FB0EEF18"
+					item: {
+						count: 1
+						id: "megacells:1m_crafting_storage"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "11F5A4A20C91F251"
+					item: {
+						count: 1
+						id: "megacells:mega_crafting_accelerator"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"1D32F3406BC6439D"
+				"1387FD9C9EFF69F4"
+			]
+			id: "18B32FE44B970074"
+			rewards: [
+				{
+					id: "38EDACFA3FD8600C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3355EA2AE1820B62"
+					item: {
+						count: 1
+						id: "megacells:mega_pattern_provider"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"1D32F3406BC6439D"
+				"1325EFF17946EA20"
+			]
+			id: "260D4F8AA823C412"
+			rewards: [
+				{
+					id: "11CE39A43E15627C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7BE47E3BE1B05A5B"
+					item: {
+						count: 1
+						id: "whimsyplushies:energy_cell_adorable"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "11936EEB40EC31C1"
+					item: {
+						count: 1
+						id: "megacells:mega_energy_cell"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"1D32F3406BC6439D"
+				"449E058D7BAD17FD"
+			]
+			id: "122F60D48542DA45"
+			rewards: [
+				{
+					id: "44BDDC117C2B940B"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "1F2D167AFB192174"
+					item: {
+						count: 1
+						id: "megacells:bulk_item_cell"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"122F60D48542DA45"
+			]
+			id: "2CD251809D242C18"
+			optional: true
+			rewards: [
+				{
+					id: "11AE8FCEC9F05F5A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "4C77B1CF744480F2"
+					item: {
+						count: 1
+						id: "megacells:compression_card"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "142875F755481328"
+					item: {
+						count: 1
+						id: "megacells:decompression_module"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"1D32F3406BC6439D"
+				"449E058D7BAD17FD"
+			]
+			id: "16182F8580EF2467"
+			optional: true
+			rewards: [
+				{
+					id: "1F85B8181825A4C3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1C3856EB45298B0A"
+					item: {
+						count: 1
+						id: "megacells:cell_dock"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1D1B7164F0A75FAA"
+					item: {
+						count: 1
+						id: "megacells:portable_cell_workbench"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"11BC5E9CA695EA71"
+				"5997FA0AC97D43A8"
+			]
+			id: "1BF66187BE40C7E3"
+			optional: true
+			rewards: [
+				{
+					id: "16DBE929F251A80C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 8L
+					id: "149E7E93945B26C6"
+					item: {
+						count: 1
+						id: "megacells:sky_bronze_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1BCBD0D781F9F20C"
+					item: {
+						count: 1
+						id: "megacells:sky_osmium_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 10.75d
+		}
+		{
+			dependencies: [
+				"1D32F3406BC6439D"
+				"1798A4093E99DB76"
+				"1783F43967306DFC"
+			]
+			hide_dependency_lines: true
+			id: "1FFCE7BCEF514930"
+			optional: true
+			rewards: [
+				{
+					id: "6BDA68B6773272DF"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5A0692942CD9D1FD"
+					item: {
+						count: 1
+						id: "megacells:radioactive_chemical_cell"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 10.75d
+		}
+		{
+			dependencies: [
+				"5D752EF3BBAF2BC4"
+				"1798A4093E99DB76"
+				"182D604CD91BCE38"
+				"4E075E17DF48DB86"
+				"1D6E1FDD01DAEA26"
+			]
+			hide_dependency_lines: true
+			id: "1FAA403BEF68EC71"
+			optional: true
+			rewards: [
+				{
+					id: "17DE2112321321FF"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "50B6B262F9650730"
+					item: {
+						count: 1
+						id: "megacells:chemical_storage_cell_1m"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "4129A26495C3F97D"
+					item: {
+						count: 1
+						id: "megacells:source_storage_cell_1m"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "384C90E97012B336"
+					item: {
+						count: 1
+						id: "megacells:experience_storage_cell_1m"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1F04A8B4A2AE25FE"
+					item: {
+						count: 1
+						id: "appflux:fe_1m_cell"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 10.75d
+		}
+		{
+			dependencies: [
+				"18D6F5D8218F6F2C"
+				"1722FC1E9A5EBC1D"
+			]
+			id: "1F77D982875C7D08"
+			optional: true
+			rewards: [
+				{
+					id: "1F6353ABA2C6112F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "198D6CD265FC26A7"
+					item: {
+						count: 1
+						id: "mysticalagriculture:certus_quartz_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7CF3C8583B7DB160"
+					item: {
+						count: 1
+						id: "mysticalagriculture:fluix_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "4407BDB5B8A8F4A3"
+					item: {
+						count: 1
+						id: "mysticalagriculture:sky_stone_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 14.5d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"18D6F5D8218F6F2C"
+			]
+			id: "1903DDCEFC125D4B"
+			optional: true
+			rewards: [
+				{
+					id: "170C047D0EC957AF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "157151FD11F91E82"
+					type: "checkmark"
+				}
+			]
+			x: 16.0d
+			y: 8.25d
+		}
+	]
+	progression_mode: "flexible"
+}

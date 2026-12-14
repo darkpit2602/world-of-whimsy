@@ -11,15 +11,15 @@
   "toughness": 0.0,
   "knockbackResistance": 0.0,
   "curios": true,
-  "capacity": 10000000,
+  "capacity": 400000,
   "usage": 300,
-  "speedVertical": 0.61,
+  "speedVertical": 0.21,
   "accelVertical": 0.13,
-  "speedSideways": 0.15,
-  "speedHoverAscend": 0.34,
+  "speedSideways": 0.07,
+  "speedHoverAscend": 0.21,
   "speedHoverDescend": 0.25,
   "speedHover": 0.03,
-  "sprintSpeedMulti": 1.5,
-  "sprintSpeedMultiVertical": 1.25,
-  "sprintFuelMulti": 3.2
+  "sprintSpeedMulti": 1.17,
+  "sprintSpeedMultiVertical": 1.095,
+  "sprintFuelMulti": 3.0
 }

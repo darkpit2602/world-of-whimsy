@@ -1,0 +1,720 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "cataclysm"
+	group: "7FD6D59BBBDC0E33"
+	icon: {
+		count: 1
+		id: "cataclysm:the_incinerator"
+	}
+	id: "288B858148F6F2B6"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "18EADE86762B2568"
+			rewards: [
+				{
+					id: "634FB1E084340C85"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3730F9FB357E751C"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"18EADE86762B2568"
+			]
+			icon: {
+				count: 1
+				id: "cataclysm:flame_eye"
+			}
+			id: "16B8FC5ADC0684D0"
+			rewards: [
+				{
+					id: "17E2FC5574EE301C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_burning_arena"
+					criterion: ""
+					id: "1FB046458E1DDC5D"
+					type: "advancement"
+				}
+			]
+			x: 3.5d
+			y: -5.25d
+		}
+		{
+			dependencies: [
+				"16B8FC5ADC0684D0"
+			]
+			id: "112F0C39AB0190E4"
+			rewards: [
+				{
+					id: "28841B23356E3EA3"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "cataclysm:kill_ignis"
+					criterion: ""
+					id: "1BDE33DC1BCD35B3"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: -5.25d
+		}
+		{
+			dependencies: [
+				"18EADE86762B2568"
+			]
+			icon: {
+				count: 1
+				id: "cataclysm:monstrous_eye"
+			}
+			id: "1E023594AB0D3288"
+			rewards: [
+				{
+					id: "6DDD332FA99E47E3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_soul_black_smith"
+					criterion: ""
+					id: "114AE9258A975E99"
+					type: "advancement"
+				}
+			]
+			x: 3.5d
+			y: -3.75d
+		}
+		{
+			dependencies: [
+				"1E023594AB0D3288"
+			]
+			id: "14A1FA3C3BA51BB9"
+			rewards: [
+				{
+					id: "4D4296D762F7992E"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "cataclysm:kill_monstrosity"
+					criterion: ""
+					id: "10F5D30B893AB13B"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: -3.75d
+		}
+		{
+			dependencies: [
+				"18EADE86762B2568"
+			]
+			icon: {
+				count: 1
+				id: "cataclysm:void_eye"
+			}
+			id: "46831B3DD1E014BD"
+			rewards: [
+				{
+					id: "48396D9C35D93A6A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_ruined_citadel"
+					criterion: ""
+					id: "1F34A0BB4B0C8D86"
+					type: "advancement"
+				}
+			]
+			x: 3.5d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"46831B3DD1E014BD"
+			]
+			id: "119F675310951D46"
+			rewards: [
+				{
+					id: "178A4FF124C5449F"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "cataclysm:kill_ender_guardian"
+					criterion: ""
+					id: "1A3C1C6176ECF245"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"18EADE86762B2568"
+			]
+			icon: {
+				count: 1
+				id: "cataclysm:mech_eye"
+			}
+			id: "1709C75163AFAE2F"
+			rewards: [
+				{
+					id: "1045D28A38948D04"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_ancient_factory"
+					criterion: ""
+					id: "11BD54B453E52BA9"
+					type: "advancement"
+				}
+			]
+			x: 3.5d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"1709C75163AFAE2F"
+			]
+			id: "1C9E244A1CF524B1"
+			rewards: [
+				{
+					id: "41522DA4AFE4BFB1"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "cataclysm:kill_harbinger"
+					criterion: ""
+					id: "1722DE5F0091604E"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"18EADE86762B2568"
+			]
+			icon: {
+				count: 1
+				id: "cataclysm:abyss_eye"
+			}
+			id: "1086F1678BF3ACD4"
+			rewards: [
+				{
+					id: "1A023F6351854EC5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_sunken_city"
+					criterion: ""
+					id: "1951F0899DF2AB4C"
+					type: "advancement"
+				}
+			]
+			x: 3.5d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"1086F1678BF3ACD4"
+			]
+			id: "102B75CA3E54301A"
+			rewards: [
+				{
+					id: "1F65901CF6C00500"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "cataclysm:kill_leviathan"
+					criterion: ""
+					id: "48522DF1E4876715"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"18EADE86762B2568"
+			]
+			icon: {
+				count: 1
+				id: "cataclysm:desert_eye"
+			}
+			id: "6A53B75938ED46E6"
+			rewards: [
+				{
+					id: "124859CC6666775B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_cursed_pyramid"
+					criterion: ""
+					id: "1E2BB873CCD2111C"
+					type: "advancement"
+				}
+			]
+			x: 3.5d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"6A53B75938ED46E6"
+			]
+			id: "135E1987C97970AB"
+			rewards: [
+				{
+					id: "796E1A0D5554B687"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "cataclysm:kill_remnant"
+					criterion: ""
+					id: "30EC5CD95B160EA7"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"18EADE86762B2568"
+			]
+			icon: {
+				count: 1
+				id: "cataclysm:cursed_eye"
+			}
+			id: "175B0E13ABB70F46"
+			rewards: [
+				{
+					id: "1827B222B9929DE1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_frosted_prison"
+					criterion: ""
+					id: "1DE5BA35C1EC50D1"
+					type: "advancement"
+				}
+			]
+			x: 3.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"175B0E13ABB70F46"
+			]
+			id: "4BAF7A8509EF6C6A"
+			rewards: [
+				{
+					id: "714B6E6A9A3E1A91"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "cataclysm:kill_maledictus"
+					criterion: ""
+					id: "1616DB42DF85626E"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"18EADE86762B2568"
+			]
+			icon: {
+				count: 1
+				id: "cataclysm:storm_eye"
+			}
+			id: "70E21984B1EA7940"
+			rewards: [
+				{
+					id: "112F391C74850326"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_acropolis"
+					criterion: ""
+					id: "10785CA488B01B8B"
+					type: "advancement"
+				}
+			]
+			x: 3.5d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"70E21984B1EA7940"
+			]
+			id: "14849FAE6C09C809"
+			rewards: [
+				{
+					id: "1FC0D27C0DAAB9B9"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "cataclysm:kill_scylla"
+					criterion: ""
+					id: "4E10C295829A7082"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"112F0C39AB0190E4"
+				"14A1FA3C3BA51BB9"
+				"119F675310951D46"
+				"1C9E244A1CF524B1"
+				"102B75CA3E54301A"
+				"135E1987C97970AB"
+				"4BAF7A8509EF6C6A"
+				"14849FAE6C09C809"
+			]
+			hide_dependency_lines: true
+			dependency_requirement: "one_completed"
+			id: "1EFF6E02CA10EFF4"
+			optional: true
+			rewards: [
+				{
+					id: "686AB9133A3AA3AE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1A3A49F37FCE884F"
+					item: {
+						count: 1
+						id: "whimsytcg:cataclysm_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"112F0C39AB0190E4"
+				"14A1FA3C3BA51BB9"
+				"119F675310951D46"
+				"1C9E244A1CF524B1"
+			]
+			hide_dependency_lines: true
+			dependency_requirement: "one_completed"
+			id: "1C31A1AE7F8F485E"
+			optional: true
+			rewards: [
+				{
+					id: "1F1DE262DFFB95B2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "heart"
+			tasks: [
+				{
+					count: 1L
+					id: "1690937DFC281E42"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsyplushies:ignis_plushie)item(whimsyplushies:netherite_monstrosity_plushie)item(whimsyplushies:ender_guardian_plushie)item(whimsyplushies:the_harbinger_plushie))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"112F0C39AB0190E4"
+				"14A1FA3C3BA51BB9"
+				"119F675310951D46"
+				"1C9E244A1CF524B1"
+				"102B75CA3E54301A"
+				"135E1987C97970AB"
+				"4BAF7A8509EF6C6A"
+				"14849FAE6C09C809"
+			]
+			id: "50A761E6E17C22CB"
+			rewards: [
+				{
+					id: "7ED5DA772D840690"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					advancement: "cataclysm:kill_all_bosses"
+					criterion: ""
+					id: "527CDB181FDF841B"
+					type: "advancement"
+				}
+			]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"18EADE86762B2568"
+			]
+			id: "7B628614D052E5F2"
+			optional: true
+			rewards: [
+				{
+					id: "5D519C5E49982677"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "14859F8806617094"
+					item: {
+						count: 1
+						id: "lendersdelight:crystallized_coral_roll"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"7B628614D052E5F2"
+			]
+			id: "1CD909A64FD7598E"
+			optional: true
+			rewards: [
+				{
+					id: "152FECE33FA45848"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5DBD15CC576D1EEB"
+					item: {
+						count: 1
+						id: "lendersdelight:lionfish_roll"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"1CD909A64FD7598E"
+			]
+			id: "1AF4EB39F674C991"
+			optional: true
+			rewards: [
+				{
+					id: "1C93C5874BC9642D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3FAC29926874DFBC"
+					item: {
+						count: 1
+						id: "lendersdelight:black_steel_knife"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"1AF4EB39F674C991"
+			]
+			id: "2852A52600005497"
+			optional: true
+			rewards: [
+				{
+					id: "7D121A236E55CA26"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "68331A1035B83105"
+					item: {
+						count: 1
+						id: "lendersdelight:red_coral_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"2852A52600005497"
+			]
+			id: "18D3E12C460C941D"
+			optional: true
+			rewards: [
+				{
+					id: "1B1D627401FBC4F5"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "118E6EBC3E326AF5"
+					item: {
+						count: 1
+						id: "lendersdelight:ender_blood_glazed_maledictus_heart"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"18D3E12C460C941D"
+			]
+			id: "18A67F7DB89D1E8D"
+			optional: true
+			rewards: [
+				{
+					id: "14BA645FE8DE8500"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "1A7947CA4D4CCD0F"
+					item: {
+						count: 1
+						id: "lendersdelight:pasta_with_witherite"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 7.0d
+		}
+	]
+	progression_mode: "flexible"
+}

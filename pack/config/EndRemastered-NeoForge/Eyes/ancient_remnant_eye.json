@@ -1,0 +1,8 @@
+{
+  "id": "ancient_remnant_eye",
+  "rarity": "epic",
+  "loot_to_inject_id": "whimsy:boss_eyes/ancient_remnant_eye",
+  "loot_tables_id": [
+    "cataclysm:entities/ancient_remnant"
+  ]
+}

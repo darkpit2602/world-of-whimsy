@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "veggiesdelight"
+    }
+  ],
+  "item": "veggiesdelight:turnip_cake",
+  "category": "dessert",
+  "price": 21,
+  "product_type": "farmer",
+  "flavors": []
+}

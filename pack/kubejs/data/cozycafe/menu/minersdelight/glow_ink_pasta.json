@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "minersdelight"
+    }
+  ],
+  "item": "minersdelight:glow_ink_pasta",
+  "category": "main",
+  "price": 28,
+  "flavors": []
+}

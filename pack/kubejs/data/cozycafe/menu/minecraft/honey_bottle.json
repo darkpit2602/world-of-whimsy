@@ -1,0 +1,8 @@
+{
+  "item": "minecraft:honey_bottle",
+  "category": "drink",
+  "price": 2,
+  "flavors": [
+    "sweet"
+  ]
+}

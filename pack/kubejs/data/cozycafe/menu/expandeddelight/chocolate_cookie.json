@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "expandeddelight"
+    }
+  ],
+  "item": "expandeddelight:chocolate_cookie",
+  "category": "dessert",
+  "price": 1,
+  "flavors": []
+}

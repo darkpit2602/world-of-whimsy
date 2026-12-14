@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "biomeswevegone"
+    }
+  ],
+  "item": "biomeswevegone:cooked_white_puffball_cap",
+  "category": "main",
+  "price": 3,
+  "flavors": []
+}

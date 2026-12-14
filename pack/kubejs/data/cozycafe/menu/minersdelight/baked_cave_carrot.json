@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "minersdelight"
+    }
+  ],
+  "item": "minersdelight:baked_cave_carrot",
+  "category": "main",
+  "price": 3,
+  "flavors": []
+}

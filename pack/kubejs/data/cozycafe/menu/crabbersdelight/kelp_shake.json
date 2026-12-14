@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "crabbersdelight"
+    }
+  ],
+  "item": "crabbersdelight:kelp_shake",
+  "category": "main",
+  "price": 19,
+  "product_type": "farmer",
+  "flavors": []
+}

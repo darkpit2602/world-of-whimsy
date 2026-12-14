@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "item": "croptopia:spaghetti_squash",
+  "category": "main",
+  "price": 128,
+  "flavors": []
+}

@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vinery"
+    }
+  ],
+  "item": "vinery:magnetic_wine",
+  "category": "drink",
+  "price": 15,
+  "product_type": "artisan",
+  "flavors": [],
+  "bottle_drink": true,
+  "bottle": "vinery:wine_bottle"
+}

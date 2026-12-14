@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "minersdelight"
+    }
+  ],
+  "item": "minersdelight:crunchy_bar",
+  "category": "main",
+  "price": 23,
+  "flavors": []
+}

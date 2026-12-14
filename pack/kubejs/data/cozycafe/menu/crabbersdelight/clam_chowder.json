@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "crabbersdelight"
+    }
+  ],
+  "item": "crabbersdelight:clam_chowder",
+  "category": "main",
+  "price": 32,
+  "product_type": "farmer",
+  "flavors": []
+}

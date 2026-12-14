@@ -1,0 +1,13 @@
+name = "Immersive Damage Indicators"
+filename = "immersivedamageindicators-2.0.0+1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/tTKSJOdG/versions/Phkoc3KH/immersivedamageindicators-2.0.0%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "4d778386f042b98bbf5f2e7d70aea40e533587afc4b05e9a648c598efa241d84690c1ec36f3f9aa36eab76a6fea43ba314baa8056e29c58dadece72f5c1c0023"
+
+[update]
+[update.modrinth]
+mod-id = "tTKSJOdG"
+version = "Phkoc3KH"

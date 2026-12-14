@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "item": "croptopia:lemon_chicken",
+  "category": "main",
+  "price": 56,
+  "flavors": []
+}

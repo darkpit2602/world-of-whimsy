@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "minersdelight"
+    }
+  ],
+  "item": "minersdelight:tentacles_on_a_stick",
+  "category": "main",
+  "price": 18,
+  "flavors": []
+}

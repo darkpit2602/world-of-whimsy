@@ -1,0 +1,36 @@
+{
+  "parent": "endrem:main/aptrgangr_eye",
+  "display": {
+    "icon": {
+      "id": "endrem:coralssus_eye",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.whimsy.boss_eyes.coralssus.title"
+    },
+    "description": {
+      "translate": "advancements.whimsy.boss_eyes.coralssus.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "coralssus_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:coralssus_eye"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "coralssus_eye"
+    ]
+  ]
+}

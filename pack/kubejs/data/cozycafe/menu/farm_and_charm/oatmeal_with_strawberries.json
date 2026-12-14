@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farm_and_charm"
+    }
+  ],
+  "item": "farm_and_charm:oatmeal_with_strawberries",
+  "category": "main",
+  "price": 5,
+  "product_type": "farmer",
+  "flavors": []
+}

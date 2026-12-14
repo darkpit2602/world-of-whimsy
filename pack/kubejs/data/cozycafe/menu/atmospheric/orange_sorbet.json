@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "atmospheric"
+    }
+  ],
+  "item": "atmospheric:orange_sorbet",
+  "category": "dessert",
+  "price": 9,
+  "product_type": "farmer",
+  "flavors": []
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "refurbished_furniture"
+    }
+  ],
+  "item": "refurbished_furniture:cooked_vegetable_pizza",
+  "category": "main",
+  "price": 24,
+  "product_type": "farmer",
+  "flavors": []
+}

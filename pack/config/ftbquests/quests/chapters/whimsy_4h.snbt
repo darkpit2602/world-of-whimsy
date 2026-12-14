@@ -1,0 +1,960 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "whimsy_4h"
+	group: "1646D25AFEB837DD"
+	icon: {
+		count: 1
+		id: "whimsy4h:rabbit_trophy_gold"
+	}
+	id: "49CB9E437737939D"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "113DCC3846B57C1E"
+			rewards: [
+				{
+					id: "1D050C5C3E04C9CB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "74F3749FAF4E99CF"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"113DCC3846B57C1E"
+			]
+			id: "7C93B2D9BC4DEEA7"
+			rewards: [
+				{
+					id: "4DB5AC90CC78A372"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "11063D7BE6BC022D"
+					item: {
+						count: 1
+						id: "whimsy4h:rabbit_show_board"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					id: "316248383F26DB93"
+					type: "checkmark"
+				}
+			]
+			x: 1.5d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"7C93B2D9BC4DEEA7"
+			]
+			id: "1243A10F6B3AEB48"
+			rewards: [
+				{
+					id: "165964AA4B42E7BB"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3678E49B98C0131A"
+					item: {
+						count: 1
+						id: "whimsy4h:rabbit_hutch"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "194D54DED84E1D26"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"7C93B2D9BC4DEEA7"
+			]
+			id: "170860CCA3260322"
+			rewards: [
+				{
+					id: "118FAF4A8F00861B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1D250E8946E1BBC8"
+					item: {
+						count: 16
+						id: "whimsy4h:picket_fence"
+					}
+					type: "item"
+				}
+				{
+					id: "19A1BFAA047D847D"
+					item: {
+						count: 1
+						id: "whimsy4h:picket_fence_gate"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1BE8BBB612010968"
+					type: "checkmark"
+				}
+			]
+			x: 4.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1243A10F6B3AEB48"
+			]
+			id: "1F44D578D2CB3DFD"
+			rewards: [
+				{
+					id: "6E67CA8383776EA7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1E412D6EAC851B3F"
+					item: {
+						count: 1
+						id: "whimsyplushies:holland_lop_plushie"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3506C554E9B4C3A9"
+					type: "checkmark"
+				}
+			]
+			x: 4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"170860CCA3260322"
+				"1F44D578D2CB3DFD"
+			]
+			id: "7F72EE99F5A71411"
+			rewards: [
+				{
+					id: "682C55BD33386397"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "74CB9E0565C41E0E"
+					item: {
+						count: 1
+						id: "whimsy4h:pedigree_paper"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"7F72EE99F5A71411"
+			]
+			id: "1CA9C0328EE21B49"
+			optional: true
+			rewards: [
+				{
+					id: "125FD34DC2631FC3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7048A553809F1657"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"18EE253258DFA95E"
+			]
+			id: "135B50EA762BD7F3"
+			optional: true
+			rewards: [
+				{
+					id: "11B3BDAB5BDA662C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "479E7D3777D044FA"
+					type: "checkmark"
+				}
+			]
+			x: 10.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1243A10F6B3AEB48"
+			]
+			id: "4A9FFA3CEB39341C"
+			rewards: [
+				{
+					id: "18B98E1F9223E3C4"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "12DB1CC4469D4587"
+					item: {
+						count: 1
+						id: "whimsy4h:rabbit_hay_rack"
+					}
+					type: "item"
+				}
+				{
+					id: "44FACB12FCF2F86D"
+					item: {
+						count: 1
+						id: "whimsy4h:rabbit_water_bottle"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 8L
+					id: "15E76877D93D0DD1"
+					item: {
+						count: 1
+						id: "whimsy4h:quality_rabbit_feed"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"4A9FFA3CEB39341C"
+			]
+			id: "7C31E708B8771B65"
+			rewards: [
+				{
+					id: "2E1028048D368927"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "175B6782B969334F"
+					item: {
+						count: 1
+						id: "whimsy4h:grooming_brush"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "133902994D8C567F"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"7C31E708B8771B65"
+			]
+			id: "11231B52BDF08C2A"
+			rewards: [
+				{
+					id: "284DA476407729D0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1BED2238A0790101"
+					item: {
+						count: 1
+						id: "whimsy4h:rabbit_hay_ball"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "4C686DD5BB70D0B4"
+					type: "checkmark"
+				}
+			]
+			x: 9.0d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"7F72EE99F5A71411"
+			]
+			id: "18EE253258DFA95E"
+			rewards: [
+				{
+					id: "5586BDB62D2A02D9"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "153CD16EC7A839B3"
+					item: {
+						count: 1
+						id: "whimsy4h:judges_eye"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "17D508012260ADAC"
+					type: "checkmark"
+				}
+			]
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"11231B52BDF08C2A"
+				"18EE253258DFA95E"
+			]
+			id: "1021AABF29EED103"
+			rewards: [
+				{
+					id: "36C06E66B86C914C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1D302E2B89BEE303"
+					type: "checkmark"
+				}
+			]
+			x: 10.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"7F72EE99F5A71411"
+			]
+			id: "1A1DC0036A119338"
+			rewards: [
+				{
+					id: "1E6A3A248A0AA166"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1C2AF1769D515139"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1A1DC0036A119338"
+			]
+			id: "1E8F503361606C8F"
+			rewards: [
+				{
+					id: "1A6E624AB75BC48A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "44898DAA665C404D"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsy4h:ribbon_blue)item(whimsy4h:ribbon_red)item(whimsy4h:ribbon_white)item(whimsy4h:ribbon_pink)item(whimsy4h:ribbon_yellow)item(whimsy4h:ribbon_green))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1E8F503361606C8F"
+			]
+			id: "1856F6EC2EE74A87"
+			rewards: [
+				{
+					id: "3239F785A191283F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "10178BE460400DCC"
+					item: {
+						count: 1
+						id: "whimsy4h:ribbon_blue"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1856F6EC2EE74A87"
+			]
+			id: "1DAB18001AEB2772"
+			rewards: [
+				{
+					id: "156675F49F556732"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1CB62D4F922AB1F2"
+					item: {
+						count: 1
+						id: "whimsy4h:rosette_lavender"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1856F6EC2EE74A87"
+			]
+			id: "1A5DE182A68DDA2F"
+			optional: true
+			rewards: [
+				{
+					id: "16CF1A972954146A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1DBA90CC5BD42F00"
+					item: {
+						count: 1
+						id: "whimsy4h:rosette_blue"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1DAB18001AEB2772"
+			]
+			id: "7B38C15833B98317"
+			rewards: [
+				{
+					id: "7E9FE4E8FE520BCE"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "5848F8BF5D070D2A"
+					item: {
+						count: 1
+						id: "whimsy4h:rosette_purple"
+					}
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"135B50EA762BD7F3"
+				"1A1DC0036A119338"
+			]
+			id: "125C75B55A5CF89D"
+			rewards: [
+				{
+					id: "13E5C8AE9F525D62"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1DF6BB0133EB5A95"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"7B38C15833B98317"
+				"125C75B55A5CF89D"
+			]
+			id: "77E98A4B91836DC1"
+			rewards: [
+				{
+					id: "172A385DC9346909"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "1A3DABCDFE2E51C7"
+					item: {
+						count: 1
+						id: "whimsy4h:rabbit_trophy_silver"
+					}
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"77E98A4B91836DC1"
+				"1021AABF29EED103"
+			]
+			id: "1B5864656A816437"
+			rewards: [
+				{
+					id: "49187FF4808C8019"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 2.5d
+			tasks: [
+				{
+					count: 1L
+					id: "556D196AFBB1FF1E"
+					item: {
+						count: 1
+						id: "whimsy4h:rabbit_trophy_gold"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"7B38C15833B98317"
+			]
+			id: "385E63D2A0909E92"
+			optional: true
+			rewards: [
+				{
+					id: "1F9BB7C948D4A7CA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "32019DE9C9F62369"
+					item: {
+						count: 1
+						id: "whimsy4h:rabbit_trophy_bronze"
+					}
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			id: "172470996494C5CE"
+			rewards: [
+				{
+					id: "170F3C34B7F03C74"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "30498245DD85530A"
+					item: {
+						count: 1
+						id: "whimsy4h:cow_show_board"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "whimsy4h:first_cow_settled"
+					criterion: ""
+					id: "192FEE5DA92177C7"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"172470996494C5CE"
+			]
+			id: "697E676BF272CABB"
+			rewards: [
+				{
+					id: "1C9DB12CB1A2505A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "14080452E6569948"
+					item: {
+						count: 1
+						id: "minecraft:hay_block"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1537025F1FE83BED"
+					item: {
+						count: 1
+						id: "minecraft:lead"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"172470996494C5CE"
+			]
+			id: "35ABF05EC33FAE7A"
+			rewards: [
+				{
+					id: "5DB98238F6B8BD97"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "191EA341F189B7A8"
+					item: {
+						count: 1
+						id: "whimsy4h:pedigree_paper"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"35ABF05EC33FAE7A"
+			]
+			id: "15A885BD3171D5ED"
+			rewards: [
+				{
+					id: "1AC40140A44CA2AB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1DD1EDC7C498FD4D"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsy4h:cow_ribbon_blue)item(whimsy4h:cow_ribbon_red)item(whimsy4h:cow_ribbon_white)item(whimsy4h:cow_ribbon_pink)item(whimsy4h:cow_ribbon_yellow)item(whimsy4h:cow_ribbon_green)item(whimsy4h:cow_ribbon_orange)item(whimsy4h:cow_ribbon_purple))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"15A885BD3171D5ED"
+			]
+			id: "161C47F3E9DDE782"
+			rewards: [
+				{
+					id: "662D253A0EB56DA0"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7976C083704CB256"
+					item: {
+						count: 1
+						id: "whimsy4h:cow_ribbon_purple"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"161C47F3E9DDE782"
+			]
+			id: "1C87654CB812929D"
+			rewards: [
+				{
+					id: "17F621946FE58C16"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "230416A6DC2FF572"
+					item: {
+						count: 1
+						id: "whimsyplushies:cow_temperate_plushie"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4617B07DDA15BD50"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsy4h:cow_rosette_purple)item(whimsy4h:cow_rosette_lavender))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"15A885BD3171D5ED"
+			]
+			id: "1047915BF1C54A76"
+			optional: true
+			rewards: [
+				{
+					id: "1AD68A0F6FCB9488"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "185758B69BB63AA6"
+					item: {
+						count: 1
+						id: "whimsy4h:cow_rosette_blue"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"1C87654CB812929D"
+			]
+			id: "18857F0DCC128248"
+			rewards: [
+				{
+					id: "1EDEF48CB5BAAB91"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "34F4C64BE4A99375"
+					item: {
+						count: 1
+						id: "whimsy4h:cow_trophy_bronze"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"18857F0DCC128248"
+			]
+			id: "157E6EB427F1BF32"
+			rewards: [
+				{
+					id: "73D1CFEDBC266541"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "162DBD4A4A0FB843"
+					item: {
+						count: 1
+						id: "whimsy4h:cow_trophy_silver"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"157E6EB427F1BF32"
+			]
+			id: "6E1BDFF1463DB9C7"
+			rewards: [
+				{
+					id: "33F63373FBFD7B88"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "171EF7049C8338A6"
+					item: {
+						count: 1
+						id: "whimsy4h:cow_trophy_gold"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 8.25d
+		}
+	]
+	progression_mode: "flexible"
+}

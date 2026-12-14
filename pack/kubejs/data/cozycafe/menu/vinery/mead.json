@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vinery"
+    }
+  ],
+  "item": "vinery:mead",
+  "category": "drink",
+  "price": 25,
+  "product_type": "artisan",
+  "flavors": [],
+  "bottle_drink": true,
+  "bottle": "vinery:wine_bottle"
+}

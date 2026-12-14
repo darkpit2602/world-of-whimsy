@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mynethersdelight"
+    }
+  ],
+  "item": "mynethersdelight:cooked_loin",
+  "category": "main",
+  "price": 3,
+  "flavors": []
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "candlelight"
+    }
+  ],
+  "item": "candlelight:roasted_lamb_with_lettuce",
+  "category": "main",
+  "price": 21,
+  "product_type": "farmer",
+  "flavors": []
+}

@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewery"
+    }
+  ],
+  "item": "brewery:beer_haley",
+  "category": "drink",
+  "price": 38,
+  "product_type": "artisan",
+  "flavors": [],
+  "bottle_drink": true,
+  "bottle": "brewery:beer_mug"
+}

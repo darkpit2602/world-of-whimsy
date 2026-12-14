@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "item": "farmersdelight:rice_roll_medley_block",
+  "category": "main",
+  "price": 128,
+  "product_type": "farmer",
+  "flavors": []
+}

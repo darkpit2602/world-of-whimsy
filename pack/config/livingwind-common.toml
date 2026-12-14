@@ -1,0 +1,14 @@
+# Living Wind: World of Whimsy settings (only the keys we change; NeoForge adds every other key with its default).
+# Leaves: we keep Living Wind's own falling leaves (client default fallingLeavesSource = LIVING_WIND), Juliet's pick B.
+
+[mekanismWind]
+	# Mekanism wind generators follow Living Wind at half strength (default 1.0), so calm days don't starve a setup.
+	enabled = true
+	influence = 0.5
+
+[createWindmills]
+	# Create windmill bearings speed up and slow down with the wind, but never below half or above 1.5x speed
+	# (defaults 0.05 and 2.5: farms nearly stopped on calm days).
+	enabled = true
+	minimumMultiplier = 0.5
+	maximumMultiplier = 1.5

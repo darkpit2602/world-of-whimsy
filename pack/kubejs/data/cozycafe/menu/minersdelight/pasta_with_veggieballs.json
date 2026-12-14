@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "minersdelight"
+    }
+  ],
+  "item": "minersdelight:pasta_with_veggieballs",
+  "category": "main",
+  "price": 43,
+  "flavors": []
+}

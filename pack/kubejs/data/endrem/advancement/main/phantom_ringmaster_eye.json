@@ -1,0 +1,36 @@
+{
+  "parent": "endrem:main/root",
+  "display": {
+    "icon": {
+      "id": "endrem:phantom_ringmaster_eye",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.whimsy.boss_eyes.phantom_ringmaster.title"
+    },
+    "description": {
+      "translate": "advancements.whimsy.boss_eyes.phantom_ringmaster.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "phantom_ringmaster_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:phantom_ringmaster_eye"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "phantom_ringmaster_eye"
+    ]
+  ]
+}

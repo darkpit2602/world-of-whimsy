@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farm_and_charm"
+    }
+  ],
+  "item": "farm_and_charm:pasta_with_onion_sauce",
+  "category": "main",
+  "price": 4,
+  "product_type": "farmer",
+  "flavors": []
+}

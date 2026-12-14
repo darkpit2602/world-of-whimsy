@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "antarchy"
+    }
+  ],
+  "item": "antarchy:cooked_bug_meat",
+  "category": "main",
+  "price": 3,
+  "flavors": []
+}

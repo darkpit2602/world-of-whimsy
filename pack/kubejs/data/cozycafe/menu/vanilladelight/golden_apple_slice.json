@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vanilladelight"
+    }
+  ],
+  "item": "vanilladelight:golden_apple_slice",
+  "category": "main",
+  "price": 20,
+  "flavors": []
+}

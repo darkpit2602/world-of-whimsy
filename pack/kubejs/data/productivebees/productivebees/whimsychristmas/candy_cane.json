@@ -1,0 +1,15 @@
+{
+  "primaryColor": "#e8283a",
+  "secondaryColor": "#ffffff",
+  "particleColor": "#ff6f7d",
+  "flowerTag": "productivebees:flowers/candy_cane",
+  "size": 0.8,
+  "selfbreed": false,
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "whimsychristmas"
+    }
+  ],
+  "beeTexture": "productivebees:textures/entity/bee/candy_cane/bee"
+}

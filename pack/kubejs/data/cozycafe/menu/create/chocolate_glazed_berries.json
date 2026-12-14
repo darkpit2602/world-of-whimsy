@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "item": "create:chocolate_glazed_berries",
+  "category": "dessert",
+  "price": 18,
+  "product_type": "farmer",
+  "flavors": []
+}

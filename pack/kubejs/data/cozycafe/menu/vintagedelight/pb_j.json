@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vintagedelight"
+    }
+  ],
+  "item": "vintagedelight:pb_j",
+  "category": "main",
+  "price": 18,
+  "product_type": "farmer",
+  "flavors": []
+}

@@ -1,0 +1,3 @@
+[wave_gate]
+	#Off in World of Whimsy: the Wave Gate plays any web URL on a TV, which we do not want on a public server.
+	enabled = false

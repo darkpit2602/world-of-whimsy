@@ -1,0 +1,10 @@
+Antarchy apple cows (2026-12-08, Juliet: "we def just need to make sure we tweak the cow situation")
+
+kubejs/data/antarchy/neoforge/biome_modifier/apple_cow_spawns.json and golden_apple_cow_spawns.json replace
+Antarchy's own biome modifiers with "neoforge:none", so Apple Cows and Golden Apple Cows no longer wander every
+plains, forest and taiga (Antarchy gave them weight 10, as common as vanilla cows used to be).
+They still live in Antarchy's Apple Cow Orchards (a plains structure with its cows placed in it), and spawn eggs work.
+
+Whimsy 4H is safe either way: it only handles the exact minecraft:cow type (Cattle.isCow, and CowRenderer is
+registered for EntityType.COW), so apple cows get no genes, sex, 4H model or show records, and can't breed with
+vanilla cows (vanilla canMate needs the same class).

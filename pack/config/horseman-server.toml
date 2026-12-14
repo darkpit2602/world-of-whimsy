@@ -86,7 +86,7 @@
 
 [free_camera]
 	#While horse is stationary - allow moving camera freely, without rotating the horse. Default: true
-	enabled = true
+	enabled = false
 	#Threshold in degrees after which horse will follow player rotation. Default: 100
 	# Default: 100.0
 	# Range: 0.0 ~ 180.0

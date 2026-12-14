@@ -1,0 +1,9 @@
+type = panorama
+
+panorama-meta {
+  name = whimsy_christmas_market
+  speed = 1.0
+  fov = 85.0
+  angle = 6.0
+  start_rotation = 0
+}

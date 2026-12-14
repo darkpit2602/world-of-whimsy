@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "veggiesdelight"
+    }
+  ],
+  "item": "veggiesdelight:garlic_stuffed_mushrooms",
+  "category": "main",
+  "price": 21,
+  "product_type": "farmer",
+  "flavors": []
+}

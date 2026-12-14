@@ -1,0 +1,762 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "twelve_eyes"
+	group: "7FD6D59BBBDC0E33"
+	icon: {
+		count: 1
+		id: "minecraft:end_portal_frame"
+	}
+	id: "17F79759A9D914E5"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "minecraft:ender_eye"
+			}
+			id: "2074D431A4B00D1E"
+			rewards: [
+				{
+					id: "7033001D0AEB825C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "145FE8FDA381E2CB"
+					type: "checkmark"
+				}
+			]
+			x: -8.5d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"2074D431A4B00D1E"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "minecraft:amethyst_cluster"
+			}
+			id: "31008CED59E7723C"
+			rewards: [
+				{
+					id: "166E773E4D199296"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "442DD7E91B7B8723"
+					structure: "cataclysm:amethyst_nest"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"2074D431A4B00D1E"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "cataclysm:desert_eye"
+			}
+			id: "2226F8F818753B6E"
+			rewards: [
+				{
+					id: "1EF32553FC90E469"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_cursed_pyramid"
+					criterion: ""
+					id: "17634C3093F82CC0"
+					type: "advancement"
+				}
+			]
+			x: 4.95d
+			y: -4.95d
+		}
+		{
+			dependencies: [
+				"2074D431A4B00D1E"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "cataclysm:cursed_eye"
+			}
+			id: "1CD35BA8A37B6DA7"
+			rewards: [
+				{
+					id: "5DB25727C61AB181"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_frosted_prison"
+					criterion: ""
+					id: "201250D88451F7BA"
+					type: "advancement"
+				}
+			]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2074D431A4B00D1E"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "cataclysm:abyss_eye"
+			}
+			id: "422872E23C00D191"
+			rewards: [
+				{
+					id: "128A5C38A59ED0D7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_sunken_city"
+					criterion: ""
+					id: "6A40448D7FC4EE48"
+					type: "advancement"
+				}
+			]
+			x: 6.06d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"2074D431A4B00D1E"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "antarchy:brown_ant_nest"
+			}
+			id: "604F133F1EF9C33C"
+			rewards: [
+				{
+					id: "1150DB747796635E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "antarchy:visit_elythia"
+					criterion: ""
+					id: "16B48DC80C7FAEAE"
+					type: "advancement"
+				}
+			]
+			x: 2.2d
+			y: 8.21d
+		}
+		{
+			dependencies: [
+				"604F133F1EF9C33C"
+			]
+			icon: {
+				count: 1
+				id: "antarchy:basilisk_fang"
+			}
+			id: "1114CEBF0C80E799"
+			rewards: [
+				{
+					id: "5881DCEFA44087EB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1FB97AB58D3CA871"
+					structure: "antarchy:basilisk_lair"
+					type: "structure"
+				}
+			]
+			x: 3.5d
+			y: 6.06d
+		}
+		{
+			dependencies: [
+				"2074D431A4B00D1E"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "cataclysm:mech_eye"
+			}
+			id: "120D9C763B280E97"
+			rewards: [
+				{
+					id: "11AE9A881C803D87"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "cataclysm:find_ancient_factory"
+					criterion: ""
+					id: "1C45BAE68E5DD4E8"
+					type: "advancement"
+				}
+			]
+			x: -4.95d
+			y: 4.95d
+		}
+		{
+			dependencies: [
+				"2074D431A4B00D1E"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "irons_spellbooks:wayward_compass"
+			}
+			id: "487E0E5461415AAA"
+			rewards: [
+				{
+					id: "16429E28343D5B1E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "irons_spellbooks:irons_spellbooks/enter_catacombs"
+					criterion: ""
+					id: "1B1DE13D78B9C0FE"
+					type: "advancement"
+				}
+			]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2074D431A4B00D1E"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "whimsymobs:twisted_clown_spawn_egg"
+			}
+			id: "1A664952BA0B355E"
+			rewards: [
+				{
+					id: "61575269045A5D04"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					entity: "whimsymobs:twisted_clown"
+					id: "1CBD09C3BA16E3EA"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -3.5d
+			y: -6.06d
+		}
+		{
+			dependencies: [
+				"31008CED59E7723C"
+			]
+			id: "5B45B2F000D003D8"
+			rewards: [
+				{
+					id: "1D349230287B33E7"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "1C113AFD3132E192"
+					item: {
+						count: 1
+						id: "whimsytcg:cataclysm_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "56E724214F0C68A0"
+					item: {
+						count: 1
+						id: "endrem:amethyst_crab_eye"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"2226F8F818753B6E"
+			]
+			id: "3280CB4E4C49D7D4"
+			rewards: [
+				{
+					id: "376B327EDEBC5A19"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "1B37DF1A30704882"
+					item: {
+						count: 1
+						id: "whimsytcg:cataclysm_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "1B6D6F82B874BD88"
+					item: {
+						count: 1
+						id: "endrem:kobolediator_eye"
+					}
+					type: "item"
+				}
+			]
+			x: 2.25d
+			y: -3.9d
+		}
+		{
+			dependencies: [
+				"2226F8F818753B6E"
+			]
+			id: "751DF775F4AAAAD4"
+			rewards: [
+				{
+					id: "1C8E3A1387F6C2C0"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "6D97112C73CB5040"
+					item: {
+						count: 1
+						id: "whimsytcg:cataclysm_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "1228933B4AE23F35"
+					item: {
+						count: 1
+						id: "endrem:ancient_remnant_eye"
+					}
+					type: "item"
+				}
+			]
+			x: 3.9d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"1CD35BA8A37B6DA7"
+			]
+			id: "1165266513B9990A"
+			rewards: [
+				{
+					id: "12DFCCCECDDDD209"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "75313F8C5A3DC8B2"
+					item: {
+						count: 1
+						id: "whimsytcg:cataclysm_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "4A7994450E860E2C"
+					item: {
+						count: 1
+						id: "endrem:aptrgangr_eye"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"422872E23C00D191"
+			]
+			id: "1ECB0BE719D4A19B"
+			rewards: [
+				{
+					id: "2C2AA2B3DBFEC014"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "12CAE1E44BC55358"
+					item: {
+						count: 1
+						id: "whimsytcg:cataclysm_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "18620E4D16A13B3E"
+					item: {
+						count: 1
+						id: "endrem:coralssus_eye"
+					}
+					type: "item"
+				}
+			]
+			x: 3.9d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"1114CEBF0C80E799"
+			]
+			id: "1CD05D8702E6FA22"
+			rewards: [
+				{
+					id: "167CB879AC79CBAA"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "12BD397EDD171462"
+					item: {
+						count: 1
+						id: "whimsytcg:critters_of_the_realm_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "1F6070020D8EA4A4"
+					item: {
+						count: 1
+						id: "endrem:basilisk_eye"
+					}
+					type: "item"
+				}
+			]
+			x: 2.25d
+			y: 3.9d
+		}
+		{
+			dependencies: [
+				"604F133F1EF9C33C"
+			]
+			id: "2219678B86B141B6"
+			rewards: [
+				{
+					id: "447D4073DE25E5C6"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "1D062A0E12FD32D2"
+					item: {
+						count: 1
+						id: "whimsytcg:critters_of_the_realm_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "11157795946372B8"
+					item: {
+						count: 1
+						id: "endrem:brutalfly_eye"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"120D9C763B280E97"
+			]
+			id: "1DD1783B5725224F"
+			rewards: [
+				{
+					id: "15640F3BC25039FB"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "1CF3E13AEF90A32E"
+					item: {
+						count: 1
+						id: "whimsytcg:cataclysm_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "74E10F5CDE8BD178"
+					item: {
+						count: 1
+						id: "endrem:prowler_eye"
+					}
+					type: "item"
+				}
+			]
+			x: -2.25d
+			y: 3.9d
+		}
+		{
+			dependencies: [
+				"120D9C763B280E97"
+			]
+			id: "1348AF12E5A844A1"
+			rewards: [
+				{
+					id: "77CD636BDEF2339C"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "18E4BCE5908D9905"
+					item: {
+						count: 1
+						id: "whimsytcg:cataclysm_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "1509903BEE01A4B4"
+					item: {
+						count: 1
+						id: "endrem:harbinger_eye"
+					}
+					type: "item"
+				}
+			]
+			x: -3.9d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"487E0E5461415AAA"
+			]
+			id: "14A65916FD9284B2"
+			rewards: [
+				{
+					id: "13BF75641D56BD19"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "59C6AC4B61815B81"
+					item: {
+						count: 1
+						id: "whimsytcg:spellbound_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "17348B79AF0A9C41"
+					item: {
+						count: 1
+						id: "endrem:dead_king_eye"
+					}
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2074D431A4B00D1E"
+			]
+			hide_dependency_lines: true
+			id: "14B9B2D398937765"
+			rewards: [
+				{
+					id: "724C132250E7CCDD"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "3A12D715CE28D64C"
+					item: {
+						count: 1
+						id: "whimsytcg:night_terrors_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "66E5D925A9E94197"
+					item: {
+						count: 1
+						id: "endrem:wither_eye"
+					}
+					type: "item"
+				}
+			]
+			x: -3.9d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"1A664952BA0B355E"
+			]
+			id: "15B2E28AEBDCB156"
+			rewards: [
+				{
+					id: "12E61B791E576117"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "111B63519AB35893"
+					item: {
+						count: 1
+						id: "whimsytcg:full_of_frights_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "18253559DC7F30BD"
+					item: {
+						count: 1
+						id: "endrem:phantom_ringmaster_eye"
+					}
+					type: "item"
+				}
+			]
+			x: -2.25d
+			y: -3.9d
+		}
+		{
+			dependencies: [
+				"5B45B2F000D003D8"
+				"3280CB4E4C49D7D4"
+				"1165266513B9990A"
+				"1ECB0BE719D4A19B"
+				"1CD05D8702E6FA22"
+				"2219678B86B141B6"
+				"1DD1783B5725224F"
+				"14A65916FD9284B2"
+				"751DF775F4AAAAD4"
+				"14B9B2D398937765"
+				"1348AF12E5A844A1"
+				"15B2E28AEBDCB156"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:end_portal_frame"
+			}
+			id: "2EC1811CBA22F9D7"
+			rewards: [
+				{
+					id: "16B595779D2F625B"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					advancement: "minecraft:story/enter_the_end"
+					criterion: ""
+					id: "5A2A6E93DC75127E"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	progression_mode: "flexible"
+}

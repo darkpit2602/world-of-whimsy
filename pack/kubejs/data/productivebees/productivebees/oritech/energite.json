@@ -1,0 +1,14 @@
+{
+  "primaryColor": "#d966ff",
+  "secondaryColor": "#5500cc",
+  "particleColor": "#ff99ff",
+  "flowerBlock": "oritech:energite_block",
+  "size": 0.8,
+  "selfbreed": false,
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ]
+}

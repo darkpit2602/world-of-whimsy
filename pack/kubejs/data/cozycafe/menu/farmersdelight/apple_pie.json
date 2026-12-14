@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "item": "farmersdelight:apple_pie",
+  "category": "dessert",
+  "price": 92,
+  "product_type": "farmer",
+  "flavors": []
+}

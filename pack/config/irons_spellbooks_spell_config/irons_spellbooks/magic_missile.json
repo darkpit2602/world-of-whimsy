@@ -1,0 +1,4 @@
+{
+  "_comment": "World of Whimsy: starter bolts cost 70% mana (Iron's balance report option 3, 2026-11-26)",
+  "irons_spellbooks:mana_cost_multiplier": 0.7
+}

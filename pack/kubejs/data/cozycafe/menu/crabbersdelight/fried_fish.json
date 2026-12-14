@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "crabbersdelight"
+    }
+  ],
+  "item": "crabbersdelight:fried_fish",
+  "category": "main",
+  "price": 7,
+  "flavors": []
+}

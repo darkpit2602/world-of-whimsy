@@ -716,7 +716,7 @@
   "cowboy": {
     "name": "cowboy",
     "rarity": "COMMON",
-    "weight": 5,
+    "weight": 0,
     "variants": 0,
     "season": "NONE",
     "Dye Settings": {
@@ -733,7 +733,7 @@
   "cowboyrgb": {
     "name": "cowboyrgb",
     "rarity": "EPIC",
-    "weight": 5,
+    "weight": 0,
     "variants": 0,
     "season": "NONE",
     "Dye Settings": {

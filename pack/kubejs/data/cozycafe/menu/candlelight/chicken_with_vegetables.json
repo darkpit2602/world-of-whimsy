@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "candlelight"
+    }
+  ],
+  "item": "candlelight:chicken_with_vegetables",
+  "category": "main",
+  "price": 27,
+  "product_type": "farmer",
+  "flavors": []
+}

@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ],
+  "item": "brewinandchewin:pizza",
+  "category": "main",
+  "price": 61,
+  "flavors": []
+}

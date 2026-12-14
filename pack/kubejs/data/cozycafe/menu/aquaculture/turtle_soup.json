@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aquaculture"
+    }
+  ],
+  "item": "aquaculture:turtle_soup",
+  "category": "main",
+  "price": 3,
+  "product_type": "farmer",
+  "flavors": []
+}

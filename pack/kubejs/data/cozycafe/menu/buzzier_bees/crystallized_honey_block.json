@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "buzzier_bees"
+    }
+  ],
+  "item": "buzzier_bees:crystallized_honey_block",
+  "category": "dessert",
+  "price": 2,
+  "product_type": "farmer",
+  "flavors": []
+}

@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "crabbersdelight"
+    }
+  ],
+  "item": "crabbersdelight:coconut_pudding",
+  "category": "dessert",
+  "price": 26,
+  "flavors": []
+}

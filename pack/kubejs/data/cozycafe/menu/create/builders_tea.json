@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "item": "create:builders_tea",
+  "category": "drink",
+  "price": 30,
+  "product_type": "farmer",
+  "flavors": []
+}

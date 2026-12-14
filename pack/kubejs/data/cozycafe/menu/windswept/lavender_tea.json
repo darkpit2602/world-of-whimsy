@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "windswept"
+    }
+  ],
+  "item": "windswept:lavender_tea",
+  "category": "drink",
+  "price": 5,
+  "product_type": "farmer",
+  "flavors": []
+}

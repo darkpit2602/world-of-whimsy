@@ -1,0 +1,25 @@
+{
+  "type": "vanilladelight:modular_cutting_board",
+  "category": "misc",
+  "group": "vanilladelight:modular_cutting_board",
+  "key": {
+    "#": {
+      "tag": "vanilladelight:modular_cutting_board_materials"
+    },
+    "/": {
+      "item": "minecraft:stick"
+    },
+    "n": {
+      "item": "minecraft:iron_nugget"
+    }
+  },
+  "pattern": [
+    "n##",
+    "/##"
+  ],
+  "result": {
+    "count": 1,
+    "id": "vanilladelight:modular_cutting_board"
+  },
+  "show_notification": true
+}

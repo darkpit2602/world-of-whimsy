@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "item": "croptopia:croque_monsieur",
+  "category": "main",
+  "price": 79,
+  "flavors": []
+}

@@ -1,0 +1,36 @@
+{
+  "parent": "endrem:main/root",
+  "display": {
+    "icon": {
+      "id": "endrem:amethyst_crab_eye",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.whimsy.boss_eyes.amethyst_crab.title"
+    },
+    "description": {
+      "translate": "advancements.whimsy.boss_eyes.amethyst_crab.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "amethyst_crab_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:amethyst_crab_eye"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "amethyst_crab_eye"
+    ]
+  ]
+}

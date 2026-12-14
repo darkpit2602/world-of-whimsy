@@ -1,0 +1,15 @@
+{
+  "primaryColor": "#f2622a",
+  "secondaryColor": "#ffb43c",
+  "particleColor": "#ff8a2a",
+  "flowerBlock": "minecraft:magma_block",
+  "renderer": "default_crystal",
+  "size": 0.7,
+  "selfbreed": false,
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_nouveau"
+    }
+  ]
+}

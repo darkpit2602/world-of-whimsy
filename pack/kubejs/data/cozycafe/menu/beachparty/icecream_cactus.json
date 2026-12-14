@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "beachparty"
+    }
+  ],
+  "item": "beachparty:icecream_cactus",
+  "category": "drink",
+  "price": 2,
+  "product_type": "farmer",
+  "flavors": []
+}

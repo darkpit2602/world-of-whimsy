@@ -1,0 +1,8 @@
+{
+  "id": "dead_king_eye",
+  "rarity": "epic",
+  "loot_to_inject_id": "whimsy:boss_eyes/dead_king_eye",
+  "loot_tables_id": [
+    "irons_spellbooks:entities/dead_king"
+  ]
+}

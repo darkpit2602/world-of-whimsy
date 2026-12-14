@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bakery"
+    }
+  ],
+  "item": "bakery:chocolate_jam",
+  "category": "dessert",
+  "price": 9,
+  "product_type": "farmer",
+  "flavors": []
+}

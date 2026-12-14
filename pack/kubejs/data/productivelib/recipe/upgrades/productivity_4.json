@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "UHU",
+    "CBC",
+    "UHU"
+  ],
+  "key": {
+    "U": {
+      "item": "productivelib:upgrade_productivity_3"
+    },
+    "H": {
+      "item": "minecraft:heart_of_the_sea"
+    },
+    "C": {
+      "tag": "c:storage_blocks/calorite"
+    },
+    "B": {
+      "item": "productivelib:upgrade_block"
+    }
+  },
+  "result": {
+    "id": "productivelib:upgrade_productivity_4"
+  }
+}

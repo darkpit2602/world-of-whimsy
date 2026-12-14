@@ -1,0 +1,8 @@
+name = "Whimsy Titles"
+filename = "whimsytitles-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsytitles-v1.0.0/whimsytitles-1.0.0.jar"
+hash-format = "sha256"
+hash = "e016e738e847e75e40fc41cadbf845025aaec555320f7701cb52fbfa5a610232"

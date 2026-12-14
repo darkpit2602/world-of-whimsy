@@ -1,0 +1,320 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hats"
+	group: "37FD010C41D903AF"
+	icon: {
+		count: 1
+		id: "minecraft:leather_helmet"
+	}
+	id: "1EB958073CE5C0C5"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "181130F8CF83591D"
+			rewards: [
+				{
+					id: "1B50AC5CF75A1960"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 1L
+					id: "2600A790E0D31386"
+					item: {
+						count: 1
+						id: "simplehats:hatbag_common"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"181130F8CF83591D"
+			]
+			id: "1C762B9FC0FD66B5"
+			rewards: [
+				{
+					id: "18955578A5D35E81"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7330558C4D4B3744"
+					type: "checkmark"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"181130F8CF83591D"
+			]
+			id: "1AEDD1880C6BCB51"
+			optional: true
+			rewards: [
+				{
+					id: "1D861DB09CF8CF43"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1B78F0B0F1216729"
+					item: {
+						count: 1
+						id: "simplehats:hatdisplay"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"181130F8CF83591D"
+			]
+			id: "273F2F0A7885F714"
+			rewards: [
+				{
+					id: "724D372FD1337B49"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1D50F19176EEC446"
+					item: {
+						count: 1
+						id: "simplehats:hatbag_uncommon"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"273F2F0A7885F714"
+			]
+			id: "21B8AF6B4F9E8041"
+			rewards: [
+				{
+					id: "4F0822F1015B96B5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "12C34F1418C5EB04"
+					item: {
+						count: 1
+						id: "simplehats:hatbag_rare"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"21B8AF6B4F9E8041"
+			]
+			id: "3D57BBC7CDFFEC8F"
+			optional: true
+			rewards: [
+				{
+					id: "17C23DF6B53EF070"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1ED26C433F95EC3C"
+					item: {
+						count: 1
+						id: "simplehats:hatbag_epic"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"181130F8CF83591D"
+			]
+			id: "1B511694E34C0654"
+			optional: true
+			rewards: [
+				{
+					id: "295339D331D01637"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1425677753528723"
+					item: {
+						count: 1
+						id: "simplehats:special"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"181130F8CF83591D"
+			]
+			id: "4C168EC3A292D46E"
+			optional: true
+			rewards: [
+				{
+					id: "182C95BE2965BDA2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3E33BC0FF1BBCD9E"
+					item: {
+						count: 1
+						id: "simplehats:hatbag_easter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1C291E1F4D94BC4B"
+					item: {
+						count: 1
+						id: "simplehats:hatbag_summer"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "4CB176AC1F1D4AEA"
+					item: {
+						count: 1
+						id: "simplehats:hatbag_halloween"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7D4DE9E01F93A618"
+					item: {
+						count: 1
+						id: "simplehats:hatbag_festive"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1C762B9FC0FD66B5"
+			]
+			id: "3831905B281F3591"
+			optional: true
+			rewards: [
+				{
+					id: "5FBCC90A9CAA5412"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "109C545EFDA6A63B"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3831905B281F3591"
+			]
+			id: "1C2F18237E522EA6"
+			optional: true
+			rewards: [
+				{
+					id: "14942CC6565F7454"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3DD17C0714CB5A0E"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1C2F18237E522EA6"
+			]
+			id: "1E9F14DC063CEACF"
+			optional: true
+			rewards: [
+				{
+					id: "3D584F72EC7A4802"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "771E5D4AD4722F3F"
+					type: "checkmark"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+	]
+	progression_mode: "flexible"
+}

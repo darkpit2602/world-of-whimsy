@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "atmospheric"
+    }
+  ],
+  "item": "atmospheric:yucca_gateau",
+  "category": "dessert",
+  "price": 24,
+  "product_type": "farmer",
+  "flavors": []
+}

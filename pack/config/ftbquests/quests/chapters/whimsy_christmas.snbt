@@ -1,0 +1,512 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "whimsy_christmas"
+	group: "174428A3B3E35437"
+	icon: {
+		count: 1
+		id: "whimsychristmas:whimsy_fir_cozy"
+	}
+	id: "1024CC62EFE1F8CE"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "303416F9E690BD02"
+			optional: true
+			rewards: [
+				{
+					id: "61F0AD8B06150107"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1B5370B52D5CE55A"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"303416F9E690BD02"
+			]
+			id: "41EB00C235D8E881"
+			optional: true
+			rewards: [
+				{
+					id: "1F0E40D6CF8C0D57"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1B91811D2675E554"
+					item: {
+						count: 1
+						id: "whimsychristmas:candy_cane"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"41EB00C235D8E881"
+			]
+			id: "74B646C0A6B612C2"
+			optional: true
+			rewards: [
+				{
+					id: "1ECE2D5A852CE920"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7B3E2F15C0932EBD"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsychristmas:frosted_star_cookie)item(whimsychristmas:marshmallow_hot_cocoa))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"74B646C0A6B612C2"
+			]
+			id: "315FCEF7D3DEBC94"
+			optional: true
+			rewards: [
+				{
+					id: "134CDCE048F346B6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "67007E9614634189"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsychristmas:mystery_present_little)item(whimsychristmas:mystery_present_big)item(whimsychristmas:mystery_present_grand))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"315FCEF7D3DEBC94"
+			]
+			id: "1BEC936D801CF1C3"
+			optional: true
+			rewards: [
+				{
+					id: "13A1297084EB7D37"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "11C26988CEE9E4C4"
+					item: {
+						count: 1
+						id: "whimsychristmas:mystery_present_grand"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1BEC936D801CF1C3"
+			]
+			id: "1EB33644E5BF12D6"
+			optional: true
+			rewards: [
+				{
+					id: "3F0FF3B64FDB9E40"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3F94193C324D4222"
+					item: {
+						count: 1
+						id: "whimsychristmas:christmas_wish"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"41EB00C235D8E881"
+			]
+			icon: {
+				count: 1
+				id: "whimsychristmas:whimsy_fir_classic"
+			}
+			id: "75E98C4163A99843"
+			optional: true
+			rewards: [
+				{
+					id: "396722D24FD8D75B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "14AD1206C5F7019E"
+					item: {
+						count: 1
+						id: "whimsychristmas:topper_red_bow"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1F503BEB1C47032C"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsychristmas:whimsy_fir_cozy)item(whimsychristmas:whimsy_fir_tall))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"75E98C4163A99843"
+			]
+			id: "661B27E27673BC92"
+			optional: true
+			rewards: [
+				{
+					id: "1E13B664D333B433"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "135AF0A2BC1E117E"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsychristmas:ornament_red_bauble)item(whimsychristmas:ornament_gold_bauble)item(whimsychristmas:ornament_green_bauble)item(whimsychristmas:ornament_silver_bauble)item(whimsychristmas:ornament_blue_bauble)item(whimsychristmas:ornament_pink_bauble)item(whimsychristmas:ornament_purple_bauble)item(whimsychristmas:ornament_candy_cane)item(whimsychristmas:ornament_snowflake)item(whimsychristmas:ornament_pinecone)item(whimsychristmas:ornament_cardinal)item(whimsychristmas:ornament_robin)item(whimsychristmas:ornament_penguin)item(whimsychristmas:ornament_reindeer)item(whimsychristmas:ornament_otter)item(whimsychristmas:ornament_lop_bunny)item(whimsychristmas:ornament_snowy_owl)item(whimsychristmas:ornament_corgi)item(whimsychristmas:ornament_raccoon)item(whimsychristmas:ornament_fox)item(whimsychristmas:ornament_cow)item(whimsychristmas:ornament_pig)item(whimsychristmas:ornament_sheep)item(whimsychristmas:ornament_chicken)item(whimsychristmas:ornament_axolotl)item(whimsychristmas:ornament_bee)item(whimsychristmas:ornament_carrot)item(whimsychristmas:ornament_apple)item(whimsychristmas:ornament_golden_apple)item(whimsychristmas:ornament_sweet_berries)item(whimsychristmas:ornament_glow_berries)item(whimsychristmas:ornament_creeper)item(whimsychristmas:ornament_zombie)item(whimsychristmas:ornament_skeleton)item(whimsychristmas:ornament_spider)item(whimsychristmas:ornament_enderman)item(whimsychristmas:ornament_slime)item(whimsychristmas:ornament_ender_dragon)item(whimsychristmas:ornament_nether_star)item(whimsychristmas:ornament_warden)item(whimsychristmas:ornament_elder_guardian)item(whimsychristmas:ornament_ignis)item(whimsychristmas:ornament_netherite_monstrosity)item(whimsychristmas:ornament_ender_guardian)item(whimsychristmas:ornament_harbinger)item(whimsychristmas:ornament_leviathan)item(whimsychristmas:ornament_ancient_remnant)item(whimsychristmas:ornament_maledictus)item(whimsychristmas:ornament_scylla)item(whimsychristmas:ornament_dead_king)item(whimsychristmas:ornament_flat_horse)item(whimsychristmas:ornament_flat_reindeer)item(whimsychristmas:ornament_flat_fox)item(whimsychristmas:ornament_flat_rabbit)item(whimsychristmas:ornament_flat_duck)item(whimsychristmas:ornament_flat_cardinal)item(whimsychristmas:ornament_flat_penguin)item(whimsychristmas:ornament_flat_pig)item(whimsychristmas:ornament_flat_sheep)item(whimsychristmas:ornament_flat_chicken)item(whimsychristmas:ornament_flat_squirrel)item(whimsychristmas:ornament_flat_salmon)item(whimsychristmas:ornament_husky)item(whimsychristmas:ornament_lion)item(whimsychristmas:ornament_food_chocolate_pie)item(whimsychristmas:ornament_food_sweet_berry_cheesecake)item(whimsychristmas:ornament_food_cake_slice)item(whimsychristmas:ornament_food_sweet_berry_cookie)item(whimsychristmas:ornament_food_hot_cocoa)item(whimsychristmas:ornament_food_apple_cider)item(whimsychristmas:ornament_food_melon_popsicle)item(whimsychristmas:ornament_food_hamburger)item(whimsychristmas:ornament_food_bacon_and_eggs)item(whimsychristmas:ornament_food_pumpkin_pie_slice)item(whimsychristmas:ornament_food_salmon_roll)item(whimsychristmas:ornament_food_strawberry_cupcake)item(whimsychristmas:ornament_food_gingerbread)item(whimsychristmas:ornament_food_pudding)item(whimsychristmas:ornament_food_croissant)item(whimsychristmas:ornament_food_sweetberry_cake_slice)item(whimsychristmas:ornament_food_sweetberry_cupcake)item(whimsychristmas:ornament_food_strawberry)item(whimsychristmas:ornament_food_corn)item(whimsychristmas:ornament_food_whiskey_ak)item(whimsychristmas:ornament_food_pretzel)item(whimsychristmas:ornament_food_whiskey_jo_jannik)item(whimsychristmas:ornament_food_lavender_tea)item(whimsychristmas:ornament_food_cheese_slice)item(whimsychristmas:ornament_food_red_wine)item(whimsychristmas:ornament_food_cherry)item(whimsychristmas:ornament_food_taiga_grapes)item(whimsychristmas:ornament_food_coconut_cocktail)item(whimsychristmas:ornament_aqua_bluegill)item(whimsychristmas:ornament_aqua_jellyfish)item(whimsychristmas:ornament_aqua_goldfish)item(whimsychristmas:ornament_aqua_box_turtle)item(whimsychristmas:ornament_aqua_fish_bones)item(whimsychristmas:ornament_aqua_message_in_a_bottle)item(whimsychristmas:ornament_ae2_charged_certus)item(whimsychristmas:ornament_ae2_fluix_pearl)item(whimsychristmas:ornament_ae2_storage_cell_4k)item(whimsychristmas:ornament_ae2_logic_processor)item(whimsychristmas:ornament_ae2_wrench)item(whimsychristmas:ornament_ae2_engineering_circuit)item(whimsychristmas:ornament_irons_apprentice_spellbook)item(whimsychristmas:ornament_irons_blood_vial)item(whimsychristmas:ornament_irons_divine_pearl)item(whimsychristmas:ornament_irons_frostward_ring)item(whimsychristmas:ornament_ars_abjuration_essence)item(whimsychristmas:ornament_ars_air_essence)item(whimsychristmas:ornament_ars_conjuration_essence)item(whimsychristmas:ornament_ars_earth_essence)item(whimsychristmas:ornament_ars_fire_essence)item(whimsychristmas:ornament_ars_manipulation_essence)item(whimsychristmas:ornament_ars_water_essence)item(whimsychristmas:ornament_ars_source_gem)item(whimsychristmas:ornament_ars_alakarkinos_charm)item(whimsychristmas:ornament_ars_amethyst_golem_charm)item(whimsychristmas:ornament_ars_bookwyrm_charm)item(whimsychristmas:ornament_ars_drygmy_charm)item(whimsychristmas:ornament_ars_starbuncle_charm)item(whimsychristmas:ornament_ars_whirlisprig_charm)item(whimsychristmas:ornament_ars_wixie_charm)item(whimsychristmas:ornament_mek_infused_alloy)item(whimsychristmas:ornament_mek_bronze_ingot)item(whimsychristmas:ornament_mek_uranium_crystal)item(whimsychristmas:ornament_mek_osmium_crystal)item(whimsychristmas:ornament_mek_basic_control_circuit)item(whimsychristmas:ornament_mek_advanced_control_circuit)item(whimsychristmas:ornament_mek_elite_control_circuit))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"661B27E27673BC92"
+			]
+			id: "158DFB34233E2F97"
+			optional: true
+			rewards: [
+				{
+					id: "109ED5BBF47F7D81"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "13F3BFBC999D5CC9"
+					item: {
+						count: 1
+						id: "whimsychristmas:topper_snowflake"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1BBDC200599ADDAB"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsychristmas:ornament_creeper)item(whimsychristmas:ornament_zombie)item(whimsychristmas:ornament_skeleton)item(whimsychristmas:ornament_spider)item(whimsychristmas:ornament_enderman)item(whimsychristmas:ornament_slime)item(whimsychristmas:ornament_food_chocolate_pie)item(whimsychristmas:ornament_food_sweet_berry_cheesecake)item(whimsychristmas:ornament_food_sweet_berry_cookie)item(whimsychristmas:ornament_food_hot_cocoa)item(whimsychristmas:ornament_food_apple_cider)item(whimsychristmas:ornament_food_melon_popsicle)item(whimsychristmas:ornament_food_hamburger)item(whimsychristmas:ornament_food_bacon_and_eggs)item(whimsychristmas:ornament_food_salmon_roll)item(whimsychristmas:ornament_food_gingerbread)item(whimsychristmas:ornament_food_pudding)item(whimsychristmas:ornament_food_croissant)item(whimsychristmas:ornament_food_strawberry)item(whimsychristmas:ornament_food_corn)item(whimsychristmas:ornament_food_whiskey_ak)item(whimsychristmas:ornament_food_pretzel)item(whimsychristmas:ornament_food_whiskey_jo_jannik)item(whimsychristmas:ornament_food_lavender_tea)item(whimsychristmas:ornament_food_cheese_slice)item(whimsychristmas:ornament_food_red_wine)item(whimsychristmas:ornament_food_cherry)item(whimsychristmas:ornament_food_taiga_grapes)item(whimsychristmas:ornament_food_coconut_cocktail)item(whimsychristmas:ornament_aqua_bluegill)item(whimsychristmas:ornament_aqua_jellyfish)item(whimsychristmas:ornament_aqua_goldfish)item(whimsychristmas:ornament_aqua_box_turtle)item(whimsychristmas:ornament_aqua_fish_bones)item(whimsychristmas:ornament_aqua_message_in_a_bottle)item(whimsychristmas:ornament_ae2_fluix_pearl)item(whimsychristmas:ornament_ae2_storage_cell_4k)item(whimsychristmas:ornament_ae2_wrench)item(whimsychristmas:ornament_irons_apprentice_spellbook)item(whimsychristmas:ornament_irons_divine_pearl)item(whimsychristmas:ornament_irons_frostward_ring)item(whimsychristmas:ornament_mek_bronze_ingot)item(whimsychristmas:ornament_mek_advanced_control_circuit)item(whimsychristmas:ornament_mek_elite_control_circuit))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"661B27E27673BC92"
+			]
+			id: "19E99CBFC53C8C23"
+			optional: true
+			rewards: [
+				{
+					id: "667F6DFD78BCFE2E"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "18E198A816C3746F"
+					item: {
+						count: 1
+						id: "whimsychristmas:topper_angel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "118AF83A362CA7F9"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsychristmas:ornament_ender_dragon)item(whimsychristmas:ornament_nether_star)item(whimsychristmas:ornament_warden)item(whimsychristmas:ornament_elder_guardian)item(whimsychristmas:ornament_ignis)item(whimsychristmas:ornament_netherite_monstrosity)item(whimsychristmas:ornament_ender_guardian)item(whimsychristmas:ornament_harbinger)item(whimsychristmas:ornament_leviathan)item(whimsychristmas:ornament_ancient_remnant)item(whimsychristmas:ornament_maledictus)item(whimsychristmas:ornament_scylla)item(whimsychristmas:ornament_dead_king))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"661B27E27673BC92"
+			]
+			hide_dependency_lines: true
+			id: "151A17BB781CD2D6"
+			optional: true
+			rewards: [
+				{
+					id: "5761483B3C4C8A3F"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "18DAF0B24486DF44"
+					item: {
+						count: 1
+						id: "whimsychristmas:topper_gold_star"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"303416F9E690BD02"
+			]
+			id: "10B1D659A22659F3"
+			optional: true
+			rewards: [
+				{
+					id: "13A48D65FCFD71D0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "357147B9B5D88CA2"
+					item: {
+						count: 1
+						id: "whimsychristmas:light_hook"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"10B1D659A22659F3"
+			]
+			id: "10494A62ADE64B38"
+			optional: true
+			rewards: [
+				{
+					id: "1580D82A331E8E43"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "14DBB74985E60E20"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsychristmas:light_strand_classic)item(whimsychristmas:light_strand_warm_white)item(whimsychristmas:light_strand_cool_white)item(whimsychristmas:light_strand_candy_cane)item(whimsychristmas:light_strand_red)item(whimsychristmas:light_strand_green)item(whimsychristmas:light_strand_blue)item(whimsychristmas:light_strand_gold)item(whimsychristmas:light_strand_red_green))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"303416F9E690BD02"
+			]
+			hide_dependency_lines: true
+			id: "144890A0C4DD1CEC"
+			optional: true
+			rewards: [
+				{
+					id: "158D3AA3EC966D26"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1D297EBA61E154BB"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsychristmas:wrapping_paper_white)item(whimsychristmas:wrapping_paper_light_gray)item(whimsychristmas:wrapping_paper_gray)item(whimsychristmas:wrapping_paper_black)item(whimsychristmas:wrapping_paper_brown)item(whimsychristmas:wrapping_paper_red)item(whimsychristmas:wrapping_paper_orange)item(whimsychristmas:wrapping_paper_yellow)item(whimsychristmas:wrapping_paper_lime)item(whimsychristmas:wrapping_paper_green)item(whimsychristmas:wrapping_paper_cyan)item(whimsychristmas:wrapping_paper_light_blue)item(whimsychristmas:wrapping_paper_blue)item(whimsychristmas:wrapping_paper_purple)item(whimsychristmas:wrapping_paper_magenta)item(whimsychristmas:wrapping_paper_pink)item(whimsychristmas:wrapping_paper_candy_stripe)item(whimsychristmas:wrapping_paper_peppermint)item(whimsychristmas:wrapping_paper_plaid)item(whimsychristmas:wrapping_paper_snowflakes)item(whimsychristmas:wrapping_paper_gold_foil)item(whimsychristmas:wrapping_paper_silver_foil)item(whimsychristmas:wrapping_paper_holly)item(whimsychristmas:wrapping_paper_kraft_twine)item(whimsychristmas:wrapping_paper_starry_night))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"144890A0C4DD1CEC"
+			]
+			id: "16D7220C5F8B8C8C"
+			optional: true
+			rewards: [
+				{
+					id: "14765702287F5399"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "19E4908ED4B022B6"
+					item: {
+						count: 1
+						id: "whimsychristmas:topper_silver_star"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1CB79A5EA98FA317"
+					item: {
+						count: 1
+						id: "whimsychristmas:wrapped_gift"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"661B27E27673BC92"
+				"10494A62ADE64B38"
+				"16D7220C5F8B8C8C"
+			]
+			hide_dependency_lines: true
+			id: "13B6B30D7CEFA06E"
+			optional: true
+			rewards: [
+				{
+					id: "1925A28C58C7863B"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "57C6370C6BC593CC"
+					item: {
+						count: 1
+						id: "whimsychristmas:topper_north_star"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5DE19FFF63EDC0C6"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+	progression_mode: "flexible"
+}

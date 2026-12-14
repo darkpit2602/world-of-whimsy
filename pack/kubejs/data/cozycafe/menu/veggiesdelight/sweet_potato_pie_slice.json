@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "veggiesdelight"
+    }
+  ],
+  "item": "veggiesdelight:sweet_potato_pie_slice",
+  "category": "dessert",
+  "price": 7,
+  "product_type": "farmer",
+  "flavors": []
+}

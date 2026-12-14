@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "buzzier_bees"
+    }
+  ],
+  "item": "buzzier_bees:honey_bread",
+  "category": "dessert",
+  "price": 2,
+  "product_type": "farmer",
+  "flavors": []
+}

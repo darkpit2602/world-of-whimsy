@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "veggiesdelight"
+    }
+  ],
+  "item": "veggiesdelight:garlic_baked_cod",
+  "category": "main",
+  "price": 28,
+  "product_type": "farmer",
+  "flavors": []
+}

@@ -1,0 +1,13 @@
+name = "Cozy Cafe"
+filename = "cozycafe-2.10-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iwLuXny2/versions/jHhdQTmZ/cozycafe-2.10-1.21.1.jar"
+hash-format = "sha512"
+hash = "443a75146fb9142b400a0e7e8d7ef703c16b247118ec3f4f792357aaaa70651e0bdc9927f3fcbad935ebf800282f14871f25b593954d33fa547456b7b4eed99b"
+
+[update]
+[update.modrinth]
+mod-id = "iwLuXny2"
+version = "jHhdQTmZ"

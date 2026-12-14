@@ -1,0 +1,8 @@
+name = "Whimsy Villages"
+filename = "whimsyvillages-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsyvillages-v1.0.0/whimsyvillages-1.0.0.jar"
+hash-format = "sha256"
+hash = "e6d9665461988f2ebb66376c7dddbf8b07b42cb66b5e66df348255dfc75e9c1c"

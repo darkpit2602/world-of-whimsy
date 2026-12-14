@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mynethersdelight"
+    }
+  ],
+  "item": "mynethersdelight:bread_loaf",
+  "category": "main",
+  "price": 40,
+  "flavors": []
+}

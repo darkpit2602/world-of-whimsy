@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "item": "farmersdelight:hot_cocoa",
+  "category": "drink",
+  "price": 21,
+  "product_type": "farmer",
+  "flavors": []
+}

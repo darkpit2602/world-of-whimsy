@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bakery"
+    }
+  ],
+  "item": "bakery:strawberry_cake",
+  "category": "dessert",
+  "price": 31,
+  "product_type": "farmer",
+  "flavors": []
+}

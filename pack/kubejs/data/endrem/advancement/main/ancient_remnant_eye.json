@@ -1,0 +1,36 @@
+{
+  "parent": "endrem:main/dead_king_eye",
+  "display": {
+    "icon": {
+      "id": "endrem:ancient_remnant_eye",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.whimsy.boss_eyes.ancient_remnant.title"
+    },
+    "description": {
+      "translate": "advancements.whimsy.boss_eyes.ancient_remnant.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ancient_remnant_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:ancient_remnant_eye"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ancient_remnant_eye"
+    ]
+  ]
+}

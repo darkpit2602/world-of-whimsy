@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewery"
+    }
+  ],
+  "item": "brewery:whiskey_jojannik",
+  "category": "drink",
+  "price": 58,
+  "product_type": "artisan",
+  "flavors": [],
+  "bottle_drink": true,
+  "bottle": "brewery:beer_mug"
+}

@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "biomeswevegone"
+    }
+  ],
+  "item": "biomeswevegone:allium_oddion_soup",
+  "category": "main",
+  "price": 14,
+  "flavors": []
+}

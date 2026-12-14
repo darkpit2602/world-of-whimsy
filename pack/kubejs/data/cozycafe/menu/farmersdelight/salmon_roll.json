@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "item": "farmersdelight:salmon_roll",
+  "category": "main",
+  "price": 9,
+  "product_type": "farmer",
+  "flavors": []
+}

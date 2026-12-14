@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "expandeddelight"
+    }
+  ],
+  "item": "expandeddelight:cranberry_cobbler",
+  "category": "main",
+  "price": 92,
+  "flavors": []
+}

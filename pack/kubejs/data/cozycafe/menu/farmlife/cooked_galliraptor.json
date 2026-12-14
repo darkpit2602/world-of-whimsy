@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmlife"
+    }
+  ],
+  "item": "farmlife:cooked_galliraptor",
+  "category": "main",
+  "price": 24,
+  "product_type": "farmer",
+  "flavors": []
+}

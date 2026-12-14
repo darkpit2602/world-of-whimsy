@@ -1,0 +1,15 @@
+{
+  "primaryColor": "#3f9a2f",
+  "secondaryColor": "#a3d65c",
+  "particleColor": "#6cc04a",
+  "flowerBlock": "minecraft:moss_block",
+  "renderer": "default_crystal",
+  "size": 0.7,
+  "selfbreed": false,
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_nouveau"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# World of Whimsy settings for Iron's Arms 'n Artifice (2026-12-09, Juliet: "i think i do want to add these").
+# Report: workspace/mod-explorations/irons-arms-and-artifice.md. Note: kubejs/notes/irons_artifice.txt.
+# Copied into each new world's serverconfig. Delete a line to go back to the mod's own value.
+
+[illificer]
+	#Chance (0-1) for an Illificer to replace an Patrol Leader on natural patrol
+	#Mod default 0.5. Gun-firing patrol leaders are a big shock in a cozy pack.
+	# Range: 0.0 ~ 1.0
+	replacePatrolLeader = 0.1
+
+[drowned-pirates]
+	#Chance (0-1) for Drowned Pirates to ambush various ocean chests
+	#Mod default 0.25.
+	# Range: 0.0 ~ 1.0
+	drownedPirateAmbush = 0.05
+
+#Gun components overrides (applies to base stats)
+#Damage per second below is point blank (bullets lose damage as they slow), full magazine plus reload,
+#against the gear curve's sword DPS (Diamond 11.2, Netherite 12.8, Boss about 16).
+[guns]
+	#Whether the overrides below apply
+	enabled = true
+
+	#Six-Shooter: 8 -> 4 damage (25.3 -> 12.6 DPS, Netherite tier; it's made from Diamond-tier parts)
+	[[guns.overrides]]
+		item = "irons_artifice:six_shooter"
+		"irons_artifice:damage" = 4.0
+
+	#Clockwork Rifle: 7 -> 5.5 damage (20 -> 15.7 DPS sustained, Boss tier; the netherite gun)
+	[[guns.overrides]]
+		item = "irons_artifice:clockwork_rifle"
+		"irons_artifice:damage" = 5.5
+
+	#Blunderbuss: 22 -> 12 damage, split across its 8 pellets (27.5 -> 15 DPS at point blank; an Iron-tier recipe)
+	[[guns.overrides]]
+		item = "irons_artifice:blunderbuss"
+		"irons_artifice:damage" = 12.0

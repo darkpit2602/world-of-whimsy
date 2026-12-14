@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vintagedelight"
+    }
+  ],
+  "item": "vintagedelight:pickle",
+  "category": "main",
+  "price": 13,
+  "product_type": "farmer",
+  "flavors": []
+}

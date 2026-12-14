@@ -1,0 +1,8 @@
+{
+  "id": "prowler_eye",
+  "rarity": "rare",
+  "loot_to_inject_id": "whimsy:boss_eyes/prowler_eye",
+  "loot_tables_id": [
+    "cataclysm:entities/the_prowler"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "atmospheric"
+    }
+  ],
+  "item": "atmospheric:candied_orange_slices",
+  "category": "dessert",
+  "price": 8,
+  "product_type": "farmer",
+  "flavors": []
+}

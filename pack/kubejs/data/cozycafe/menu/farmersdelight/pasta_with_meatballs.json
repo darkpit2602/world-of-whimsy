@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "item": "farmersdelight:pasta_with_meatballs",
+  "category": "main",
+  "price": 41,
+  "product_type": "farmer",
+  "flavors": []
+}

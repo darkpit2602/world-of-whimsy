@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "item": "croptopia:rhubarb_pie",
+  "category": "dessert",
+  "price": 79,
+  "flavors": []
+}

@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "minersdelight"
+    }
+  ],
+  "item": "minersdelight:glazed_arachnid_limbs",
+  "category": "main",
+  "price": 124,
+  "flavors": []
+}

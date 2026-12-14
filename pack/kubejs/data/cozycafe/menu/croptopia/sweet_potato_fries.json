@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "item": "croptopia:sweet_potato_fries",
+  "category": "dessert",
+  "price": 128,
+  "flavors": []
+}

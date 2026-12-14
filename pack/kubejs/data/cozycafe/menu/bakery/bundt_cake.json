@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bakery"
+    }
+  ],
+  "item": "bakery:bundt_cake",
+  "category": "dessert",
+  "price": 16,
+  "product_type": "farmer",
+  "flavors": []
+}

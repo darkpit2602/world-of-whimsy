@@ -1,0 +1,157 @@
+{
+  "display": {
+    "icon": {
+      "id": "endrem:ancient_portal_frame",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.whimsy.boss_eyes.root.title"
+    },
+    "description": {
+      "translate": "advancements.whimsy.boss_eyes.root.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": true,
+    "hidden": false,
+    "background": "endrem:textures/gui/advancements/blackstone.png"
+  },
+  "criteria": {
+    "amethyst_crab_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:amethyst_crab_eye"
+          }
+        ]
+      }
+    },
+    "kobolediator_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:kobolediator_eye"
+          }
+        ]
+      }
+    },
+    "aptrgangr_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:aptrgangr_eye"
+          }
+        ]
+      }
+    },
+    "coralssus_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:coralssus_eye"
+          }
+        ]
+      }
+    },
+    "prowler_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:prowler_eye"
+          }
+        ]
+      }
+    },
+    "ancient_remnant_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:ancient_remnant_eye"
+          }
+        ]
+      }
+    },
+    "wither_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:wither_eye"
+          }
+        ]
+      }
+    },
+    "harbinger_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:harbinger_eye"
+          }
+        ]
+      }
+    },
+    "phantom_ringmaster_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:phantom_ringmaster_eye"
+          }
+        ]
+      }
+    },
+    "dead_king_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:dead_king_eye"
+          }
+        ]
+      }
+    },
+    "basilisk_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:basilisk_eye"
+          }
+        ]
+      }
+    },
+    "brutalfly_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:brutalfly_eye"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "amethyst_crab_eye",
+      "kobolediator_eye",
+      "aptrgangr_eye",
+      "coralssus_eye",
+      "prowler_eye",
+      "ancient_remnant_eye",
+      "wither_eye",
+      "harbinger_eye",
+      "phantom_ringmaster_eye",
+      "dead_king_eye",
+      "basilisk_eye",
+      "brutalfly_eye"
+    ]
+  ]
+}

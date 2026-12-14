@@ -1,0 +1,7 @@
+{
+  "item": "minecraft:potion",
+  "category": "drink",
+  "bottle_drink": true,
+  "price": 10,
+  "flavors": []
+}

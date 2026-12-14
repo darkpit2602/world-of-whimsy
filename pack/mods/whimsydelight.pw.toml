@@ -1,0 +1,8 @@
+name = "Whimsy Delight"
+filename = "whimsydelight-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsydelight-v1.0.0/whimsydelight-1.0.0.jar"
+hash-format = "sha256"
+hash = "d6de53b3a661b6abba5a822a8e3a90a95d7f21d29ce59f7c374439013afb96db"

@@ -30,4 +30,5 @@ NeoForge, click **Change version** and pick the announced one.
 
 `pack/` is a [packwiz](https://packwiz.infra.link/) pack: one small file per mod pointing at its
 official download (Modrinth or CurseForge) with a hash, plus configs and KubeJS scripts. No mod jars
-are stored here; your launcher downloads each mod from its author's official page.
+are stored here; your launcher downloads each mod from its author's official page. Our own mods
+(the Whimsy ones) are attached to this repository's releases.

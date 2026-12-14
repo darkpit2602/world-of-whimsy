@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "candlelight"
+    }
+  ],
+  "item": "candlelight:pasta_with_bolognese",
+  "category": "main",
+  "price": 71,
+  "product_type": "farmer",
+  "flavors": []
+}

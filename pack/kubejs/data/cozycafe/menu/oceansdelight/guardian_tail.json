@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oceansdelight"
+    }
+  ],
+  "item": "oceansdelight:guardian_tail",
+  "category": "main",
+  "price": 2,
+  "flavors": []
+}

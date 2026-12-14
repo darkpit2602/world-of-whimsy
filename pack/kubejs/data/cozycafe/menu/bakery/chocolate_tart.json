@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bakery"
+    }
+  ],
+  "item": "bakery:chocolate_tart",
+  "category": "dessert",
+  "price": 28,
+  "product_type": "farmer",
+  "flavors": []
+}

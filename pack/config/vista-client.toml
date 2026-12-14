@@ -1,0 +1,6 @@
+[mirror]
+
+	[mirror.recursion]
+		#World of Whimsy: SHARED is the cheap mode (mirrors seen in mirrors reuse their texture), kinder to laptops than RECURSIVE.
+		#Allowed Values: OFF, SHARED, RECURSIVE
+		mode = "SHARED"

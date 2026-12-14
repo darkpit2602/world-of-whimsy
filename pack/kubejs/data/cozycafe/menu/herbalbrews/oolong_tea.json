@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "herbalbrews"
+    }
+  ],
+  "item": "herbalbrews:oolong_tea",
+  "category": "drink",
+  "price": 9,
+  "product_type": "farmer",
+  "flavors": []
+}

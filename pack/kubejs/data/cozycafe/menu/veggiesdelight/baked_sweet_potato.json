@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "veggiesdelight"
+    }
+  ],
+  "item": "veggiesdelight:baked_sweet_potato",
+  "category": "dessert",
+  "price": 3,
+  "product_type": "farmer",
+  "flavors": []
+}

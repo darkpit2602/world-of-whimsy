@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vinery"
+    }
+  ],
+  "item": "vinery:jo_special_mixture",
+  "category": "drink",
+  "price": 32,
+  "product_type": "artisan",
+  "flavors": [],
+  "bottle_drink": true,
+  "bottle": "vinery:wine_bottle"
+}

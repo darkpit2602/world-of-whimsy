@@ -1,0 +1,6 @@
+# World of Whimsy: Antarchy misc settings (2026-12-09, Juliet). Only the keys we change are here;
+# Antarchy fills in the rest with its defaults. Notes: kubejs/notes/antarchy_balance.txt
+
+[portalGun]
+	# Shooting the moon still opens its portal, but no longer rips up to 500 blocks out of the ground
+	moonPullsBlocks = false

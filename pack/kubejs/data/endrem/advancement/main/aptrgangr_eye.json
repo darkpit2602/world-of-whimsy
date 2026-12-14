@@ -1,0 +1,36 @@
+{
+  "parent": "endrem:main/kobolediator_eye",
+  "display": {
+    "icon": {
+      "id": "endrem:aptrgangr_eye",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.whimsy.boss_eyes.aptrgangr.title"
+    },
+    "description": {
+      "translate": "advancements.whimsy.boss_eyes.aptrgangr.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "aptrgangr_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:aptrgangr_eye"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "aptrgangr_eye"
+    ]
+  ]
+}

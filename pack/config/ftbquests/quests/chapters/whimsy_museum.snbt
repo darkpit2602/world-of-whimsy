@@ -1,0 +1,363 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "whimsy_museum"
+	group: "37FD010C41D903AF"
+	icon: {
+		count: 1
+		id: "whimsymuseum:vyril_lamp"
+	}
+	id: "22444418C6B06D86"
+	order_index: 6
+	quest_links: [
+		{
+			id: "7CCC872EAF128593"
+			linked_quest: "1DEA5E17CE59628C"
+			x: 2.0d
+			y: -3.5d
+		}
+	]
+	quests: [
+		{
+			id: "1A50603F0C06078D"
+			rewards: [
+				{
+					id: "1AEE3E6E13B01BA8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "174DFE92A2A6C13B"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1A50603F0C06078D"
+			]
+			id: "35B9E81782E58D68"
+			rewards: [
+				{
+					id: "1E4A0628F3063F4C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "175C4E317EB04A3F"
+					observe_type: 5
+					timer: 20L
+					to_observe: "whimsymuseum:owl"
+					type: "observation"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"35B9E81782E58D68"
+			]
+			id: "5766ED1D870F910F"
+			rewards: [
+				{
+					id: "79298104F01F0F07"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7D24FDA2D5E41954"
+					item: {
+						count: 1
+						id: "whimsymuseum:vyril_shard"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5766ED1D870F910F"
+			]
+			id: "16317B029BCBD08C"
+			rewards: [
+				{
+					id: "45775878364DA49D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "4F08CE5990C1BFB2"
+					item: {
+						count: 1
+						id: "whimsymuseum:vyril_shard"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"16317B029BCBD08C"
+			]
+			id: "149DF8E0CF666BB6"
+			rewards: [
+				{
+					id: "195DDD311543491F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "11C540AD12B11816"
+					item: {
+						count: 1
+						id: "whimsymuseum:notice_board"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5766ED1D870F910F"
+			]
+			id: "6835075C2CB90BD9"
+			optional: true
+			rewards: [
+				{
+					id: "68D1899C6A0D876E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "17F33889E9FB29BF"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsymuseum:rough_vyril)item(whimsymuseum:vyril_block))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5766ED1D870F910F"
+			]
+			id: "1FFF1A27C07E6406"
+			optional: true
+			rewards: [
+				{
+					id: "5A94333E35A4B710"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1484F91AE9C1074A"
+					item: {
+						count: 1
+						id: "whimsymuseum:vyril_lamp"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"1FFF1A27C07E6406"
+			]
+			id: "1E7DEC9785C5083D"
+			optional: true
+			rewards: [
+				{
+					id: "67F034EBE8519EC4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1A4D63BA5EAFE82D"
+					item: {
+						count: 1
+						id: "whimsymuseum:sky_brass"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"1E7DEC9785C5083D"
+			]
+			id: "6130294489C525F0"
+			optional: true
+			rewards: [
+				{
+					id: "1907B5F3AE5F2B71"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "387122F1A9F8CB5A"
+					item: {
+						count: 1
+						id: "whimsymuseum:great_vyril_lamp"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"35B9E81782E58D68"
+			]
+			id: "3CA63BFC1DC0EB4D"
+			rewards: [
+				{
+					id: "72A1BFA9C2266A35"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4244E955BFCEFCC4"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5766ED1D870F910F"
+			]
+			id: "5985D388E7CB8E31"
+			rewards: [
+				{
+					id: "17ABD63C7CA23434"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "23357A4C10112C5B"
+					item: {
+						count: 1
+						id: "whimsymuseum:vyril_mark"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5985D388E7CB8E31"
+				"149DF8E0CF666BB6"
+			]
+			id: "175A2042524DEBA6"
+			rewards: [
+				{
+					id: "5DE185FFC20A73EB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "744C058C4CCE77EA"
+					item: {
+						count: 1
+						id: "whimsymuseum:mystery_parcel"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3CA63BFC1DC0EB4D"
+				"175A2042524DEBA6"
+			]
+			hide_dependency_lines: true
+			id: "1825725882659972"
+			rewards: [
+				{
+					id: "14DBD2845E81D6B0"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "6500E76B0D1FFB05"
+					item: {
+						count: 1
+						id: "whimsytcg:night_at_the_museum_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "473FDF5E1CD366CD"
+					type: "checkmark"
+				}
+			]
+			x: 8.5d
+			y: 0.0d
+		}
+	]
+	progression_mode: "flexible"
+}

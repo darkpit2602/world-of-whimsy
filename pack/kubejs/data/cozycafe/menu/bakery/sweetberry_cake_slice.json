@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bakery"
+    }
+  ],
+  "item": "bakery:sweetberry_cake_slice",
+  "category": "dessert",
+  "price": 11,
+  "product_type": "farmer",
+  "flavors": []
+}

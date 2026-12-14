@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bakery"
+    }
+  ],
+  "item": "bakery:sweetberry_cupcake",
+  "category": "dessert",
+  "price": 11,
+  "product_type": "farmer",
+  "flavors": []
+}

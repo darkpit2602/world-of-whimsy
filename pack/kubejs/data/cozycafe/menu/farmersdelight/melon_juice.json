@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "item": "farmersdelight:melon_juice",
+  "category": "drink",
+  "price": 19,
+  "product_type": "farmer",
+  "flavors": []
+}

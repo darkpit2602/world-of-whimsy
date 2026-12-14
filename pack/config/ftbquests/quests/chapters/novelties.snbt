@@ -1,0 +1,300 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "novelties"
+	group: "174428A3B3E35437"
+	icon: {
+		count: 1
+		id: "envelope:letter_and_quill"
+	}
+	id: "70110CBB5D992A59"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "17F2C2E5255F4B9D"
+			rewards: [
+				{
+					id: "1CCCD5E627F1C28B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 1L
+					id: "1397B5BD28EE0CDE"
+					item: {
+						count: 1
+						id: "envelope:letter_and_quill"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1085BDA7691772F4"
+					item: {
+						count: 1
+						id: "envelope:address_tag"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"17F2C2E5255F4B9D"
+			]
+			id: "18F19C901FF28C11"
+			rewards: [
+				{
+					id: "1394C3822B2E9C81"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11AA0F1AB7CA86B8"
+					item: {
+						count: 1
+						id: "whimsyplushies:mailbox_adorable"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "1FA845D023B63EF7"
+					item: {
+						count: 1
+						id: "envelope:mailbox"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"18F19C901FF28C11"
+			]
+			id: "1DB9B30FD79BAFC3"
+			rewards: [
+				{
+					id: "67F97590AB40B54D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "19ACDEF50BE39416"
+					item: {
+						count: 1
+						id: "envelope:paper_box"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1F6E95569A43EF20"
+					item: {
+						count: 1
+						id: "envelope:package"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"17F2C2E5255F4B9D"
+			]
+			id: "329897B6E78E06A7"
+			optional: true
+			rewards: [
+				{
+					id: "6865C5BEDE61DCCF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "166D0DF703EE2D02"
+					item: {
+						count: 1
+						id: "envelope:seal_stamp"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"18F19C901FF28C11"
+			]
+			id: "12863D90C6D57350"
+			optional: true
+			rewards: [
+				{
+					id: "5458E0954D961446"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1416A8D510CB7570"
+					item: {
+						count: 1
+						id: "envelope:service_letter"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1DB9B30FD79BAFC3"
+			]
+			id: "177412BFF5D8E48E"
+			optional: true
+			rewards: [
+				{
+					id: "14E58EC502578423"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "17501B2702329B39"
+					item: {
+						count: 1
+						id: "envelope:payback_tag"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "16AC7325BC0B649B"
+					item: {
+						count: 1
+						id: "envelope:payback_box"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"18F19C901FF28C11"
+			]
+			id: "1D12C593DF221164"
+			optional: true
+			rewards: [
+				{
+					id: "1FEE1E6E3359F034"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "5A6FD988872360AD"
+					item: {
+						count: 1
+						id: "envelope:oak_pigeonhole"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"329897B6E78E06A7"
+			]
+			id: "154B8CF085F14212"
+			optional: true
+			rewards: [
+				{
+					id: "1A5D258D8F779C2C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "15C37EE83573209F"
+					item: {
+						count: 1
+						id: "envelope:soulbound_seal_stamp"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"18F19C901FF28C11"
+			]
+			id: "1F3DC09175A813FF"
+			optional: true
+			rewards: [
+				{
+					id: "428386519C0834E7"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4B892582047CC863"
+					item: {
+						count: 1
+						id: "whimsyplushies:postal_pigeon_adorable"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "573A322C26139F75"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 1.25d
+		}
+	]
+	progression_mode: "flexible"
+}

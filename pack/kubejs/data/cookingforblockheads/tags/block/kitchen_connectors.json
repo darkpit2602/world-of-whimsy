@@ -1,0 +1,393 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cluttered:analog_kitchen_scale",
+      "required": false
+    },
+    {
+      "id": "cluttered:black_cat_counter_drawers",
+      "required": false
+    },
+    {
+      "id": "cluttered:black_cat_counter_left_door",
+      "required": false
+    },
+    {
+      "id": "cluttered:black_cat_counter_right_door",
+      "required": false
+    },
+    {
+      "id": "cluttered:black_cat_sink",
+      "required": false
+    },
+    {
+      "id": "cluttered:china_cabinet",
+      "required": false
+    },
+    {
+      "id": "cluttered:flower_tea_kettle",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_brown_cabinet",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_brown_cabinet_glass",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_brown_cabinet_inner_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_brown_cabinet_mini",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_brown_cabinet_open",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_brown_cabinet_outer_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_brown_counter",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_brown_counter_inner_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_brown_counter_outer_corner_left",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_brown_counter_outer_corner_right",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_brown_counter_sink",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_light_green_cabinet",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_light_green_cabinet_glass",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_light_green_cabinet_inner_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_light_green_cabinet_mini",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_light_green_cabinet_open",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_light_green_cabinet_outer_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_light_green_counter",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_light_green_counter_inner_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_light_green_counter_outer_corner_left",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_light_green_counter_outer_corner_right",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_light_green_counter_sink",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_pink_cabinet",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_pink_cabinet_glass",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_pink_cabinet_inner_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_pink_cabinet_mini",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_pink_cabinet_open",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_pink_cabinet_outer_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_pink_counter",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_pink_counter_inner_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_pink_counter_outer_corner_left",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_pink_counter_outer_corner_right",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_pink_counter_sink",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_purple_cabinet",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_purple_cabinet_glass",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_purple_cabinet_inner_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_purple_cabinet_mini",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_purple_cabinet_open",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_purple_cabinet_outer_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_purple_counter",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_purple_counter_inner_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_purple_counter_outer_corner_left",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_purple_counter_outer_corner_right",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_purple_counter_sink",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_white_cabinet",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_white_cabinet_glass",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_white_cabinet_inner_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_white_cabinet_mini",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_white_cabinet_open",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_white_cabinet_outer_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_white_counter",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_white_counter_inner_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_white_counter_outer_corner_left",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_white_counter_outer_corner_right",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_white_counter_sink",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_yellow_cabinet",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_yellow_cabinet_glass",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_yellow_cabinet_inner_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_yellow_cabinet_mini",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_yellow_cabinet_open",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_yellow_cabinet_outer_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_yellow_counter",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_yellow_counter_inner_corner",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_yellow_counter_outer_corner_left",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_yellow_counter_outer_corner_right",
+      "required": false
+    },
+    {
+      "id": "cluttered:kitchen_set_yellow_counter_sink",
+      "required": false
+    },
+    {
+      "id": "cluttered:pastel_cabinet",
+      "required": false
+    },
+    {
+      "id": "cluttered:retro_fridge_black",
+      "required": false
+    },
+    {
+      "id": "cluttered:retro_fridge_blue",
+      "required": false
+    },
+    {
+      "id": "cluttered:retro_fridge_pink",
+      "required": false
+    },
+    {
+      "id": "cluttered:retro_fridge_purple",
+      "required": false
+    },
+    {
+      "id": "cluttered:retro_fridge_red",
+      "required": false
+    },
+    {
+      "id": "cluttered:retro_fridge_turquoise",
+      "required": false
+    },
+    {
+      "id": "cluttered:retro_fridge_white",
+      "required": false
+    },
+    {
+      "id": "cluttered:retro_fridge_yellow",
+      "required": false
+    },
+    {
+      "id": "cluttered:retro_toaster_black",
+      "required": false
+    },
+    {
+      "id": "cluttered:retro_toaster_blue",
+      "required": false
+    },
+    {
+      "id": "cluttered:retro_toaster_pink",
+      "required": false
+    },
+    {
+      "id": "cluttered:retro_toaster_purple",
+      "required": false
+    },
+    {
+      "id": "cluttered:retro_toaster_red",
+      "required": false
+    },
+    {
+      "id": "cluttered:retro_toaster_turquoise",
+      "required": false
+    },
+    {
+      "id": "cluttered:retro_toaster_white",
+      "required": false
+    },
+    {
+      "id": "cluttered:retro_toaster_yellow",
+      "required": false
+    },
+    {
+      "id": "cluttered:sweetheart_baking_set_bowl",
+      "required": false
+    },
+    {
+      "id": "cluttered:sweetheart_counter_drawers",
+      "required": false
+    },
+    {
+      "id": "cluttered:sweetheart_counter_left_door",
+      "required": false
+    },
+    {
+      "id": "cluttered:sweetheart_counter_right_door",
+      "required": false
+    },
+    {
+      "id": "cluttered:sweetheart_sink",
+      "required": false
+    },
+    {
+      "id": "cluttered:tarrytown_stove",
+      "required": false
+    },
+    {
+      "id": "cluttered:tiles_kitchen",
+      "required": false
+    }
+  ]
+}

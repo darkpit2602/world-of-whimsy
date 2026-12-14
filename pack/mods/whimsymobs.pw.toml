@@ -1,0 +1,8 @@
+name = "Whimsy Mobs"
+filename = "whimsymobs-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsymobs-v1.0.0/whimsymobs-1.0.0.jar"
+hash-format = "sha256"
+hash = "f0d36526234f230b1146cb6a5f00585ec4234c93a36bccbddb14f9833e2f010c"

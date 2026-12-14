@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "expandeddelight"
+    }
+  ],
+  "item": "expandeddelight:goat_milk_bottle",
+  "category": "main",
+  "price": 1,
+  "flavors": []
+}

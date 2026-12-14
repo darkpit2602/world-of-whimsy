@@ -1,0 +1,291 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "iron_jetpacks"
+	group: "20A3BF10FF493301"
+	icon: {
+		count: 1
+		id: "ironjetpacks:strap"
+	}
+	id: "1A5A0715B645AE61"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1C614EC8F37E3C36"
+			rewards: [
+				{
+					id: "142E6537223D6D65"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 1L
+					id: "3A1C11FBC818B917"
+					item: {
+						count: 1
+						id: "ironjetpacks:strap"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1F7C5AF96B003372"
+					item: {
+						count: 1
+						id: "ironjetpacks:basic_coil"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1C614EC8F37E3C36"
+			]
+			id: "1D16DD5BCAF08911"
+			rewards: [
+				{
+					id: "401A7364A1DAE67A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "28BD0190E6E8C804"
+					item: {
+						count: 1
+						id: "ironjetpacks:jetpack"
+						components: {
+							"ironjetpacks:jetpack_id": "ironjetpacks:iron"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1D16DD5BCAF08911"
+			]
+			id: "1559909D4FB02C0C"
+			rewards: [
+				{
+					id: "638569C0D0AE6EBC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "3AFF9557E17A4B3D"
+					item: {
+						count: 1
+						id: "ironjetpacks:advanced_coil"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1BD7ABA204F312DB"
+					item: {
+						count: 1
+						id: "ironjetpacks:jetpack"
+						components: {
+							"ironjetpacks:jetpack_id": "ironjetpacks:gold"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1559909D4FB02C0C"
+			]
+			id: "6FB7CC4C69D15520"
+			rewards: [
+				{
+					id: "149B63D2B2F9E02A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "49B94B7DE02D0FC2"
+					item: {
+						count: 1
+						id: "ironjetpacks:elite_coil"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "546CA38CFB85548D"
+					item: {
+						count: 1
+						id: "ironjetpacks:jetpack"
+						components: {
+							"ironjetpacks:jetpack_id": "ironjetpacks:diamond"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"6FB7CC4C69D15520"
+			]
+			id: "3A4E2980BDC8185D"
+			rewards: [
+				{
+					id: "107548C2769884B8"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "77750C29F41D5AF5"
+					item: {
+						count: 1
+						id: "whimsyplushies:jetpack_adorable"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			tasks: [
+				{
+					count: 1L
+					id: "187670D2153D35AE"
+					item: {
+						count: 1
+						id: "ironjetpacks:jetpack"
+						components: {
+							"ironjetpacks:jetpack_id": "ironjetpacks:emerald"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"3A4E2980BDC8185D"
+			]
+			id: "2A8A0080585BF45B"
+			rewards: [
+				{
+					id: "344F09360625F44A"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 2L
+					id: "FCC856031C0F668C"
+					item: {
+						count: 1
+						id: "ironjetpacks:ultimate_coil"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "897E2AEB68F97372"
+					item: {
+						count: 1
+						id: "ironjetpacks:jetpack"
+						components: {
+							"ironjetpacks:jetpack_id": "ironjetpacks:royal"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 9.25d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1D16DD5BCAF08911"
+			]
+			id: "5600B33619689786"
+			optional: true
+			rewards: [
+				{
+					id: "77D921C4F10ACADC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "28D98CA442AEEA53"
+					item: {
+						count: 1
+						id: "ironjetpacks:jetpack"
+						components: {
+							"ironjetpacks:jetpack_id": "ironjetpacks:steel"
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "14352546E4F4238C"
+					item: {
+						count: 1
+						id: "ironjetpacks:jetpack"
+						components: {
+							"ironjetpacks:jetpack_id": "ironjetpacks:electrum"
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1018396B2DD0046C"
+					item: {
+						count: 1
+						id: "ironjetpacks:jetpack"
+						components: {
+							"ironjetpacks:jetpack_id": "ironjetpacks:platinum"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+	progression_mode: "flexible"
+}

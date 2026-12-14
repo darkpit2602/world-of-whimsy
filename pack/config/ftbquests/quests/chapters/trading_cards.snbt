@@ -1,0 +1,514 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "trading_cards"
+	group: "37FD010C41D903AF"
+	icon: {
+		count: 1
+		id: "whimsytcg:critters_of_the_realm_booster_pack"
+	}
+	id: "5DD92FC499E3C88F"
+	order_index: 4
+	quest_links: [
+		{
+			id: "5AA1EBA9F4A8A6A7"
+			linked_quest: "1EFF6E02CA10EFF4"
+			x: 1.5d
+			y: 4.25d
+		}
+	]
+	quests: [
+		{
+			id: "7C36624E0E2E1B09"
+			rewards: [
+				{
+					id: "1BD1EF9FE0F9D186"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1701551C8CBDCF82"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7C36624E0E2E1B09"
+			]
+			id: "622CDE2381BA26EA"
+			rewards: [
+				{
+					id: "6CD79DB1CA00F9B6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "19C49765B447D466"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsytcg:lovely_lops_booster_pack)item(whimsytcg:critters_of_the_realm_booster_pack)item(whimsytcg:native_nature_booster_pack)item(whimsytcg:night_terrors_booster_pack)item(whimsytcg:full_of_frights_booster_pack)item(whimsytcg:wild_west_booster_pack)item(whimsytcg:christmas_booster_pack)item(whimsytcg:night_at_the_museum_booster_pack)item(whimsytcg:spellbound_booster_pack)item(whimsytcg:living_off_the_land_booster_pack)item(whimsytcg:catch_of_the_day_booster_pack)item(whimsytcg:cataclysm_booster_pack)item(whimsytcg:ad_astra_booster_pack))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"622CDE2381BA26EA"
+			]
+			id: "172DE5ED0262301E"
+			rewards: [
+				{
+					id: "12ED4E1DC3188188"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "41CC5A814A2AD972"
+					item: {
+						count: 1
+						id: "whimsytcg:oak_card_frame"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"172DE5ED0262301E"
+			]
+			id: "51B4A7DBC66018A1"
+			rewards: [
+				{
+					id: "2A6CBBCCD489848A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4C30B407CA62C468"
+					item: {
+						count: 1
+						id: "whimsytcg:oak_card_board"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"51B4A7DBC66018A1"
+			]
+			id: "1A0DBC07080D5F9B"
+			optional: true
+			rewards: [
+				{
+					id: "68A61D5F5378EA3D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1F9881F311329CCB"
+					item: {
+						count: 1
+						id: "whimsytcg:gilded_card_frame"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7C36624E0E2E1B09"
+			]
+			hide_dependency_lines: true
+			id: "369CE5175E7D6C3F"
+			optional: true
+			rewards: [
+				{
+					id: "16E2256F4F96396D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "265F0EF50529E64F"
+					item: {
+						count: 1
+						id: "whimsytcg:lovely_lops_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7C36624E0E2E1B09"
+			]
+			hide_dependency_lines: true
+			id: "75B5352B2756971A"
+			optional: true
+			rewards: [
+				{
+					id: "190E90D8D2E0C18B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "15BB86D5A0F70514"
+					item: {
+						count: 1
+						id: "whimsytcg:critters_of_the_realm_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7C36624E0E2E1B09"
+			]
+			hide_dependency_lines: true
+			id: "1128D9D9C331E7AA"
+			optional: true
+			rewards: [
+				{
+					id: "127B4D7C729D091D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "7A2C20BED442D72B"
+					item: {
+						count: 1
+						id: "whimsytcg:native_nature_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7C36624E0E2E1B09"
+			]
+			hide_dependency_lines: true
+			id: "2ADA9619C9628079"
+			optional: true
+			rewards: [
+				{
+					id: "63227EC33F3D2C69"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "5D227568BCC54671"
+					item: {
+						count: 1
+						id: "whimsytcg:night_terrors_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7C36624E0E2E1B09"
+			]
+			hide_dependency_lines: true
+			id: "34BB730A1183D38B"
+			optional: true
+			rewards: [
+				{
+					id: "705415AFE45E54E5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "43A58A6364E6C515"
+					item: {
+						count: 1
+						id: "whimsytcg:full_of_frights_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7C36624E0E2E1B09"
+			]
+			hide_dependency_lines: true
+			id: "1AAF5FA209B7EE57"
+			optional: true
+			rewards: [
+				{
+					id: "1D6251B593A26753"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "3671CED5A5E323BD"
+					item: {
+						count: 1
+						id: "whimsytcg:wild_west_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7C36624E0E2E1B09"
+			]
+			hide_dependency_lines: true
+			id: "3323D24CBE4F1156"
+			optional: true
+			rewards: [
+				{
+					id: "156813D9BDAB2947"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "14F90AE19E6B6A63"
+					item: {
+						count: 1
+						id: "whimsytcg:christmas_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.25d
+		}
+		{
+			dependencies: [
+				"7C36624E0E2E1B09"
+			]
+			hide_dependency_lines: true
+			id: "1DEA5E17CE59628C"
+			optional: true
+			rewards: [
+				{
+					id: "1D44CF93529F6E65"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "10C4A852281F0947"
+					item: {
+						count: 1
+						id: "whimsytcg:night_at_the_museum_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 4.25d
+		}
+		{
+			dependencies: [
+				"7C36624E0E2E1B09"
+			]
+			hide_dependency_lines: true
+			id: "452ABD82B5FE7247"
+			optional: true
+			rewards: [
+				{
+					id: "3A45A56DAA72CA5B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "17D7B8DCC39D27A8"
+					item: {
+						count: 1
+						id: "whimsytcg:spellbound_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.25d
+		}
+		{
+			dependencies: [
+				"7C36624E0E2E1B09"
+			]
+			hide_dependency_lines: true
+			id: "142058C8FDD23E9F"
+			optional: true
+			rewards: [
+				{
+					id: "3063F7B5D2A8CC8D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "1BD9F485BB403AE4"
+					item: {
+						count: 1
+						id: "whimsytcg:living_off_the_land_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 4.25d
+		}
+		{
+			dependencies: [
+				"7C36624E0E2E1B09"
+			]
+			hide_dependency_lines: true
+			id: "4042E433229331C8"
+			optional: true
+			rewards: [
+				{
+					id: "20076F0CD7517E38"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "1A32AFD99ED046EB"
+					item: {
+						count: 1
+						id: "whimsytcg:catch_of_the_day_booster_pack"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 4.25d
+		}
+		{
+			dependencies: [
+				"369CE5175E7D6C3F"
+				"75B5352B2756971A"
+				"1128D9D9C331E7AA"
+				"2ADA9619C9628079"
+				"34BB730A1183D38B"
+				"1AAF5FA209B7EE57"
+				"3323D24CBE4F1156"
+				"1DEA5E17CE59628C"
+				"452ABD82B5FE7247"
+				"142058C8FDD23E9F"
+				"4042E433229331C8"
+				"1EFF6E02CA10EFF4"
+			]
+			hide_dependency_lines: true
+			min_required_dependencies: 6
+			id: "107491EB214A7373"
+			rewards: [
+				{
+					id: "6FDBDABFBBEBFCDA"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "17DDE461C7ECBF6C"
+					item: {
+						count: 1
+						id: "whimsytcg:gilded_card_gallery"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "63C21C6B7E4B0500"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 3.375d
+		}
+	]
+	progression_mode: "flexible"
+}

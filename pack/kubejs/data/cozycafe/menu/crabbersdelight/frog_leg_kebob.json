@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "crabbersdelight"
+    }
+  ],
+  "item": "crabbersdelight:frog_leg_kebob",
+  "category": "main",
+  "price": 13,
+  "product_type": "farmer",
+  "flavors": []
+}

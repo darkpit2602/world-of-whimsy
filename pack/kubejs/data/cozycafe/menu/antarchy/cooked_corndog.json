@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "antarchy"
+    }
+  ],
+  "item": "antarchy:cooked_corndog",
+  "category": "main",
+  "price": 25,
+  "flavors": []
+}

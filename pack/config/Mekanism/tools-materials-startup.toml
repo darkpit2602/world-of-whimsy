@@ -255,7 +255,7 @@
 		#Base armor toughness value of Bronze armor.
 		# Default: 1.0
 		# Range: 0.0 ~ 3.4028234663852886E38
-		bronzeToughness = 1.0
+		bronzeToughness = 2.0
 		#Base armor knockback resistance value of Bronze armor.
 		# Default: 0.0
 		# Range: 0.0 ~ 3.4028234663852886E38
@@ -267,7 +267,7 @@
 		#Protection value of Bronze boots.
 		# Default: 2
 		# Range: > 0
-		bronzeBootArmor = 2
+		bronzeBootArmor = 3
 		#Maximum durability of Bronze leggings.
 		# Default: 270
 		# Range: > 1
@@ -283,7 +283,7 @@
 		#Protection value of Bronze chestplates.
 		# Default: 7
 		# Range: > 0
-		bronzeChestplateArmor = 7
+		bronzeChestplateArmor = 8
 		#Maximum durability of Bronze helmets.
 		# Default: 198
 		# Range: > 1
@@ -540,7 +540,7 @@
 		#Base armor toughness value of Refined Glowstone armor.
 		# Default: 0.0
 		# Range: 0.0 ~ 3.4028234663852886E38
-		refined_glowstoneToughness = 0.0
+		refined_glowstoneToughness = 2.0
 		#Base armor knockback resistance value of Refined Glowstone armor.
 		# Default: 0.0
 		# Range: 0.0 ~ 3.4028234663852886E38

@@ -1,0 +1,926 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "relics_bosses"
+	group: "7FD6D59BBBDC0E33"
+	icon: {
+		count: 1
+		id: "minecraft:totem_of_undying"
+	}
+	id: "13A5E1ECBE2F44E6"
+	order_index: 4
+	quest_links: [
+		{
+			id: "13A2177490DA7BBB"
+			linked_quest: "1138EB675FEB75B6"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "34F5AE37FBBC5C98"
+			linked_quest: "19BB3A7570E12A6C"
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			id: "104FEA97546731B0"
+			linked_quest: "1E40C476B8D0EA0A"
+			x: -2.0d
+			y: 3.0d
+		}
+	]
+	quests: [
+		{
+			id: "118E7A1086D9BD57"
+			rewards: [
+				{
+					id: "39A825B21AA1721F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "69F865F2FCC217AB"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"118E7A1086D9BD57"
+			]
+			id: "17D913964F3A24CB"
+			rewards: [
+				{
+					id: "5730790C8ECFC569"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "1F1DA6A8F777BCEF"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(relics:reflective_necklace)item(relics:jellyfish_necklace)item(relics:kinetic_belt)item(relics:springy_boot)item(relics:leafy_mantle)item(relics:roller_skate)item(relics:midnight_mantle)item(relics:chorus_staff)item(relics:piglin_mask)item(relics:cut_glass_boot)item(relics:ring_of_the_seven_deadly_sins)item(relics:sphere_of_self_sacrifice)item(relics:hunting_belt)item(relics:rider_flute)item(relics:clot_of_time)item(relics:chef_hat)item(relics:experience_disperser)item(relics:glitchy_mantle)item(relics:ghostly_mantle)item(relics:shield_of_retaliation)item(relics:golden_tooth)item(relics:pet_bone))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			id: "12008FE972B20545"
+			rewards: [
+				{
+					id: "1A055091AEF7F352"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1868005A96816FDB"
+					item: {
+						count: 1
+						id: "relics:relic_experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"118E7A1086D9BD57"
+			]
+			id: "1820E25021672D43"
+			optional: true
+			rewards: [
+				{
+					id: "1ED61F6EB7D010E6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "4BA8D3284CC71B39"
+					item: {
+						count: 1
+						id: "lootr:trophy"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "137CA673D5C7F8B2"
+			optional: true
+			rewards: [
+				{
+					id: "1D9AA20E11D5148D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "3482F089702E29CD"
+					item: {
+						count: 1
+						id: "relics:reflective_necklace"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "1F620F0550EE294D"
+			optional: true
+			rewards: [
+				{
+					id: "1AFB6FEB030D8E1D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "198DFEFB64EE4145"
+					item: {
+						count: 1
+						id: "relics:jellyfish_necklace"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "1ACEB7D56DCF229D"
+			optional: true
+			rewards: [
+				{
+					id: "1814828A0DEB82AD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "59D98C6071BA8A0A"
+					item: {
+						count: 1
+						id: "relics:kinetic_belt"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "1A20371E98BB78F9"
+			optional: true
+			rewards: [
+				{
+					id: "3160A9421E73C545"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "10C410E715D03E89"
+					item: {
+						count: 1
+						id: "relics:springy_boot"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "14CEEE4ABC60DBAD"
+			optional: true
+			rewards: [
+				{
+					id: "16D3446B7C7F2374"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "10D3E325C8E4688F"
+					item: {
+						count: 1
+						id: "relics:leafy_mantle"
+					}
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "1AEDA54C547C7A1F"
+			optional: true
+			rewards: [
+				{
+					id: "1C097EA58F197668"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "14E415FF9756E0EA"
+					item: {
+						count: 1
+						id: "relics:roller_skate"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "1616921D22268C2C"
+			optional: true
+			rewards: [
+				{
+					id: "1280AECA82F0B75C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "6900D8D0CE7D3BC2"
+					item: {
+						count: 1
+						id: "relics:midnight_mantle"
+					}
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "2BF5219142025CD6"
+			optional: true
+			rewards: [
+				{
+					id: "1310006A095B403D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "6474EB3494B4AD30"
+					item: {
+						count: 1
+						id: "relics:chorus_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "1B733C3FA6520A87"
+			optional: true
+			rewards: [
+				{
+					id: "3B9C804C33A13A10"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "192E2182C78A3A21"
+					item: {
+						count: 1
+						id: "relics:piglin_mask"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "7B876C27579BB8AA"
+			optional: true
+			rewards: [
+				{
+					id: "131DDEE25A95AB81"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1AB60E280E0CBDD6"
+					item: {
+						count: 1
+						id: "relics:cut_glass_boot"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "6F1203E927668C0D"
+			optional: true
+			rewards: [
+				{
+					id: "139184087BC24DA9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1B2E5CABA742AF8F"
+					item: {
+						count: 1
+						id: "relics:ring_of_the_seven_deadly_sins"
+					}
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "13CD58E65F359D15"
+			optional: true
+			rewards: [
+				{
+					id: "342ACDBEBB766D33"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "20096F49E38C2F80"
+					item: {
+						count: 1
+						id: "relics:sphere_of_self_sacrifice"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "123F39ABDDE2E258"
+			optional: true
+			rewards: [
+				{
+					id: "1BE1250FC634E142"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "7709895173F5DDF3"
+					item: {
+						count: 1
+						id: "relics:hunting_belt"
+					}
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "32948EF122D595C7"
+			optional: true
+			rewards: [
+				{
+					id: "127990D55BD0D009"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "4DC7DD5045A8B7C3"
+					item: {
+						count: 1
+						id: "relics:rider_flute"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "48BA7B14E3BE2A76"
+			optional: true
+			rewards: [
+				{
+					id: "1B547F96DEDA0970"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "19F5F7A10D181A62"
+					item: {
+						count: 1
+						id: "relics:clot_of_time"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "5E86F09C70A91F54"
+			optional: true
+			rewards: [
+				{
+					id: "6DEA5C10C68641C0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "10124A7F918D077C"
+					item: {
+						count: 1
+						id: "relics:chef_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "16473B967818CBB9"
+			optional: true
+			rewards: [
+				{
+					id: "1E21CDEE0A50D13B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "150F756A6AA37B1F"
+					item: {
+						count: 1
+						id: "relics:experience_disperser"
+					}
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "1D08B028CCFF90B3"
+			optional: true
+			rewards: [
+				{
+					id: "74C7917C25DF2083"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "13E2C58D1F77571F"
+					item: {
+						count: 1
+						id: "relics:glitchy_mantle"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "238CE88080744C1C"
+			optional: true
+			rewards: [
+				{
+					id: "1E2751F1382B0AD9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "110B0797F7788839"
+					item: {
+						count: 1
+						id: "relics:ghostly_mantle"
+					}
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "15C0966D903EA8B6"
+			optional: true
+			rewards: [
+				{
+					id: "771DF84D9570661A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "13DA498444667FA3"
+					item: {
+						count: 1
+						id: "relics:shield_of_retaliation"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "13FA640C737D4FBF"
+			optional: true
+			rewards: [
+				{
+					id: "1AB8C96316D3BAFB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1CE0BCC02019FF57"
+					item: {
+						count: 1
+						id: "relics:golden_tooth"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"17D913964F3A24CB"
+			]
+			hide_dependency_lines: true
+			id: "130BD9AD3C430FBE"
+			optional: true
+			rewards: [
+				{
+					id: "1DEAEB16408CF337"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "56E96145D815EC43"
+					item: {
+						count: 1
+						id: "relics:pet_bone"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"137CA673D5C7F8B2"
+				"1F620F0550EE294D"
+				"1ACEB7D56DCF229D"
+				"1A20371E98BB78F9"
+				"14CEEE4ABC60DBAD"
+				"1AEDA54C547C7A1F"
+				"1616921D22268C2C"
+				"2BF5219142025CD6"
+				"1B733C3FA6520A87"
+				"7B876C27579BB8AA"
+				"6F1203E927668C0D"
+				"13CD58E65F359D15"
+				"123F39ABDDE2E258"
+				"32948EF122D595C7"
+				"48BA7B14E3BE2A76"
+				"5E86F09C70A91F54"
+				"16473B967818CBB9"
+				"1D08B028CCFF90B3"
+				"238CE88080744C1C"
+				"15C0966D903EA8B6"
+				"13FA640C737D4FBF"
+				"130BD9AD3C430FBE"
+			]
+			hide_dependency_lines: true
+			id: "62BF160792374544"
+			optional: true
+			rewards: [
+				{
+					id: "2FC158F3C68BE399"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "1058D2171314F114"
+					type: "checkmark"
+				}
+			]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"118E7A1086D9BD57"
+			]
+			hide_dependency_lines: true
+			id: "18E29D1BCA638E00"
+			optional: true
+			rewards: [
+				{
+					id: "7C71F1824FADFFFA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:elder_guardian"
+					id: "1F5D43774D0D5E5F"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 19.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"118E7A1086D9BD57"
+			]
+			hide_dependency_lines: true
+			id: "1884E4A0CEDEEB2C"
+			rewards: [
+				{
+					id: "3E8AD742AE286E4A"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					entity: "minecraft:wither"
+					id: "221DC6E9B4D68275"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 20.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"118E7A1086D9BD57"
+				"2EC1811CBA22F9D7"
+			]
+			hide_dependency_lines: true
+			id: "15FA0BBD02DC98DE"
+			rewards: [
+				{
+					id: "3A4D189D09C72489"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "minecraft:ender_dragon"
+					id: "1EE0A9E675496A21"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 20.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"118E7A1086D9BD57"
+			]
+			hide_dependency_lines: true
+			id: "1C96B8FD4E47F349"
+			optional: true
+			rewards: [
+				{
+					id: "1CC605A3185447F9"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:warden"
+					id: "1D396C5EA125ED04"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 20.5d
+			y: 0.0d
+		}
+	]
+	progression_mode: "flexible"
+}

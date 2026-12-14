@@ -1,0 +1,14 @@
+{
+  "primaryColor": "#5a955d",
+  "secondaryColor": "#304030",
+  "particleColor": "#a1b79b",
+  "flowerBlock": "oritech:biosteel_block",
+  "size": 0.8,
+  "selfbreed": false,
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ]
+}

@@ -126,7 +126,7 @@
 	#Levels of experience needed to set or change the address.
 	# Default: 3
 	# Range: 0 ~ 128
-	address_experience_levels_cost = 3
+	address_experience_levels_cost = 0
 
 [letter]
 	#Letter screen pauses singleplayer game.

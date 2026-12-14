@@ -1,0 +1,205 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "whimsyitems:kitchen_allspice_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_aspen_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_avocado_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_balsam_fir_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_birch_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_candy_cane_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_cashew_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_cedar_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_crabapple_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_dark_oak_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_douglas_fir_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_elderberry_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_elm_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_evergreen_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_flowering_willow_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_fustic_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_golden_delicious_apple_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_ironwood_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_jacaranda_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_jackfruit_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_jungle_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_mahogany_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_marble_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_oak_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_palm_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_pine_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_polished_chalcedony_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_polished_cut_asurine_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_polished_cut_calcite_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_polished_cut_diorite_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_polished_cut_dripstone_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_polished_cut_granite_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_polished_cut_limestone_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_polished_cut_ochrum_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_polished_cut_scorchia_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_polished_cut_scoria_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_polished_cut_tuff_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_polished_limestone_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_polished_red_rock_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_redwood_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_smooth_blue_sandstone_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_smooth_shellstone_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_smooth_sourcestone_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_smooth_windswept_sandstone_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_sourcestone_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_spirit_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_spruce_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_sycamore_sink",
+      "required": false
+    },
+    {
+      "id": "whimsyitems:kitchen_willow_sink",
+      "required": false
+    },
+    {
+      "id": "cookingforblockheads:sink",
+      "required": false
+    }
+  ]
+}

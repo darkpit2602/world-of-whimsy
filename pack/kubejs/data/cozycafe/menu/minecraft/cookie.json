@@ -1,0 +1,9 @@
+{
+  "item": "minecraft:cookie",
+  "category": "dessert",
+  "price": 1,
+  "flavors": [
+    "sweet",
+    "chocolate"
+  ]
+}

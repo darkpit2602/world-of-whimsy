@@ -1,0 +1,459 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "photography"
+	group: "174428A3B3E35437"
+	icon: {
+		count: 1
+		id: "exposure:camera"
+	}
+	id: "229ECC79738278DC"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"1C77279E537EDB2E"
+			]
+			id: "74FCD47B18195326"
+			rewards: [
+				{
+					id: "2E624850A5765BEC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13BA8348842205FB"
+					item: {
+						count: 1
+						id: "whimsyplushies:instant_camera_adorable"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "14C6B882A8AED287"
+					item: {
+						count: 1
+						id: "exposure_polaroid:instant_camera"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1FB617B534E93D7F"
+					item: {
+						count: 1
+						id: "exposure_polaroid:instant_color_slide"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"74FCD47B18195326"
+			]
+			id: "197A5A77DE74EB37"
+			optional: true
+			rewards: [
+				{
+					id: "1EF7C888AFEBB94F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 4L
+					id: "1BCF4BB73433172E"
+					item: {
+						count: 1
+						id: "exposure_polaroid:instant_black_and_white_slide"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"74FCD47B18195326"
+			]
+			id: "1C877081D1989C14"
+			optional: true
+			rewards: [
+				{
+					id: "194CACE03A537A6E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 2L
+					id: "17E88F8B556B7BD2"
+					item: {
+						count: 1
+						id: "exposure_polaroid:high_sensitivity_instant_color_slide"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "exposure:camera"
+			}
+			id: "67B948305015BDEE"
+			rewards: [
+				{
+					id: "1C56A9AE615A5AA9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "165136B09C1C883C"
+					item: {
+						count: 1
+						id: "exposure:lightroom"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					advancement: "exposure:adventure/exposure"
+					criterion: ""
+					id: "1841BE5D6502EFB4"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"67B948305015BDEE"
+			]
+			id: "17C71AF06D4765D5"
+			rewards: [
+				{
+					id: "764C7CB27849EB90"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "406F0ED282545E32"
+					item: {
+						count: 1
+						id: "exposure:lightroom"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1F3AFAA97064966B"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exposure:developed_black_and_white_film)item(exposure:developed_color_film))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"17C71AF06D4765D5"
+			]
+			id: "1C77279E537EDB2E"
+			rewards: [
+				{
+					id: "1D9338964040070F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3A0D67E43E6D6568"
+					item: {
+						count: 1
+						id: "whimsyplushies:film_camera_adorable"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "15406D3E9825E67C"
+					item: {
+						count: 1
+						id: "exposure:photograph"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"17C71AF06D4765D5"
+			]
+			id: "1B1E65B4F387A476"
+			rewards: [
+				{
+					id: "742F42B39080F6D1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1FA9A9CA8559645A"
+					item: {
+						count: 1
+						id: "exposure:color_film"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "6E1B47A6D0D84846"
+					item: {
+						count: 1
+						id: "exposure:developed_color_film"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"67B948305015BDEE"
+			]
+			id: "6266EDAB6FBC8E31"
+			optional: true
+			rewards: [
+				{
+					id: "12FB3D6DC12FE7A3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "176AEA7EDABE7D0A"
+					item: {
+						count: 1
+						id: "exposure:high_sensitivity_black_and_white_film"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"67B948305015BDEE"
+			]
+			id: "36D6ADDA4CA53B82"
+			optional: true
+			rewards: [
+				{
+					id: "1A5000E19546CC0C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "13DF3ABBD521F2F5"
+					item: {
+						count: 1
+						id: "exposure:camera_stand"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1C77279E537EDB2E"
+			]
+			id: "11BBA38D2FEE2278"
+			optional: true
+			rewards: [
+				{
+					id: "105591F152778F06"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "2DCA19306B49CAD1"
+					item: {
+						count: 1
+						id: "exposure:chromatic_sheet"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1C77279E537EDB2E"
+			]
+			id: "17C249FA77247F1E"
+			rewards: [
+				{
+					id: "1A936F1D0B960F3C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "572DAD0AB556D92E"
+					item: {
+						count: 1
+						id: "exposure:photograph_frame"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1217988BC5B16691"
+					item: {
+						count: 1
+						id: "exposure:glass_photograph_frame"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1C77279E537EDB2E"
+			]
+			id: "32646731CA39CCB3"
+			rewards: [
+				{
+					id: "1660CC503262569F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "2BDE5CBE3BEA6E97"
+					item: {
+						count: 1
+						id: "exposure:album"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1C77279E537EDB2E"
+			]
+			id: "13BC7AB56EC6037E"
+			optional: true
+			rewards: [
+				{
+					id: "5E4A12E93BFCB0ED"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1D20708E18DC4E62"
+					item: {
+						count: 1
+						id: "exposure:aged_photograph"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1C77279E537EDB2E"
+			]
+			id: "1D6700248671D308"
+			optional: true
+			rewards: [
+				{
+					id: "1D683887D1C85FA1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "6F58A7FB8FB5A77F"
+					item: {
+						count: 1
+						id: "exposure:interplanar_projector"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+	progression_mode: "flexible"
+}

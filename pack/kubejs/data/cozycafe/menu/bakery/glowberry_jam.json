@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bakery"
+    }
+  ],
+  "item": "bakery:glowberry_jam",
+  "category": "dessert",
+  "price": 5,
+  "product_type": "farmer",
+  "flavors": []
+}

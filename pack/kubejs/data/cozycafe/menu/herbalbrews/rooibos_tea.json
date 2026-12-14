@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "herbalbrews"
+    }
+  ],
+  "item": "herbalbrews:rooibos_tea",
+  "category": "drink",
+  "price": 11,
+  "product_type": "farmer",
+  "flavors": []
+}

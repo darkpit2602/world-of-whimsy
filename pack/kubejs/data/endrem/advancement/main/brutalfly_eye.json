@@ -1,0 +1,36 @@
+{
+  "parent": "endrem:main/basilisk_eye",
+  "display": {
+    "icon": {
+      "id": "endrem:brutalfly_eye",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.whimsy.boss_eyes.brutalfly.title"
+    },
+    "description": {
+      "translate": "advancements.whimsy.boss_eyes.brutalfly.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "brutalfly_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:brutalfly_eye"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "brutalfly_eye"
+    ]
+  ]
+}

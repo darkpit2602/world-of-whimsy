@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "whimsydelight"
+    }
+  ],
+  "item": "whimsydelight:plate_of_prehistoric_roast",
+  "category": "main",
+  "price": 34,
+  "product_type": "farmer",
+  "flavors": []
+}

@@ -1,0 +1,129 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:elder_guardian",
+      "required": false
+    },
+    {
+      "id": "minecraft:ender_dragon",
+      "required": false
+    },
+    {
+      "id": "minecraft:wither",
+      "required": false
+    },
+    {
+      "id": "minecraft:warden",
+      "required": false
+    },
+    {
+      "id": "whimsymobs:phantom_ringmaster",
+      "required": false
+    },
+    {
+      "id": "whimsymobs:lich",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ender_guardian",
+      "required": false
+    },
+    {
+      "id": "cataclysm:netherite_monstrosity",
+      "required": false
+    },
+    {
+      "id": "cataclysm:old_netherite_monstrosity",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ignis",
+      "required": false
+    },
+    {
+      "id": "cataclysm:the_harbinger",
+      "required": false
+    },
+    {
+      "id": "cataclysm:the_leviathan",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ancient_remnant",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ancient_ancient_remnant",
+      "required": false
+    },
+    {
+      "id": "cataclysm:maledictus",
+      "required": false
+    },
+    {
+      "id": "cataclysm:scylla",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ender_golem",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:dead_king",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:fire_boss",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:wilden_boss",
+      "required": false
+    },
+    {
+      "id": "antarchy:basilisk",
+      "required": false
+    },
+    {
+      "id": "antarchy:nightmare",
+      "required": false
+    },
+    {
+      "id": "antarchy:alpha_mantis",
+      "required": false
+    },
+    {
+      "id": "antarchy:emperor_scorpion",
+      "required": false
+    },
+    {
+      "id": "antarchy:toreterror",
+      "required": false
+    },
+    {
+      "id": "antarchy:brutalfly",
+      "required": false
+    },
+    {
+      "id": "antarchy:hercules_beetle",
+      "required": false
+    },
+    {
+      "id": "antarchy:kraken",
+      "required": false
+    },
+    {
+      "id": "antarchy:king",
+      "required": false
+    },
+    {
+      "id": "antarchy:queen",
+      "required": false
+    },
+    {
+      "id": "ec_ad:sculksaur",
+      "required": false
+    }
+  ]
+}

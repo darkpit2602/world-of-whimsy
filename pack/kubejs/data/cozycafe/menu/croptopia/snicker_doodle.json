@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "item": "croptopia:snicker_doodle",
+  "category": "main",
+  "price": 2,
+  "flavors": []
+}

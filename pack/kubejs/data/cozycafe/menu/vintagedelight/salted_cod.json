@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vintagedelight"
+    }
+  ],
+  "item": "vintagedelight:salted_cod",
+  "category": "main",
+  "price": 1,
+  "product_type": "farmer",
+  "flavors": []
+}

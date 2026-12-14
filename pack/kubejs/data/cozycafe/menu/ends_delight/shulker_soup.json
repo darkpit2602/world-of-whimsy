@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ends_delight"
+    }
+  ],
+  "item": "ends_delight:shulker_soup",
+  "category": "main",
+  "price": 21,
+  "flavors": []
+}

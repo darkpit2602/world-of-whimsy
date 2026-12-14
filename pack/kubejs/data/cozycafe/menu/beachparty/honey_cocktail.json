@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "beachparty"
+    }
+  ],
+  "item": "beachparty:honey_cocktail",
+  "category": "drink",
+  "price": 46,
+  "product_type": "farmer",
+  "flavors": []
+}

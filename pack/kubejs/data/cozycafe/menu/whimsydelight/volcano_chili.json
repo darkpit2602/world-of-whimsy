@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "whimsydelight"
+    }
+  ],
+  "item": "whimsydelight:volcano_chili",
+  "category": "main",
+  "price": 32,
+  "product_type": "farmer",
+  "flavors": []
+}

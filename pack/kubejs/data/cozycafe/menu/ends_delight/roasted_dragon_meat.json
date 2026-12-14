@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ends_delight"
+    }
+  ],
+  "item": "ends_delight:roasted_dragon_meat",
+  "category": "main",
+  "price": 4,
+  "flavors": []
+}

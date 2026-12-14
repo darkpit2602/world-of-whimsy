@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "betternether:gravel_desert",
+      "required": false
+    },
+    {
+      "id": "betternether:magma_land",
+      "required": false
+    },
+    {
+      "id": "betternether:poor_nether_grasslands",
+      "required": false
+    },
+    {
+      "id": "betternether:nether_grasslands",
+      "required": false
+    }
+  ]
+}

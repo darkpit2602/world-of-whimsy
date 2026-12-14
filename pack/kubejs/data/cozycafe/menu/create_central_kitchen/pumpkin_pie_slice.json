@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_central_kitchen"
+    }
+  ],
+  "item": "create_central_kitchen:pumpkin_pie_slice",
+  "category": "dessert",
+  "price": 2,
+  "product_type": "farmer",
+  "flavors": []
+}

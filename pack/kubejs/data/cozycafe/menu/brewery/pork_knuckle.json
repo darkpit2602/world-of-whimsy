@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewery"
+    }
+  ],
+  "item": "brewery:pork_knuckle",
+  "category": "main",
+  "price": 58,
+  "product_type": "farmer",
+  "flavors": []
+}

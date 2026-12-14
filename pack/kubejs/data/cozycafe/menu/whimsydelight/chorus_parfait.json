@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "whimsydelight"
+    }
+  ],
+  "item": "whimsydelight:chorus_parfait",
+  "category": "dessert",
+  "price": 18,
+  "product_type": "farmer",
+  "flavors": []
+}

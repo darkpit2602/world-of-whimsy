@@ -1,0 +1,72 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1794931800000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  is_hidden = true
+}
+
+element {
+  element_type = image
+  instance_identifier = whimsy_title_logo
+  custom_element_layer_name = World of Whimsy title
+  source = [source:local]/config/fancymenu/assets/world_of_whimsy_title_candy_cane.png
+  anchor_point = top-centered
+  x = -88
+  y = 12
+  width = 176
+  height = 67
+  stay_on_screen = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  is_hidden = true
+}
+
+decoration_overlay {
+  overlay_type = snowfall
+  instance_identifier = whimsy_snowfall
+  show_decoration_overlay = true
+  snow_intensity = 1.0
+  snow_scale = 1.5
+  snow_speed = 1.0
+  snow_accumulation = true
+  snow_color_hex = #FFFFFF
+}
+
+menu_background {
+  instance_identifier = whimsy_christmas_panorama
+  background_type = panorama
+  show_background = true
+  panorama_name = whimsy_christmas_market
+}
+
+element {
+  element_type = audio_v2
+  instance_identifier = whimsy_menu_music
+  custom_element_layer_name = Christmas market jazz
+  audio_instance_0 = [source:local]/config/fancymenu/assets/christmas_market_jazz.ogg
+  audio_instance_weight_0 = 1.0
+  play_mode = normal
+  looping = true
+  sound_source = music
+  volume = 0.35
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+}

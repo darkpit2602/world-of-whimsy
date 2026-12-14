@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mynethersdelight"
+    }
+  ],
+  "item": "mynethersdelight:burnt_roll",
+  "category": "main",
+  "price": 10,
+  "flavors": []
+}

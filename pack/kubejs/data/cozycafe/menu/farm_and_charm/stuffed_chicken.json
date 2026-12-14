@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farm_and_charm"
+    }
+  ],
+  "item": "farm_and_charm:stuffed_chicken",
+  "category": "main",
+  "price": 15,
+  "product_type": "farmer",
+  "flavors": []
+}

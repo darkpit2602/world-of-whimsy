@@ -1,0 +1,926 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "ranching"
+	group: "1646D25AFEB837DD"
+	icon: {
+		count: 1
+		id: "minecraft:saddle"
+	}
+	id: "1B24CC1DF6BCCE60"
+	order_index: 6
+	quest_links: [
+		{
+			id: "1C713D218CB69E08"
+			linked_quest: "1AAF5FA209B7EE57"
+			x: 4.5d
+			y: 10.25d
+		}
+	]
+	quests: [
+		{
+			id: "3A96EFB51BB5D3E8"
+			rewards: [
+				{
+					id: "615F6EAC8894CC52"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3BBB4E648CAD002E"
+					item: {
+						count: 1
+						id: "whimsy4h:horse_show_board"
+					}
+					type: "item"
+				}
+				{
+					id: "5CD660BAA054CFDC"
+					item: {
+						count: 1
+						id: "whimsyplushies:horse_brown_plushie"
+					}
+					type: "item"
+				}
+				{
+					id: "3370D2787A5CDB46"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:white_saddle_pad"
+					}
+					type: "item"
+				}
+				{
+					id: "1D1FE4B11CC2DCF5"
+					item: {
+						count: 1
+						id: "whimsyitems:jeans_classic"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					advancement: "whimsybuckaroo:first_horse"
+					criterion: ""
+					id: "176091D6F63FE08E"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"3A96EFB51BB5D3E8"
+			]
+			id: "16B41C3EB0E2DD13"
+			rewards: [
+				{
+					id: "178D2F26CE4F2C44"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4F0F29F6AFC35B4E"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:tan_breast_collar"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "374F3C2BA71290AA"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"16B41C3EB0E2DD13"
+			]
+			id: "176420258B6CF781"
+			rewards: [
+				{
+					id: "1ABFB55D53F2C056"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1479C46347782779"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:light_tan_bridle"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1135C2525554B240"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:saddle_rack"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1C8EE847E55BB3E1"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:bridle_rack"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "11AE6FEB1FDCC41E"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:pad_rack"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"176420258B6CF781"
+			]
+			id: "127C61125BFEFD94"
+			rewards: [
+				{
+					id: "17AEFF06584E26F6"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "18310717F7BC7CF7"
+					item: {
+						count: 1
+						id: "whimsyplushies:horse_gray_plushie"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "whimsybuckaroo:dressed_to_impress"
+					criterion: ""
+					id: "111BF05BB2092121"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"16B41C3EB0E2DD13"
+			]
+			id: "1C178BD8921693AD"
+			rewards: [
+				{
+					id: "1AF55F5DAF6FA62A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2F817F7C868CB5C5"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:black_splint_boots"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "754214B42F686EEA"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsybuckaroo:white_polo_wraps)item(whimsybuckaroo:orange_polo_wraps)item(whimsybuckaroo:magenta_polo_wraps)item(whimsybuckaroo:light_blue_polo_wraps)item(whimsybuckaroo:yellow_polo_wraps)item(whimsybuckaroo:lime_polo_wraps)item(whimsybuckaroo:pink_polo_wraps)item(whimsybuckaroo:gray_polo_wraps)item(whimsybuckaroo:light_gray_polo_wraps)item(whimsybuckaroo:cyan_polo_wraps)item(whimsybuckaroo:purple_polo_wraps)item(whimsybuckaroo:blue_polo_wraps)item(whimsybuckaroo:brown_polo_wraps)item(whimsybuckaroo:green_polo_wraps)item(whimsybuckaroo:red_polo_wraps)item(whimsybuckaroo:black_polo_wraps))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"3A96EFB51BB5D3E8"
+			]
+			id: "1C103DF39452313B"
+			optional: true
+			rewards: [
+				{
+					id: "16E9E8C2C2AFF4E0"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3CF4BA7E09CD9CB2"
+					item: {
+						count: 1
+						id: "whimsyitems:furniture_spruce_chest_of_drawers"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "6E8CC56A1A7E3C59"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsybuckaroo:rio_grande_saddle_pad)item(whimsybuckaroo:stepped_diamond_saddle_pad)item(whimsybuckaroo:turquoise_arrow_saddle_pad)item(whimsybuckaroo:two_grey_hills_saddle_pad)item(whimsybuckaroo:desert_sunset_saddle_pad)item(whimsybuckaroo:sage_chevron_saddle_pad)item(whimsybuckaroo:candy_cane_saddle_pad)item(whimsybuckaroo:holly_saddle_pad)item(whimsybuckaroo:snowflake_saddle_pad)item(whimsybuckaroo:christmas_plaid_saddle_pad)item(whimsybuckaroo:christmas_sweater_saddle_pad)item(whimsybuckaroo:gingerbread_saddle_pad))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"3A96EFB51BB5D3E8"
+			]
+			id: "1D5B64F67B1020A1"
+			rewards: [
+				{
+					id: "309B2F5A4145FC81"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "74AAC8D364BE7EB8"
+					item: {
+						count: 4
+						id: "whimsybuckaroo:pipe_post"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 16L
+					id: "62F76E826D6725FD"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:pipe_corral"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "13A89CE105131DCD"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:pipe_corral_gate"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"1D5B64F67B1020A1"
+			]
+			id: "1E0C919F4E17328A"
+			rewards: [
+				{
+					id: "71EF5263249AD56A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6D6EA7434BBF08BB"
+					item: {
+						count: 2
+						id: "whimsybuckaroo:red_sheet_metal_roof"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 8L
+					id: "2D2085EC84311B45"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:sheet_metal_roof"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "179355D0D164FA28"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:pipe_post"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1D5B64F67B1020A1"
+			]
+			id: "3CFE24012E0C9A2D"
+			rewards: [
+				{
+					id: "7C22AC7D74FB5665"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "105A7C2797F46FBD"
+					item: {
+						count: 1
+						id: "whimsyplushies:horse_chestnut_plushie"
+					}
+					type: "item"
+				}
+				{
+					id: "143F3B4FB11B7836"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:rodeo_racing_barrel"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					count: 3L
+					id: "3CB079EF027A03ED"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsybuckaroo:red_racing_barrel)item(whimsybuckaroo:blue_racing_barrel)item(whimsybuckaroo:yellow_racing_barrel)item(whimsybuckaroo:rodeo_racing_barrel))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"3A96EFB51BB5D3E8"
+			]
+			id: "150DA56AA8B21EA9"
+			optional: true
+			rewards: [
+				{
+					id: "134EC49F8D97CC65"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "17F197AC8530F86E"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:candy_cane_polo_wraps"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "189B8E42970105B8"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsybuckaroo:candy_cane_saddle_pad)item(whimsybuckaroo:holly_saddle_pad)item(whimsybuckaroo:snowflake_saddle_pad)item(whimsybuckaroo:christmas_plaid_saddle_pad)item(whimsybuckaroo:christmas_sweater_saddle_pad)item(whimsybuckaroo:gingerbread_saddle_pad)item(whimsybuckaroo:candy_cane_polo_wraps)item(whimsybuckaroo:holly_polo_wraps)item(whimsybuckaroo:snowflake_polo_wraps)item(whimsybuckaroo:christmas_plaid_polo_wraps)item(whimsybuckaroo:gingerbread_polo_wraps))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"16B41C3EB0E2DD13"
+			]
+			id: "1AEE6F3E1A43F81A"
+			optional: true
+			rewards: [
+				{
+					id: "16D33AE86C4B19AE"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "1B7D68E9A67855E2"
+					item: {
+						count: 1
+						id: "whimsyplushies:horse_black_plushie"
+					}
+					type: "item"
+				}
+				{
+					id: "1C55164F98E3331E"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:show_bridle"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "1A794830A7EBC478"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "19D70CA16414D4C0"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+						components: {
+							"whimsybuckaroo:saddle": "whimsybuckaroo:saddle/tooled"
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7611F3FAA0856AC3"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+						components: {
+							"whimsybuckaroo:saddle": "whimsybuckaroo:saddle/light_tan"
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "783AB456D591F50D"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+						components: {
+							"whimsybuckaroo:saddle": "whimsybuckaroo:saddle/black"
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1246DDDF8F8CCBF7"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+						components: {
+							"whimsybuckaroo:saddle": "whimsybuckaroo:saddle/mahogany"
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "5099D48A2DEAC143"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+						components: {
+							"whimsybuckaroo:saddle": "whimsybuckaroo:saddle/show"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3A96EFB51BB5D3E8"
+			]
+			id: "138B62DC79DB1F04"
+			rewards: [
+				{
+					id: "105FA6E16AF98E7A"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "18EA87FFFC4077DA"
+					item: {
+						count: 1
+						id: "whimsyplushies:horse_white_plushie"
+					}
+					type: "item"
+				}
+				{
+					id: "1419D1D8A026E4FD"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:western_rocking_chair"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					advancement: "whimsybuckaroo:first_foal"
+					criterion: ""
+					id: "42A76E3F6CC8D398"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"3A96EFB51BB5D3E8"
+			]
+			id: "1FD047FDC1A3B8C1"
+			optional: true
+			rewards: [
+				{
+					id: "6FDFCAA7068E98FF"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "12E266B01A360A4C"
+					item: {
+						count: 1
+						id: "whimsyplushies:skeleton_horse_plushie"
+					}
+					type: "item"
+				}
+				{
+					id: "1A3C7C9E3C11C742"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:western_cow_skull"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					advancement: "whimsybuckaroo:skeleton_trap"
+					criterion: ""
+					id: "17335C128A121D7C"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1D5B64F67B1020A1"
+			]
+			id: "179290F4C9FE57D5"
+			optional: true
+			rewards: [
+				{
+					id: "1F503FFADEB10CD2"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "18F5B0986D0FF8A1"
+					item: {
+						count: 1
+						id: "whimsyitems:furniture_spruce_table_lamp"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1DC5EB6F068190C2"
+					item: {
+						count: 1
+						id: "whimsyitems:furniture_spruce_single_bed"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"179290F4C9FE57D5"
+			]
+			id: "5156B44EAFA870AF"
+			optional: true
+			rewards: [
+				{
+					id: "15E4CB8F71071042"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7D406765FE29D552"
+					item: {
+						count: 1
+						id: "whimsybuckaroo:western_potted_cactus"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "7C74F314052E43CA"
+					item: {
+						count: 1
+						id: "whimsyitems:furniture_spruce_nightstand"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "543CD00BBA7A6AAE"
+					item: {
+						count: 1
+						id: "whimsyitems:furniture_spruce_wardrobe"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"138B62DC79DB1F04"
+			]
+			id: "19735022053D68F5"
+			rewards: [
+				{
+					id: "1D077D51B7E3A885"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "18634DE603B09EEA"
+					item: {
+						count: 3
+						id: "whimsy4h:ribbon_line"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1F8FA19D8B463679"
+					item: {
+						count: 1
+						id: "whimsy4h:pedigree_paper"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"19735022053D68F5"
+			]
+			id: "42DDB44B26B09149"
+			rewards: [
+				{
+					id: "13DD07A134A37D23"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1BB80400C362A88E"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsy4h:horse_ribbon_blue)item(whimsy4h:horse_ribbon_red)item(whimsy4h:horse_ribbon_yellow)item(whimsy4h:horse_ribbon_white)item(whimsy4h:horse_ribbon_pink)item(whimsy4h:horse_ribbon_green)item(whimsy4h:horse_ribbon_purple)item(whimsy4h:horse_ribbon_brown))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"42DDB44B26B09149"
+			]
+			id: "1159F88C1878326B"
+			rewards: [
+				{
+					id: "26FD6888B9C7A6FB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "14F89F9DFE05BB33"
+					item: {
+						count: 1
+						id: "whimsy4h:horse_ribbon_blue"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"1159F88C1878326B"
+			]
+			id: "63AE86FCE9AA9A2F"
+			rewards: [
+				{
+					id: "1FBACF430580168F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5E8CC4922AF9B7DB"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsy4h:horse_rosette_champion)item(whimsy4h:horse_rosette_reserve))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"63AE86FCE9AA9A2F"
+			]
+			id: "15995DED029D02FB"
+			rewards: [
+				{
+					id: "166C4A3ECC6178A8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "11979379C046CD90"
+					item: {
+						count: 1
+						id: "whimsy4h:horse_trophy_bronze"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"15995DED029D02FB"
+			]
+			id: "1B2278264F65326F"
+			rewards: [
+				{
+					id: "1EA14DC970D25B89"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "764ED351DA5247FE"
+					item: {
+						count: 1
+						id: "whimsy4h:horse_trophy_silver"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"1B2278264F65326F"
+			]
+			id: "6EE0CB24DD363187"
+			rewards: [
+				{
+					id: "26811519A90FF15D"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "4B73931A08FB0153"
+					item: {
+						count: 1
+						id: "whimsyplushies:unicorn_plushie"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "1E29DB9670F389D2"
+					item: {
+						count: 1
+						id: "whimsy4h:horse_trophy_gold"
+					}
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 9.0d
+		}
+	]
+	progression_mode: "flexible"
+}

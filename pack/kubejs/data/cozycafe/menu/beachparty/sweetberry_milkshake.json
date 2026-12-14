@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "beachparty"
+    }
+  ],
+  "item": "beachparty:sweetberry_milkshake",
+  "category": "drink",
+  "price": 9,
+  "product_type": "farmer",
+  "flavors": []
+}

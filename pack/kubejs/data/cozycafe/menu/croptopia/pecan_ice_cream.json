@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "item": "croptopia:pecan_ice_cream",
+  "category": "dessert",
+  "price": 83,
+  "flavors": []
+}

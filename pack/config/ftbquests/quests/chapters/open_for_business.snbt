@@ -1,0 +1,325 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "open_for_business"
+	group: "174428A3B3E35437"
+	icon: {
+		count: 1
+		id: "cozycafe:cafe_sign"
+	}
+	id: "2C99B78F13849515"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "cozycafe:cafe_sign"
+			}
+			id: "191655BBB452E1BB"
+			rewards: [
+				{
+					id: "12957E43AAE499B5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3F1C8586E117B2C3"
+					type: "checkmark"
+				}
+			]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"191655BBB452E1BB"
+			]
+			id: "1B51BDFB4480B219"
+			rewards: [
+				{
+					id: "1E1285174EE71F5F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "246625CE973CFCE8"
+					item: {
+						count: 1
+						id: "cozycafe:cafe_menu"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"191655BBB452E1BB"
+			]
+			id: "164DC2D5EB8A5E9A"
+			rewards: [
+				{
+					id: "6D17342100729F4D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5E8D37F22F8DA3D4"
+					item: {
+						count: 1
+						id: "cozycafe:cafe_sign"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"1B51BDFB4480B219"
+				"164DC2D5EB8A5E9A"
+			]
+			id: "383633D58DADB9A8"
+			rewards: [
+				{
+					id: "6D7F217498D30A3A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "18ADD797F244748A"
+					item: {
+						count: 1
+						id: "cozycafe:cafe_manager"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"191655BBB452E1BB"
+			]
+			id: "1E3EEE28D5C4ADB6"
+			rewards: [
+				{
+					id: "128BDC0EF0F12208"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "79F9546BE0CF6C7A"
+					item: {
+						count: 1
+						id: "cozycafe:serving_plate"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"1E3EEE28D5C4ADB6"
+			]
+			icon: {
+				count: 1
+				id: "whimsyitems:kitchen_oak_plating_station"
+			}
+			id: "1E3EE334CCC6EDCE"
+			rewards: [
+				{
+					id: "736D259BDE82DA56"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1643849E75DD3465"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsyitems:kitchen_oak_plating_station)item(whimsyitems:kitchen_spruce_plating_station)item(whimsyitems:kitchen_birch_plating_station)item(whimsyitems:kitchen_jungle_plating_station)item(whimsyitems:kitchen_dark_oak_plating_station))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"383633D58DADB9A8"
+			]
+			id: "4092383B7417CCCD"
+			rewards: [
+				{
+					id: "13BBA22CA915F9DF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "whimsypost:cafe/opened"
+					criterion: ""
+					id: "19823F88BF462659"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4092383B7417CCCD"
+			]
+			id: "17E554B10B667971"
+			rewards: [
+				{
+					id: "434F6C77C0239E57"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "whimsypost:cafe/regulars"
+					criterion: ""
+					id: "4A4F0C602841D5A7"
+					type: "advancement"
+				}
+			]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"17E554B10B667971"
+			]
+			id: "151225F6D507742C"
+			rewards: [
+				{
+					id: "41E08B93889374C9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "whimsypost:cafe/stars_1"
+					criterion: ""
+					id: "1C74B8018F786B3F"
+					type: "advancement"
+				}
+			]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"151225F6D507742C"
+			]
+			id: "449B92CCFF3F8D84"
+			rewards: [
+				{
+					id: "1186FF9C1563F9DD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "whimsypost:cafe/stars_3"
+					criterion: ""
+					id: "60828F517B5D10B3"
+					type: "advancement"
+				}
+			]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"449B92CCFF3F8D84"
+			]
+			id: "18485F347AF1CC14"
+			rewards: [
+				{
+					id: "11366421DE0F7BB7"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "whimsypost:cafe/stars_5"
+					criterion: ""
+					id: "755A38FE5138348E"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4092383B7417CCCD"
+			]
+			icon: {
+				count: 1
+				id: "whimsybarista:latte"
+			}
+			id: "155F82CE6D179A52"
+			optional: true
+			rewards: [
+				{
+					id: "15402C8F27389B34"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					advancement: "whimsypost:cafe/latte"
+					criterion: ""
+					id: "160CF49A830FE1AC"
+					type: "advancement"
+				}
+			]
+			x: 5.5d
+			y: 1.5d
+		}
+	]
+	progression_mode: "flexible"
+}

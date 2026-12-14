@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "candlelight"
+    }
+  ],
+  "item": "candlelight:beetroot_salad",
+  "category": "main",
+  "price": 3,
+  "product_type": "farmer",
+  "flavors": []
+}

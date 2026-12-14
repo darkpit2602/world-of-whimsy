@@ -1,0 +1,15 @@
+{
+  "primaryColor": "#531c8c",
+  "secondaryColor": "#7432a6",
+  "particleColor": "#b066ff",
+  "flowerBlock": "oritech:fluxite_block",
+  "size": 0.7,
+  "selfbreed": false,
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ],
+  "renderer": "default_crystal"
+}

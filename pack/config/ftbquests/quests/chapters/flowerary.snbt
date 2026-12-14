@@ -1,0 +1,409 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "flowerary"
+	group: "1646D25AFEB837DD"
+	icon: {
+		count: 1
+		id: "flowerary:empty_pollen_jar"
+	}
+	id: "640B2F9657046D19"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "flowerary:empty_pollen_jar"
+			}
+			id: "166CE2E521E823CB"
+			rewards: [
+				{
+					id: "19E62CC372CCD1D1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 1L
+					id: "7602C73FA9CAE355"
+					item: {
+						count: 1
+						id: "flowerary:empty_pollen_jar"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"166CE2E521E823CB"
+			]
+			icon: {
+				count: 1
+				id: "flowerary:poppy_pollen_jar"
+			}
+			id: "18153C8362B8BFFC"
+			rewards: [
+				{
+					id: "612AD86CFE0B4455"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "42347619EE91438D"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:pollen_jars)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"18153C8362B8BFFC"
+			]
+			icon: {
+				count: 1
+				id: "flowerary:red_rose_seeds"
+			}
+			id: "1D2DCF633A742AEF"
+			rewards: [
+				{
+					id: "1D7FA1C35822F12E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "627A918037DE819A"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:seed_jars)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1D2DCF633A742AEF"
+			]
+			icon: {
+				count: 1
+				id: "flowerary:red_rose"
+			}
+			id: "116D7955B8AAB80B"
+			rewards: [
+				{
+					id: "5E8A84FE7F473E5A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5E60AF36E44C8517"
+					item: {
+						count: 16
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1D10834E578C45F3"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item_tag(flowerary:red_flowers)item_tag(flowerary:orange_flowers)item_tag(flowerary:yellow_flowers)item_tag(flowerary:lime_flowers)item_tag(flowerary:light_blue_flowers)item_tag(flowerary:cyan_flowers)item_tag(flowerary:blue_flowers)item_tag(flowerary:purple_flowers)item_tag(flowerary:magenta_flowers)item_tag(flowerary:pink_flowers)item_tag(flowerary:white_flowers)item_tag(flowerary:brown_flowers)item_tag(flowerary:black_flowers))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"116D7955B8AAB80B"
+			]
+			icon: {
+				count: 1
+				id: "flowerary:blue_tulip"
+			}
+			id: "37A3AD6E15723B83"
+			rewards: [
+				{
+					id: "399F354BEC404EA1"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1330BC7123307B3A"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:red_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "70CD5725CBA0C88C"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:yellow_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "125BEB4B8DC7D08C"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:blue_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1EA628D3C680B7A5"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:white_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"37A3AD6E15723B83"
+			]
+			icon: {
+				count: 1
+				id: "flowerary:pink_peony"
+			}
+			id: "1BE38686ABA77092"
+			optional: true
+			rewards: [
+				{
+					id: "1ED354671D11467B"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "51661F2067D3935A"
+					item: {
+						count: 1
+						id: "whimsyplushies:bee_plushie"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "1E86879820263C33"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:red_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1C679D6F3840ACE9"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:orange_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "54ACE8F77371E572"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:yellow_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "109F98D543F2FA3B"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:lime_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1A65EBBB36EE5A3E"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:light_blue_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1D25F65C0AE3609A"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:cyan_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "6B8120233DE7A26C"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:blue_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3145BEDC70FC4848"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:purple_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1D594E8FEDDF070E"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:magenta_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "687C05932F45F9F9"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:pink_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "16DB3C56FA85474A"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:white_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1ACC4A91663CD943"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:brown_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3FD8F0C583787A8D"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(flowerary:black_flowers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: 0.0d
+		}
+	]
+	progression_mode: "flexible"
+}

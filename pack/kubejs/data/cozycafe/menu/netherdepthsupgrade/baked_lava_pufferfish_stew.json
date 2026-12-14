@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "netherdepthsupgrade"
+    }
+  ],
+  "item": "netherdepthsupgrade:baked_lava_pufferfish_stew",
+  "category": "main",
+  "price": 24,
+  "product_type": "farmer",
+  "flavors": []
+}

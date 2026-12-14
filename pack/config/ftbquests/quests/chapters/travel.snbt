@@ -1,0 +1,268 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "travel"
+	group: "7FD6D59BBBDC0E33"
+	icon: {
+		count: 1
+		id: "minecraft:filled_map"
+	}
+	id: "197B338D8216B2B0"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "140832E4F158897B"
+			rewards: [
+				{
+					id: "202FD0AC6FFA79C8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "136E14A1121BAC08"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"140832E4F158897B"
+			]
+			id: "14054D1A2BADEEEA"
+			rewards: [
+				{
+					id: "1281E5435DFDB20D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "15D0838923A3C1C2"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: -1.25d
+		}
+		{
+			dependencies: [
+				"14054D1A2BADEEEA"
+			]
+			id: "41E96D660D048C4B"
+			optional: true
+			rewards: [
+				{
+					id: "146F0036D004484C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "13E4B3FD817C933F"
+					type: "checkmark"
+				}
+			]
+			x: 3.5d
+			y: -1.25d
+		}
+		{
+			dependencies: [
+				"140832E4F158897B"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:bell"
+			}
+			id: "627E7A56F34F60D9"
+			rewards: [
+				{
+					id: "1C78FA98A8B63FA9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1DECFF624F0933A3"
+					structure: "#minecraft:village"
+					type: "structure"
+				}
+			]
+			x: 2.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"627E7A56F34F60D9"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:cherry_sapling"
+			}
+			id: "11CD17082346A97F"
+			optional: true
+			rewards: [
+				{
+					id: "1E6F364BDA9A2D31"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "28D0D77AD4C77857"
+					structure: "#ctov:village_mountain"
+					type: "structure"
+				}
+			]
+			x: 0.5d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"627E7A56F34F60D9"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:jungle_sapling"
+			}
+			id: "11B235F343708942"
+			optional: true
+			rewards: [
+				{
+					id: "3158945BBAF7F0BC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1D2D2A55E4485F59"
+					structure: "#ctov:village_jungle"
+					type: "structure"
+				}
+			]
+			x: 2.0d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"627E7A56F34F60D9"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:lily_pad"
+			}
+			id: "32CCDC1F7FA3A7D2"
+			optional: true
+			rewards: [
+				{
+					id: "1E88EF8F47CF52EA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "42A2E8A2AE33179C"
+					structure: "#ctov:village_swamp"
+					type: "structure"
+				}
+			]
+			x: 3.5d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"627E7A56F34F60D9"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:snow_block"
+			}
+			id: "2A0170C1E5FEA77E"
+			optional: true
+			rewards: [
+				{
+					id: "1269BED7D4629F0C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1933B77209B29268"
+					structure: "#ctov:village_snowy"
+					type: "structure"
+				}
+			]
+			x: 5.0d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"627E7A56F34F60D9"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:red_mushroom"
+			}
+			id: "5DF945650F31ADF9"
+			optional: true
+			rewards: [
+				{
+					id: "1C6362FB48C4ED60"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "183BC815605F25D9"
+					structure: "#ctov:village_mushroom"
+					type: "structure"
+				}
+			]
+			x: 6.5d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"627E7A56F34F60D9"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:crossbow"
+			}
+			id: "307D766546B6A7A7"
+			optional: true
+			rewards: [
+				{
+					id: "153866DDC7AA1B6D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1A09716ACFAFFE34"
+					structure: "#ctov:pillager_outpost"
+					type: "structure"
+				}
+			]
+			x: 3.5d
+			y: 1.25d
+		}
+	]
+	progression_mode: "flexible"
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bakery"
+    }
+  ],
+  "item": "bakery:apple_pie_slice",
+  "category": "dessert",
+  "price": 6,
+  "product_type": "farmer",
+  "flavors": []
+}

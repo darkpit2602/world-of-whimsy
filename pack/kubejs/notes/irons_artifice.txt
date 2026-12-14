@@ -1,0 +1,18 @@
+Iron's Arms 'n Artifice (2026-12-09, Juliet: "i think i do want to add these" after the balance report in
+workspace/mod-explorations/irons-arms-and-artifice.md)
+
+Historical-fantasy guns by iron431 (the Iron's Spells author). It needs irons_lib 2.2.0+ and GeckoLib, both already
+in the pack, but not Iron's Spells itself.
+
+What the pack changes:
+- defaultconfigs/irons_artifice-server.toml: Six-Shooter damage 8 -> 4, Clockwork Rifle 7 -> 5.5, Blunderbuss
+  22 -> 12 (split across 8 pellets), so no gun out-damages its tier's sword (gear curve in
+  workspace/gear-balance/PROPOSAL.md). Illificers lead 10% of patrols (mod: 50%), Drowned Pirates ambush 5% of
+  ocean chests (mod: 25%).
+- kubejs/server_scripts/irons_artifice.js: bullets no longer break glass or decorated pots (tag emptied);
+  the "2 charcoal -> blackpowder" recipe is removed.
+- kubejs/assets/irons_artifice/lang/en_us.json: its Cowboy Hat is called "Gunslinger's Hat", so it isn't confused
+  with Whimsy Buckaroo's 37 cowboy hats. It still goes in the helmet slot.
+
+Not checked in game yet: the modifiers stack more damage on top (their values are in code), Drowned Pirates with
+Lootr chests, and whether FTB Chunks claims stop bullets.

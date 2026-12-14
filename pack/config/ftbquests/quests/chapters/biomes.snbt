@@ -1,0 +1,734 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "biomes"
+	group: "7FD6D59BBBDC0E33"
+	icon: {
+		count: 1
+		id: "minecraft:compass"
+	}
+	id: "1D89E6DA0F01AAD5"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1D09267DE3C5D56B"
+			rewards: [
+				{
+					id: "16121F9D75F8DA5E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 4L
+					id: "11A498871CCEBE66"
+					item: {
+						count: 1
+						id: "biomeswevegone:blueberries"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1D09267DE3C5D56B"
+			]
+			id: "2AD325585ED3033F"
+			rewards: [
+				{
+					id: "191B8DDA3E55A658"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1CD46A732BEEB669"
+					item: {
+						count: 1
+						id: "biomeswevegone:redwood_sapling"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "111EB188FAAC229D"
+					item: {
+						count: 1
+						id: "biomeswevegone:red_maple_sapling"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "14EA7A96A30D666C"
+					item: {
+						count: 1
+						id: "biomeswevegone:aspen_sapling"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2AD325585ED3033F"
+			]
+			id: "185188ED6C53FD5F"
+			optional: true
+			rewards: [
+				{
+					id: "190A8C93FD3E5B97"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "6BA70B4E13654FD0"
+					item: {
+						count: 1
+						id: "biomeswevegone:white_sakura_sapling"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "110E08E49CF47F98"
+					item: {
+						count: 1
+						id: "biomeswevegone:yellow_sakura_sapling"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2AD325585ED3033F"
+			]
+			id: "1D5CDEDDB672FC7F"
+			optional: true
+			rewards: [
+				{
+					id: "4E775113D51978E3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "70BC36EED53451D1"
+					item: {
+						count: 1
+						id: "biomeswevegone:palm_sapling"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "67D254C138D87532"
+					item: {
+						count: 1
+						id: "biomeswevegone:mahogany_sapling"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1C7E444449E2775C"
+					item: {
+						count: 1
+						id: "biomeswevegone:rainbow_eucalyptus_sapling"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1D09267DE3C5D56B"
+			]
+			id: "17D8EDF4872E33E5"
+			rewards: [
+				{
+					id: "335BF6989AC8C6A2"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "14402B84CD295260"
+					item: {
+						count: 1
+						id: "biomeswevegone:red_rock"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1976972D962B6BD5"
+					item: {
+						count: 1
+						id: "biomeswevegone:barrel_cactus"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1233D889558A6217"
+					item: {
+						count: 1
+						id: "biomeswevegone:yucca_fruit"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"17D8EDF4872E33E5"
+			]
+			id: "19CEE8560E7B7134"
+			optional: true
+			rewards: [
+				{
+					id: "4B6233427E03AF7C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1306A37B890FE0B2"
+					item: {
+						count: 1
+						id: "biomeswevegone:black_sand"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1EF597333C8CCAC2"
+					item: {
+						count: 1
+						id: "biomeswevegone:blue_sand"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "184394F0B3196D6D"
+					item: {
+						count: 1
+						id: "biomeswevegone:pink_sand"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3A4D4252F57015F4"
+					item: {
+						count: 1
+						id: "biomeswevegone:purple_sand"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "201AFE7D85539C90"
+					item: {
+						count: 1
+						id: "biomeswevegone:white_sand"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1D09267DE3C5D56B"
+			]
+			id: "7709177B0B560720"
+			rewards: [
+				{
+					id: "4D53BCFC4301F0F3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "59253A6FB9F543EC"
+					item: {
+						count: 1
+						id: "biomeswevegone:borealis_ice"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "10A66E2A8D4EC6B7"
+					item: {
+						count: 1
+						id: "biomeswevegone:black_ice"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1BECA7A4BFF10D13"
+					item: {
+						count: 1
+						id: "biomeswevegone:winter_rose"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1D09267DE3C5D56B"
+			]
+			hide_dependency_lines: true
+			id: "1852B2F93764C500"
+			optional: true
+			rewards: [
+				{
+					id: "13E5FCA2DEB32782"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1398AEAF563654E6"
+					item: {
+						count: 1
+						id: "biomeswevegone:blue_glowcane_shoot"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1EEFAA7E0F9A2C08"
+					item: {
+						count: 1
+						id: "biomeswevegone:red_glowcane_shoot"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1E035A64ADBA5B82"
+					item: {
+						count: 1
+						id: "biomeswevegone:green_glowcane_shoot"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1CAB950A92690E3A"
+					item: {
+						count: 1
+						id: "biomeswevegone:yellow_glowcane_shoot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"1D09267DE3C5D56B"
+			]
+			id: "44146BE14747701B"
+			optional: true
+			rewards: [
+				{
+					id: "4ACF752C4C45B0E4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3CC1A50CA4BC81E4"
+					item: {
+						count: 1
+						id: "biomeswevegone:rose"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "67F2EE80A2CF7305"
+					item: {
+						count: 1
+						id: "biomeswevegone:black_rose"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1C692AE5302AE545"
+					item: {
+						count: 1
+						id: "biomeswevegone:cyan_rose"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "44B14009E95C259C"
+					item: {
+						count: 1
+						id: "biomeswevegone:protea_flower"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1935AAFE19A9BBEB"
+					item: {
+						count: 1
+						id: "biomeswevegone:japanese_orchid"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "18B7C7B1502FC3B9"
+					item: {
+						count: 1
+						id: "biomeswevegone:incan_lily"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1D09267DE3C5D56B"
+			]
+			hide_dependency_lines: true
+			id: "12D3A79228C73DF7"
+			optional: true
+			rewards: [
+				{
+					id: "173833A15E216CA1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "53EC8E0055A032D4"
+					item: {
+						count: 1
+						id: "biomeswevegone:green_mushroom"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "5A621E76EA487A93"
+					item: {
+						count: 1
+						id: "biomeswevegone:wood_blewit"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1EEC36FEAC0DCF9B"
+					item: {
+						count: 1
+						id: "biomeswevegone:white_puffball_cap"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "32AC1B2841F15658"
+					item: {
+						count: 1
+						id: "biomeswevegone:weeping_milkcap"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"1D09267DE3C5D56B"
+			]
+			hide_dependency_lines: true
+			id: "1057DDAFAF2C70DE"
+			optional: true
+			rewards: [
+				{
+					id: "1B21493C418FC657"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1A62421B8247B06D"
+					item: {
+						count: 1
+						id: "biomeswevegone:blueberry_pie"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "13AF9CC5399C1E7B"
+					item: {
+						count: 1
+						id: "biomeswevegone:green_apple_pie"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "484A0B83A349F5FF"
+					item: {
+						count: 1
+						id: "biomeswevegone:white_puffball_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"44146BE14747701B"
+			]
+			id: "17BB3A04F38E1B5B"
+			optional: true
+			rewards: [
+				{
+					id: "1BB37C6F4712132F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1EAB8003C5326D11"
+					item: {
+						count: 1
+						id: "biomeswevegone:wreath"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "18B941A007E816CE"
+					item: {
+						count: 1
+						id: "biomeswevegone:holly_wreath"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1D09267DE3C5D56B"
+			]
+			hide_dependency_lines: true
+			id: "7B602160C8B0EB8D"
+			optional: true
+			rewards: [
+				{
+					id: "517E2568476129EB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 2L
+					id: "1BBCC1DC05EE2CAD"
+					item: {
+						count: 1
+						id: "biomeswevegone:oddion_bulb"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"1D09267DE3C5D56B"
+			]
+			hide_dependency_lines: true
+			id: "1781D25C782DEE2F"
+			optional: true
+			rewards: [
+				{
+					id: "1FD1D5FD01749368"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					entity: "biomeswevegone:pumpkin_warden"
+					id: "14BD158FAB1B8C29"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"1D09267DE3C5D56B"
+			]
+			hide_dependency_lines: true
+			id: "4C5DA577AF69AB44"
+			optional: true
+			rewards: [
+				{
+					id: "74CB1FB48759A473"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "62746A9B5E85282E"
+					item: {
+						count: 1
+						id: "biomeswevegone:man_o_war_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"1D09267DE3C5D56B"
+			]
+			hide_dependency_lines: true
+			id: "1BDC27834D6568E6"
+			optional: true
+			rewards: [
+				{
+					id: "13C51AF685DC2C1A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1DA538A4D4CEE4CB"
+					item: {
+						count: 1
+						id: "biomeswevegone:music_disc_better_days"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "41A826D656F4952B"
+					item: {
+						count: 1
+						id: "biomeswevegone:music_disc_pixie_club"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"2AD325585ED3033F"
+				"17D8EDF4872E33E5"
+				"7709177B0B560720"
+			]
+			hide_dependency_lines: true
+			id: "64CF862DE64D16AA"
+			rewards: [
+				{
+					id: "1AD921851B789787"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1EE7BFCBD5E04BF3"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+	progression_mode: "flexible"
+}

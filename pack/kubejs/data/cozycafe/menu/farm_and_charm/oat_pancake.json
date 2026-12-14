@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farm_and_charm"
+    }
+  ],
+  "item": "farm_and_charm:oat_pancake",
+  "category": "dessert",
+  "price": 13,
+  "product_type": "farmer",
+  "flavors": []
+}

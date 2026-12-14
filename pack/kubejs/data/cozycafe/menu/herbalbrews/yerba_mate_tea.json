@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "herbalbrews"
+    }
+  ],
+  "item": "herbalbrews:yerba_mate_tea",
+  "category": "drink",
+  "price": 16,
+  "product_type": "farmer",
+  "flavors": []
+}

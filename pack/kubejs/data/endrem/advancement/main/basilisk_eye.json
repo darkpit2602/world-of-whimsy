@@ -1,0 +1,36 @@
+{
+  "parent": "endrem:main/coralssus_eye",
+  "display": {
+    "icon": {
+      "id": "endrem:basilisk_eye",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.whimsy.boss_eyes.basilisk.title"
+    },
+    "description": {
+      "translate": "advancements.whimsy.boss_eyes.basilisk.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "basilisk_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:basilisk_eye"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "basilisk_eye"
+    ]
+  ]
+}

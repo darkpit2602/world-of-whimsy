@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createaddition"
+    }
+  ],
+  "item": "createaddition:honey_cake",
+  "category": "dessert",
+  "price": 35,
+  "flavors": []
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "candlelight"
+    }
+  ],
+  "item": "candlelight:mozzarella",
+  "category": "main",
+  "price": 1,
+  "product_type": "farmer",
+  "flavors": []
+}

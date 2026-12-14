@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "item": "croptopia:rum_raisin_ice_cream",
+  "category": "dessert",
+  "price": 105,
+  "flavors": []
+}

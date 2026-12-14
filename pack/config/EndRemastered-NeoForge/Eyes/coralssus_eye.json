@@ -1,0 +1,8 @@
+{
+  "id": "coralssus_eye",
+  "rarity": "rare",
+  "loot_to_inject_id": "whimsy:boss_eyes/coralssus_eye",
+  "loot_tables_id": [
+    "cataclysm:entities/coralssus"
+  ]
+}

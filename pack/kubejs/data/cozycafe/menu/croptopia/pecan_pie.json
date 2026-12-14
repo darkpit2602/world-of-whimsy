@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "item": "croptopia:pecan_pie",
+  "category": "dessert",
+  "price": 104,
+  "flavors": []
+}

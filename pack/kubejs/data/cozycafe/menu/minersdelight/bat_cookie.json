@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "minersdelight"
+    }
+  ],
+  "item": "minersdelight:bat_cookie",
+  "category": "dessert",
+  "price": 2,
+  "flavors": []
+}

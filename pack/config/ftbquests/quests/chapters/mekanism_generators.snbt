@@ -1,0 +1,672 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "mekanism_generators"
+	group: "20A3BF10FF493301"
+	icon: {
+		count: 1
+		id: "mekanismgenerators:heat_generator"
+	}
+	id: "14A96AB71212E929"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"5997FA0AC97D43A8"
+			]
+			id: "1F5FE38DCBC36BCA"
+			rewards: [
+				{
+					id: "147C76EEC647D451"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 1L
+					id: "1768F3B4CB4B6B51"
+					item: {
+						count: 1
+						id: "mekanismgenerators:heat_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -0.62d
+		}
+		{
+			dependencies: [
+				"1F5FE38DCBC36BCA"
+				"60DE12065761B0DB"
+			]
+			id: "1041D55BE1AACF4A"
+			rewards: [
+				{
+					id: "43D12FF0098B4940"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 3L
+					id: "145950418246A97F"
+					item: {
+						count: 1
+						id: "mekanismgenerators:solar_panel"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1CA74DF791AF6141"
+					item: {
+						count: 1
+						id: "mekanismgenerators:solar_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"1041D55BE1AACF4A"
+			]
+			id: "11D9788808133D45"
+			optional: true
+			rewards: [
+				{
+					id: "2C5E589612CBB4B5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "194B0161EF4BB613"
+					item: {
+						count: 1
+						id: "mekanismgenerators:advanced_solar_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.88d
+		}
+		{
+			dependencies: [
+				"1F5FE38DCBC36BCA"
+				"256503F6929E1AD1"
+				"60DE12065761B0DB"
+			]
+			id: "1C82E24000ED1F19"
+			rewards: [
+				{
+					id: "2BEA11E11187CAFC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1017C5D55D2ED9A5"
+					item: {
+						count: 1
+						id: "mekanismgenerators:wind_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.25d
+		}
+		{
+			dependencies: [
+				"1F5FE38DCBC36BCA"
+				"4BBCD13C9CD52DAE"
+			]
+			id: "118C99F7E2D979A6"
+			optional: true
+			rewards: [
+				{
+					id: "2DABD06D15B1B268"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "773DC98BDDFEA336"
+					item: {
+						count: 1
+						id: "mekanismgenerators:bio_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1F5FE38DCBC36BCA"
+				"1DF375E3121FE386"
+			]
+			id: "1F358212CF68B067"
+			rewards: [
+				{
+					id: "10B0CA1E77401B3B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "1545B6CD376D52A3"
+					item: {
+						count: 1
+						id: "mekanismgenerators:gas_burning_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1F358212CF68B067"
+				"1317DD1296D26D0E"
+			]
+			id: "7B8A4B69AE2B843E"
+			rewards: [
+				{
+					id: "1AC6AB9155B29B39"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 40L
+					id: "2D78DC16DBA341CC"
+					item: {
+						count: 1
+						id: "mekanismgenerators:turbine_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1CB5D2324139587E"
+					item: {
+						count: 1
+						id: "mekanismgenerators:turbine_valve"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "19D9E7319340C2EF"
+					item: {
+						count: 1
+						id: "mekanismgenerators:turbine_vent"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -0.62d
+		}
+		{
+			dependencies: [
+				"7B8A4B69AE2B843E"
+			]
+			id: "1CC3CBAF743ED186"
+			rewards: [
+				{
+					id: "6DBAA82B2C2507DA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "28A63FAB42741F59"
+					item: {
+						count: 1
+						id: "mekanismgenerators:turbine_rotor"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5F764CD3B10F22BC"
+					item: {
+						count: 1
+						id: "mekanismgenerators:turbine_blade"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3DC14FCAD53DC8D0"
+					item: {
+						count: 1
+						id: "mekanismgenerators:rotational_complex"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "10BF56F9E319AD21"
+					item: {
+						count: 1
+						id: "mekanismgenerators:electromagnetic_coil"
+					}
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "1D2A5126ACD10763"
+					item: {
+						count: 1
+						id: "mekanism:pressure_disperser"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1C18F4FE005D6004"
+					item: {
+						count: 1
+						id: "mekanismgenerators:saturating_condenser"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -0.62d
+		}
+		{
+			dependencies: [
+				"1CC3CBAF743ED186"
+			]
+			id: "1166D1A209628019"
+			rewards: [
+				{
+					id: "14CE7135C905D00B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "17CE1BD5A78F530D"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: -0.62d
+		}
+		{
+			dependencies: [
+				"5AFF19EF9B9C10B6"
+				"1536BB0120C1350E"
+			]
+			id: "108E0EA2C60E175D"
+			rewards: [
+				{
+					id: "1F3FA70C8A49B320"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "115E2C9799C6F9BB"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.62d
+		}
+		{
+			dependencies: [
+				"17D3825B11E8F4DA"
+				"108E0EA2C60E175D"
+			]
+			id: "4789658A5538E3C0"
+			rewards: [
+				{
+					id: "10F29A1AAC667175"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "148F2085B5B7CB4C"
+					item: {
+						count: 1
+						id: "whimsyplushies:uranium_ingot_adorable"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			tasks: [
+				{
+					count: 30L
+					id: "151EABBF54393C15"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4834A621577A8CDA"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_port"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "122CEC03A6DF4801"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_fuel_assembly"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "64C231C638C25406"
+					item: {
+						count: 1
+						id: "mekanismgenerators:control_rod_assembly"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1BA736FC379DD746"
+					item: {
+						count: 1
+						id: "mekanismgenerators:reactor_glass"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"4789658A5538E3C0"
+			]
+			id: "1777C0CA5BFFC42A"
+			rewards: [
+				{
+					id: "149B821EAAAB446A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "1AC527A8C3EC2D85"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_logic_adapter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.62d
+		}
+		{
+			dependencies: [
+				"4789658A5538E3C0"
+			]
+			id: "1783F43967306DFC"
+			rewards: [
+				{
+					id: "14272A08A71F0178"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "757E24BD27CD712E"
+					item: {
+						count: 1
+						id: "mekanism:radioactive_waste_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.88d
+		}
+		{
+			dependencies: [
+				"1783F43967306DFC"
+				"1343FD0A99F8B062"
+				"1CFF1841C738632D"
+			]
+			id: "11BFDE1A7F7B200D"
+			rewards: [
+				{
+					id: "162A36771C635C77"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "13BCCCBAB4DFE3F6"
+					item: {
+						count: 1
+						id: "mekanism:solar_neutron_activator"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1DB35487BA108412"
+					item: {
+						count: 1
+						id: "mekanism:isotopic_centrifuge"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1332640DEA711BF8"
+					item: {
+						count: 1
+						id: "mekanism:pellet_polonium"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "12EF02F70DC4AF04"
+					item: {
+						count: 1
+						id: "mekanism:pellet_plutonium"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.62d
+		}
+		{
+			dependencies: [
+				"11BFDE1A7F7B200D"
+			]
+			id: "46121247964C453A"
+			rewards: [
+				{
+					id: "42BB903F766684EB"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "1495BD5D3E0C7156"
+					item: {
+						count: 1
+						id: "whimsyplushies:star_jar_adorable"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			tasks: [
+				{
+					count: 1L
+					id: "19D422FFDDAF8FE4"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_controller"
+					}
+					type: "item"
+				}
+				{
+					count: 30L
+					id: "70520343EE400E2A"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_frame"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "11FBFC6A0DE369F9"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_port"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "4F8CF1502AC7FDC7"
+					item: {
+						count: 1
+						id: "mekanismgenerators:laser_focus_matrix"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.62d
+		}
+		{
+			dependencies: [
+				"46121247964C453A"
+				"18251CE743E03C1F"
+			]
+			id: "465BB81592E6F9D5"
+			rewards: [
+				{
+					id: "11E82DF943438DAE"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "61F1889E9149AD79"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"465BB81592E6F9D5"
+				"44AC14FC45E06F60"
+			]
+			id: "568EC65BF64A4634"
+			rewards: [
+				{
+					id: "3004F8ECC63A7E25"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "15C210C4C20F6194"
+					item: {
+						count: 1
+						id: "mekanismgenerators:hohlraum"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"568EC65BF64A4634"
+			]
+			id: "429B93CA48E6368D"
+			rewards: [
+				{
+					id: "1D59D611D6D6B3DB"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1AC616D217BC11F2"
+					type: "checkmark"
+				}
+			]
+			x: 10.5d
+			y: 0.0d
+		}
+	]
+	progression_mode: "flexible"
+}

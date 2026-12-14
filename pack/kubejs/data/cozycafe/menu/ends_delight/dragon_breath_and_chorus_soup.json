@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ends_delight"
+    }
+  ],
+  "item": "ends_delight:dragon_breath_and_chorus_soup",
+  "category": "main",
+  "price": 36,
+  "flavors": []
+}

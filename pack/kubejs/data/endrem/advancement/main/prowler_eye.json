@@ -1,0 +1,36 @@
+{
+  "parent": "endrem:main/brutalfly_eye",
+  "display": {
+    "icon": {
+      "id": "endrem:prowler_eye",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.whimsy.boss_eyes.prowler.title"
+    },
+    "description": {
+      "translate": "advancements.whimsy.boss_eyes.prowler.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "prowler_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "endrem:prowler_eye"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "prowler_eye"
+    ]
+  ]
+}

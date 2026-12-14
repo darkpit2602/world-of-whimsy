@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "item": "croptopia:cabbage_roll",
+  "category": "main",
+  "price": 55,
+  "flavors": []
+}

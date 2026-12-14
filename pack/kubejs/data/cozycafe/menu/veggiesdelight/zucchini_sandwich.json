@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "veggiesdelight"
+    }
+  ],
+  "item": "veggiesdelight:zucchini_sandwich",
+  "category": "main",
+  "price": 17,
+  "product_type": "farmer",
+  "flavors": []
+}

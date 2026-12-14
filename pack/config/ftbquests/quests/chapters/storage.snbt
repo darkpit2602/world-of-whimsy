@@ -1,0 +1,600 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "storage"
+	group: "20A3BF10FF493301"
+	icon: {
+		count: 1
+		id: "sophisticatedstorage:barrel"
+	}
+	id: "1FB447A7FDD421D8"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "13B79C892269DD7C"
+			rewards: [
+				{
+					id: "1A3F4976B9E27CB3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 1L
+					id: "3FDDA2A9BE1EA4A6"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:barrel"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "117AF1179E3A891A"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:chest"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"13B79C892269DD7C"
+			]
+			id: "102E45640A26ABD0"
+			rewards: [
+				{
+					id: "191332A68A64A338"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "7E84310DB5F28508"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:packing_tape"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"13B79C892269DD7C"
+			]
+			id: "1220C098E5EC04FA"
+			rewards: [
+				{
+					id: "1569079C4A45B8F4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "675A6E03D33F2E8C"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:basic_tier_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "2201706D559803EC"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:basic_to_iron_tier_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1220C098E5EC04FA"
+			]
+			id: "19B355C033137BA6"
+			rewards: [
+				{
+					id: "104100A023813084"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "10F5F81043C7893D"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:iron_barrel"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "190D1A6E561942E5"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:gold_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"19B355C033137BA6"
+			]
+			id: "1CB1D265473D175E"
+			rewards: [
+				{
+					id: "1357426F3C078812"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "36B0DFB54FB528FC"
+					item: {
+						count: 1
+						id: "whimsyplushies:barrel_adorable"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4B5D0DD5841A8C2D"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:diamond_barrel"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "48710138BA8AE4A4"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:netherite_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"13B79C892269DD7C"
+			]
+			id: "7EB4301F0807D904"
+			rewards: [
+				{
+					id: "10D06D61EB98EBDA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1EAEE2795C356814"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:limited_barrel_1"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "19FC3B983C7B0476"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:limited_barrel_4"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1220C098E5EC04FA"
+			]
+			id: "1CE8A5477E0D71DA"
+			optional: true
+			rewards: [
+				{
+					id: "1413FABDD425FD2B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "21A8F8C2DFE875A5"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:shulker_box"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"13B79C892269DD7C"
+			]
+			id: "1AAD41F1D9E66BB1"
+			rewards: [
+				{
+					id: "159679C1D1BAC98D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 4L
+					id: "14500E037ABB544D"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:upgrade_base"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1AAD41F1D9E66BB1"
+			]
+			id: "4962D6D73D9D074B"
+			rewards: [
+				{
+					id: "1DE0B693723CB779"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "13C248C18D6C4930"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:stack_upgrade_tier_1"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1AD5C87422D6C47C"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:stack_upgrade_tier_2"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"4962D6D73D9D074B"
+				"1CB1D265473D175E"
+			]
+			id: "147B78F05D253E7A"
+			optional: true
+			rewards: [
+				{
+					id: "13D32E40E2CA67D2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "105EA0DC0F9BED62"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:stack_upgrade_tier_4"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "17717DCFEDF26FAF"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:stack_upgrade_tier_5"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1AAD41F1D9E66BB1"
+			]
+			id: "1C116EC116E3AEEA"
+			rewards: [
+				{
+					id: "1A73F9EBADA9DDF7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "10FADCF215D734B0"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:hopper_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "185AE65ADE116124"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:pickup_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1AAD41F1D9E66BB1"
+			]
+			hide_dependency_lines: true
+			id: "1F31DD779C5DD45B"
+			optional: true
+			rewards: [
+				{
+					id: "35E23F9D4DCAD79A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1C7D7534F8CD6F2B"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:compacting_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3C17B2ED8FA91D10"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:void_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1AAD41F1D9E66BB1"
+			]
+			id: "3673913EA239B43B"
+			optional: true
+			rewards: [
+				{
+					id: "1A880023E67F350B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "16B7EAF5CDBD3712"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:smelting_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"13B79C892269DD7C"
+			]
+			hide_dependency_lines: true
+			id: "1127EAF3425D401B"
+			rewards: [
+				{
+					id: "1268BE9946A5F65B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "32D945333C22C9BB"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:controller"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1FB242BE93722A8D"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:storage_link"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 10.75d
+		}
+		{
+			dependencies: [
+				"1127EAF3425D401B"
+			]
+			id: "2D0ACDE061A2CE51"
+			rewards: [
+				{
+					id: "12D2DA842A9EDAF2"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "192C8146685D1018"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:storage_io"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "166519F5779944FE"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:storage_input"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "187185B9C666EF60"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:storage_output"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 10.75d
+		}
+		{
+			dependencies: [
+				"1127EAF3425D401B"
+			]
+			id: "1151948BE206F578"
+			optional: true
+			rewards: [
+				{
+					id: "1778AC4C7CCAA5CD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "13CA2B337F254A16"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:storage_tool"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"1AAD41F1D9E66BB1"
+			]
+			hide_dependency_lines: true
+			id: "1883F383C85D4E1D"
+			optional: true
+			rewards: [
+				{
+					id: "18094D8F5F071251"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "61AA63D648FC2047"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:decoration_table"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "106902CAF26B0A62"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:paintbrush"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 9.5d
+		}
+	]
+	progression_mode: "flexible"
+}

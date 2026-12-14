@@ -1,0 +1,815 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "extreme_reactors"
+	group: "20A3BF10FF493301"
+	icon: {
+		count: 1
+		id: "bigreactors:basic_reactorcontroller"
+	}
+	id: "209516097F4E8266"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "76448F56D83E8ED7"
+			rewards: [
+				{
+					id: "107DDA8E5B22F9F3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 16L
+					id: "1DBBD58CF4C0A19F"
+					item: {
+						count: 1
+						id: "bigreactors:yellorium_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"76448F56D83E8ED7"
+			]
+			id: "5EC1D49A25748BB5"
+			rewards: [
+				{
+					id: "165B0C0482DB97CA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "119D3378C17020A5"
+					item: {
+						count: 1
+						id: "bigreactors:graphite_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"76448F56D83E8ED7"
+			]
+			id: "37B4AFFCCB5C736B"
+			optional: true
+			rewards: [
+				{
+					id: "17504C5DF344CBF6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "661F398887D39B89"
+					item: {
+						count: 1
+						id: "bigreactors:wrench"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"5EC1D49A25748BB5"
+			]
+			id: "32672C27FC51F51D"
+			rewards: [
+				{
+					id: "127276E44FC3BA73"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 24L
+					id: "3280C81360477482"
+					item: {
+						count: 1
+						id: "bigreactors:basic_reactorcasing"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5B17F4BEBEA3F4A8"
+					item: {
+						count: 1
+						id: "bigreactors:basic_reactorglass"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"32672C27FC51F51D"
+			]
+			id: "365C87DA197E67AA"
+			rewards: [
+				{
+					id: "2A030E45C83A5FF0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "210036F336563414"
+					item: {
+						count: 1
+						id: "bigreactors:basic_reactorcontroller"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1D44F099F3F35B78"
+					item: {
+						count: 1
+						id: "bigreactors:basic_reactorfuelrod"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1FB22F8F71CD6119"
+					item: {
+						count: 1
+						id: "bigreactors:basic_reactorcontrolrod"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"32672C27FC51F51D"
+			]
+			id: "143951995B9A780B"
+			rewards: [
+				{
+					id: "13CEE688D6A339B9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1C36D6E379A9FAA3"
+					item: {
+						count: 1
+						id: "bigreactors:basic_reactorsolidaccessport"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1676D07BD80E3E6C"
+					item: {
+						count: 1
+						id: "bigreactors:basic_reactorpowertapfe_passive"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"365C87DA197E67AA"
+				"143951995B9A780B"
+			]
+			id: "290ACAA9A3D38063"
+			rewards: [
+				{
+					id: "16990EFD221CE92B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "19DB2EBE60DA95F8"
+					item: {
+						count: 1
+						id: "whimsyplushies:reactor_core_adorable"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "14EC122DC55F2831"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"290ACAA9A3D38063"
+			]
+			id: "1E90510C3EEDD36E"
+			rewards: [
+				{
+					id: "41A489BC467B5EF1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "1EC8F21197AD2C92"
+					item: {
+						count: 1
+						id: "bigreactors:cyanite_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1E90510C3EEDD36E"
+			]
+			id: "4FC13AC8DB64DD6D"
+			rewards: [
+				{
+					id: "2B93E02B3C1EC041"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 40L
+					id: "166A37C0817F6158"
+					item: {
+						count: 1
+						id: "bigreactors:basic_turbinecasing"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1D4DEEA55F6A8A81"
+					item: {
+						count: 1
+						id: "bigreactors:basic_turbinecontroller"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1FB06998B81B5597"
+					item: {
+						count: 1
+						id: "bigreactors:basic_turbinefluidport_forge_passive"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "5A9D776DC3A4880F"
+					item: {
+						count: 1
+						id: "bigreactors:basic_turbinepowertapfe_passive"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"4FC13AC8DB64DD6D"
+			]
+			id: "7FA314D4649C5527"
+			rewards: [
+				{
+					id: "4329FC7BC1DF4E1B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "32D3058F02F761FC"
+					item: {
+						count: 1
+						id: "bigreactors:basic_turbinerotorbearing"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "17D8048E720058C0"
+					item: {
+						count: 1
+						id: "bigreactors:basic_turbinerotorshaft"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3A34F3B5F7792E11"
+					item: {
+						count: 1
+						id: "bigreactors:basic_turbinerotorblade"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"7FA314D4649C5527"
+				"1B2F99A7FC4A5984"
+			]
+			hide_dependency_lines: true
+			id: "643554AF38C50A74"
+			rewards: [
+				{
+					id: "1E490E0B01A889A1"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "40104FCF2B6C3F3D"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"290ACAA9A3D38063"
+			]
+			id: "138EE2EA4A76EE51"
+			rewards: [
+				{
+					id: "1C7123F5332AA100"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 24L
+					id: "65EC968C079982BF"
+					item: {
+						count: 1
+						id: "bigreactors:reinforced_reactorcasing"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "14DDAE39F03DE3BA"
+					item: {
+						count: 1
+						id: "bigreactors:reinforced_reactorcontroller"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"138EE2EA4A76EE51"
+			]
+			id: "1B2F99A7FC4A5984"
+			rewards: [
+				{
+					id: "1AEF59100EF0BAA8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 2L
+					id: "12191222E6B4B118"
+					item: {
+						count: 1
+						id: "bigreactors:reinforced_reactorfluidport_forge_passive"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"643554AF38C50A74"
+			]
+			id: "32296D26201D84EF"
+			rewards: [
+				{
+					id: "1E9018732DDF4F25"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1384EAEAB8E4C594"
+					item: {
+						count: 1
+						id: "bigreactors:reinforced_turbinecontroller"
+					}
+					type: "item"
+				}
+				{
+					count: 40L
+					id: "6093081DF4874C1E"
+					item: {
+						count: 1
+						id: "bigreactors:reinforced_turbinecasing"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4F77D3620BCD30A8"
+					item: {
+						count: 1
+						id: "bigreactors:reinforced_turbinerotorblade"
+					}
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1E90510C3EEDD36E"
+			]
+			id: "5B103B4CE02C00AC"
+			rewards: [
+				{
+					id: "75B85707712F213D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "12BA7FF5DB181E5D"
+					item: {
+						count: 1
+						id: "bigreactors:reprocessorcasing"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "152320901E71199D"
+					item: {
+						count: 1
+						id: "bigreactors:reprocessorcontroller"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "6BBD7EF8AE1FE185"
+					item: {
+						count: 1
+						id: "bigreactors:reprocessorwasteinjector"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1ED5406E45EC9444"
+					item: {
+						count: 1
+						id: "bigreactors:reprocessorfluidinjector"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "131E2A9E4F7EBB68"
+					item: {
+						count: 1
+						id: "bigreactors:reprocessoroutputport"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1B905AB1C43E15C9"
+					item: {
+						count: 1
+						id: "bigreactors:reprocessorpowerport"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "11E98D50C14766DE"
+					item: {
+						count: 1
+						id: "bigreactors:reprocessorcollector"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"5B103B4CE02C00AC"
+			]
+			id: "19379AC8D0DDA656"
+			rewards: [
+				{
+					id: "1CF20C4E84690C12"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "69530AF70747F459"
+					item: {
+						count: 1
+						id: "bigreactors:blutonium_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"19379AC8D0DDA656"
+			]
+			id: "1AAF5BC7F45BCCFC"
+			rewards: [
+				{
+					id: "437C96177BCFABC9"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1351FC2CDDE7A7ED"
+					item: {
+						count: 1
+						id: "bigreactors:ludicrite_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1AAF5BC7F45BCCFC"
+				"19F79B99D9074061"
+			]
+			hide_dependency_lines: true
+			id: "7908F71A3DB2D51F"
+			optional: true
+			rewards: [
+				{
+					id: "114B07F23A6D8A1C"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "14B3F439E1CECB51"
+					item: {
+						count: 1
+						id: "whimsyplushies:ridiculite_ingot_adorable"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "17881E509FF427D0"
+					item: {
+						count: 1
+						id: "bigreactors:ridiculite_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "174D7E4DA6CAD2FB"
+					item: {
+						count: 1
+						id: "bigreactors:inanite_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1FA6F8013D71ACE9"
+					item: {
+						count: 1
+						id: "bigreactors:insanite_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"76448F56D83E8ED7"
+			]
+			id: "19F79B99D9074061"
+			rewards: [
+				{
+					id: "1D973FFE5CF8A836"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "56F33ED4C75D42F3"
+					item: {
+						count: 1
+						id: "bigreactors:anglesite_crystal"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1553258D0A6BC196"
+					item: {
+						count: 1
+						id: "bigreactors:benitoite_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"19F79B99D9074061"
+				"290ACAA9A3D38063"
+			]
+			hide_dependency_lines: true
+			id: "1B0B2584B7F7AE93"
+			rewards: [
+				{
+					id: "11695EB61EB27386"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			tasks: [
+				{
+					count: 24L
+					id: "1A219452A0BF7B1D"
+					item: {
+						count: 1
+						id: "bigreactors:energizercasing"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "110A8FF79F4928BE"
+					item: {
+						count: 1
+						id: "bigreactors:energizercontroller"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "13068F1098DAA017"
+					item: {
+						count: 1
+						id: "bigreactors:energycore"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "632CD68078393ADE"
+					item: {
+						count: 1
+						id: "bigreactors:energizercell"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"290ACAA9A3D38063"
+			]
+			id: "6F44C2E72BE9BEE6"
+			optional: true
+			rewards: [
+				{
+					id: "4AB3CD7E5280546F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 16L
+					id: "14B2F961EC76F28A"
+					item: {
+						count: 1
+						id: "bigreactors:fluidizercasing"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "101B91BE7C5111A6"
+					item: {
+						count: 1
+						id: "bigreactors:fluidizercontroller"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.75d
+		}
+	]
+	progression_mode: "flexible"
+}

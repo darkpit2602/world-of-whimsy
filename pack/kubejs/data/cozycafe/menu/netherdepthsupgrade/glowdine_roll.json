@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "netherdepthsupgrade"
+    }
+  ],
+  "item": "netherdepthsupgrade:glowdine_roll",
+  "category": "main",
+  "price": 24,
+  "product_type": "farmer",
+  "flavors": []
+}

@@ -1,0 +1,743 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "powah"
+	group: "20A3BF10FF493301"
+	icon: {
+		count: 1
+		id: "powah:energizing_orb"
+	}
+	id: "1EA87251D449BB3C"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1330EFE636AF5DFC"
+			rewards: [
+				{
+					id: "672268D2B8433E3C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 8L
+					id: "14AF535D52D4057B"
+					item: {
+						count: 1
+						id: "powah:dielectric_paste"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1330EFE636AF5DFC"
+			]
+			id: "1FCB55CAE9FBC590"
+			rewards: [
+				{
+					id: "39B545FEBD417E55"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "2F2D971FE6A99962"
+					item: {
+						count: 1
+						id: "powah:dielectric_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "2515DDF1C5528310"
+					item: {
+						count: 1
+						id: "powah:capacitor_basic"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1FCB55CAE9FBC590"
+			]
+			id: "1C43B0EBDB047609"
+			rewards: [
+				{
+					id: "6053F624995DEA26"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "1A57CE7DDD22F01A"
+					item: {
+						count: 1
+						id: "powah:furnator_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1C43B0EBDB047609"
+			]
+			id: "6FE57D5E20EC4242"
+			rewards: [
+				{
+					id: "18D39C66235F634D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "19EAB2E651AB8CDF"
+					item: {
+						count: 1
+						id: "powah:energy_cable_starter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "151E5F3BF8EDB9AC"
+					item: {
+						count: 1
+						id: "powah:energy_cell_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6FE57D5E20EC4242"
+			]
+			id: "19083243166623FB"
+			rewards: [
+				{
+					id: "1BB915F6204231FF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "1C8212555FB69EA6"
+					item: {
+						count: 1
+						id: "powah:energizing_orb"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4D3181836A42CF54"
+					item: {
+						count: 1
+						id: "powah:energizing_rod_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"19083243166623FB"
+			]
+			id: "13B3C28B976B3E4E"
+			rewards: [
+				{
+					id: "60D6FCF3618FE864"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "12A0F4474223C3D8"
+					item: {
+						count: 1
+						id: "powah:steel_energized"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1330EFE636AF5DFC"
+			]
+			id: "24213AF431F1874D"
+			optional: true
+			rewards: [
+				{
+					id: "1FD9C12E779BF7BF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "181D048806351ACE"
+					item: {
+						count: 1
+						id: "powah:wrench"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "74D9D4172AE6B5BD"
+					item: {
+						count: 1
+						id: "powah:book"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1C43B0EBDB047609"
+			]
+			id: "120529592B18B4FC"
+			optional: true
+			rewards: [
+				{
+					id: "132CEB16709CC141"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1764A9927CC0D7A3"
+					item: {
+						count: 1
+						id: "powah:magmator_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1C43B0EBDB047609"
+			]
+			id: "4FEE49780D802072"
+			optional: true
+			rewards: [
+				{
+					id: "3B3941F94A898354"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1D15B994CB311FA2"
+					item: {
+						count: 1
+						id: "powah:thermo_generator_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"4FEE49780D802072"
+				"19083243166623FB"
+			]
+			id: "1CABF8FDAF3CAD6B"
+			optional: true
+			rewards: [
+				{
+					id: "27E60CDAB9018DBC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 4L
+					id: "375A86515E57826B"
+					item: {
+						count: 1
+						id: "powah:dry_ice"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1FCB55CAE9FBC590"
+			]
+			id: "1A57048D4817919F"
+			optional: true
+			rewards: [
+				{
+					id: "1DE77E60AC437137"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "2B0AFC241447AC44"
+					item: {
+						count: 1
+						id: "powah:solar_panel_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"19083243166623FB"
+			]
+			id: "757D96C7FC16A474"
+			rewards: [
+				{
+					id: "1FAD288462C8B0AF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1C343A1174822326"
+					item: {
+						count: 1
+						id: "powah:uraninite"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"757D96C7FC16A474"
+				"13B3C28B976B3E4E"
+			]
+			id: "75C869075BDDBB58"
+			rewards: [
+				{
+					id: "302B16F1D663D097"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 36L
+					id: "26CFCCE15083AC3E"
+					item: {
+						count: 1
+						id: "powah:reactor_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"19083243166623FB"
+			]
+			id: "6FE3203F14A25B58"
+			rewards: [
+				{
+					id: "10A0894BB5A455AA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "100BEFE259FAAC0D"
+					item: {
+						count: 1
+						id: "powah:crystal_blazing"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6FE3203F14A25B58"
+			]
+			id: "5431CDE202ABEBCB"
+			rewards: [
+				{
+					id: "3EFFBB39D2E2F21A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "63D8D96B00FDD67A"
+					item: {
+						count: 1
+						id: "powah:crystal_niotic"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"5431CDE202ABEBCB"
+			]
+			id: "17C5DECCB67E6B90"
+			rewards: [
+				{
+					id: "172A09C7C7F6FBEE"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1FFE41D957EF8150"
+					item: {
+						count: 1
+						id: "powah:crystal_spirited"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"17C5DECCB67E6B90"
+			]
+			id: "134A4F02142E40F1"
+			rewards: [
+				{
+					id: "10B83FA084F70C94"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "7FD26F069CAE86C6"
+					item: {
+						count: 1
+						id: "powah:crystal_nitro"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"75C869075BDDBB58"
+				"6FE3203F14A25B58"
+			]
+			id: "51CD709636CBF999"
+			optional: true
+			rewards: [
+				{
+					id: "1C57CAA5C83A402B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1783937F81DD654F"
+					item: {
+						count: 1
+						id: "powah:reactor_blazing"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"134A4F02142E40F1"
+			]
+			id: "193487D16DAC9B0A"
+			optional: true
+			rewards: [
+				{
+					id: "1C57983EB2BCA2D6"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "1951B3C9CCC4CC29"
+					item: {
+						count: 1
+						id: "powah:energy_cell_nitro"
+					}
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"19083243166623FB"
+			]
+			id: "1405529BAE71FE68"
+			rewards: [
+				{
+					id: "100C67A33C5D5DD9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "20AA46A67DAB95A0"
+					item: {
+						count: 1
+						id: "powah:ender_core"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1D9544BC3E9AD878"
+					item: {
+						count: 1
+						id: "powah:ender_cell_starter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "741CE9CFCEC16C5B"
+					item: {
+						count: 1
+						id: "powah:ender_gate_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"1405529BAE71FE68"
+			]
+			id: "3618E0638348FD88"
+			optional: true
+			rewards: [
+				{
+					id: "7475A0B1A269EB36"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "12150B25BB2D210E"
+					item: {
+						count: 1
+						id: "powah:player_transmitter_starter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "2FC45D11E7F01C3D"
+					item: {
+						count: 1
+						id: "powah:binding_card"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"6FE57D5E20EC4242"
+			]
+			id: "7B9808DB70390BF2"
+			optional: true
+			rewards: [
+				{
+					id: "173BE47240F52BD1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "425FC0763373004B"
+					item: {
+						count: 1
+						id: "powah:energy_hopper_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"6FE57D5E20EC4242"
+			]
+			id: "144EFF5AD7057CEC"
+			optional: true
+			rewards: [
+				{
+					id: "1805419BC729F4B8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 1L
+					id: "6DE9232469CF45DC"
+					item: {
+						count: 1
+						id: "powah:energy_discharger_starter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "2CA981247E5AE3A1"
+					item: {
+						count: 1
+						id: "powah:battery_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"19083243166623FB"
+			]
+			id: "19FB8DDC335F463B"
+			optional: true
+			rewards: [
+				{
+					id: "1B4CE9E4178133C6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					count: 4L
+					id: "348654D83AD05D5B"
+					item: {
+						count: 1
+						id: "powah:charged_snowball"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 6.25d
+		}
+	]
+	progression_mode: "flexible"
+}

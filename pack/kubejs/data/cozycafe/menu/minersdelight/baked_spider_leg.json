@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "minersdelight"
+    }
+  ],
+  "item": "minersdelight:baked_spider_leg",
+  "category": "main",
+  "price": 3,
+  "flavors": []
+}

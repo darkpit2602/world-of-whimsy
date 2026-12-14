@@ -1,3 +1,53 @@
 {
-	chapter_groups: [{ icon: { id: "ae2:controller" }, id: "20A3BF10FF493301" }]
+	chapter_groups: [
+		{
+			icon: {
+				count: 1
+				id: "minecraft:book"
+			}
+			id: "11945DAFE294CA42"
+		}
+		{
+			icon: {
+				count: 1
+				id: "ae2:controller"
+			}
+			id: "20A3BF10FF493301"
+		}
+		{
+			icon: {
+				count: 1
+				id: "ars_nouveau:novice_spell_book"
+			}
+			id: "13DE14B223317E58"
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:wheat"
+			}
+			id: "1646D25AFEB837DD"
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "174428A3B3E35437"
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			id: "7FD6D59BBBDC0E33"
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:white_wool"
+			}
+			id: "37FD010C41D903AF"
+		}
+	]
 }

@@ -1,0 +1,9 @@
+{
+  "id": "brutalfly_eye",
+  "rarity": "rare",
+  "loot_to_inject_id": "whimsy:boss_eyes/brutalfly_eye",
+  "loot_tables_id": [
+    "antarchy:entities/brutalfly",
+    "antarchy:entities/brutalfly_glimmer"
+  ]
+}

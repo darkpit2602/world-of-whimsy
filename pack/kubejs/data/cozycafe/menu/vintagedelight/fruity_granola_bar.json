@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vintagedelight"
+    }
+  ],
+  "item": "vintagedelight:fruity_granola_bar",
+  "category": "main",
+  "price": 2,
+  "product_type": "farmer",
+  "flavors": []
+}

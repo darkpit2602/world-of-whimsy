@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "meadow"
+    }
+  ],
+  "item": "meadow:cheese_slice",
+  "category": "main",
+  "price": 10,
+  "flavors": []
+}

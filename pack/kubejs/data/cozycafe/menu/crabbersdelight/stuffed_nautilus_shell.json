@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "crabbersdelight"
+    }
+  ],
+  "item": "crabbersdelight:stuffed_nautilus_shell",
+  "category": "main",
+  "price": 23,
+  "product_type": "farmer",
+  "flavors": []
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "veggiesdelight"
+    }
+  ],
+  "item": "veggiesdelight:pasta_with_broccoli",
+  "category": "main",
+  "price": 18,
+  "product_type": "farmer",
+  "flavors": []
+}

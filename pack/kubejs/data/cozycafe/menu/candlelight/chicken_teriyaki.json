@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "candlelight"
+    }
+  ],
+  "item": "candlelight:chicken_teriyaki",
+  "category": "main",
+  "price": 7,
+  "product_type": "farmer",
+  "flavors": []
+}

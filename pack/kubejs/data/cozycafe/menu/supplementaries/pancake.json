@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "supplementaries"
+    }
+  ],
+  "item": "supplementaries:pancake",
+  "category": "dessert",
+  "price": 9,
+  "flavors": []
+}

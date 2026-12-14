@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "supplementaries"
+    }
+  ],
+  "item": "supplementaries:candy",
+  "category": "dessert",
+  "price": 2,
+  "product_type": "farmer",
+  "flavors": []
+}

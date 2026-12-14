@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "meadow"
+    }
+  ],
+  "item": "meadow:roasted_ham",
+  "category": "main",
+  "price": 9,
+  "product_type": "farmer",
+  "flavors": []
+}

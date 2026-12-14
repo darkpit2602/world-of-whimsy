@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "herbalbrews"
+    }
+  ],
+  "item": "herbalbrews:black_tea",
+  "category": "drink",
+  "price": 14,
+  "product_type": "farmer",
+  "flavors": []
+}

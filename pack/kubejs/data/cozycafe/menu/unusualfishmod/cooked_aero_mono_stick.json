@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "unusualfishmod"
+    }
+  ],
+  "item": "unusualfishmod:cooked_aero_mono_stick",
+  "category": "main",
+  "price": 18,
+  "product_type": "farmer",
+  "flavors": []
+}

@@ -1,0 +1,28 @@
+# Cozy Cafe, World of Whimsy settings (2026-12-10, Juliet: quarter the pay, price dishes by effort).
+# Every value not listed here keeps the mod's default. Menu prices are in pack/kubejs/data/cozycafe/menu
+# (made by workspace/cozy-cafe/price_effort.py from the pack's recipes).
+
+# Customers wear these Minecraft players' skins (fetched from Mojang by name). The default list was real YouTubers.
+# Add friends' usernames here to see them come in for a latte.
+customer_usernames = ["MHF_Steve", "MHF_Alex", "MHF_Villager"]
+
+# Pay (Juliet after playtesting, 2026-12-10): an emerald is worth 16 (the mod's default), so most customers who get a
+# real dish or a latte leave at least one emerald, while easy food (steak, bread: 3) pays only iron. Small change is
+# iron nuggets (1) and ingots (8), more useful than gold. Each dish pays its price plus a 1-2x tip for quick service,
+# each course on its own, split into the biggest pieces that fit: a Latte (8) pays 16-24, one emerald and some iron.
+# 512 is a diamond (there is no 128 slot), so diamonds stay a rarity. A typical Farmer's Delight café earns about 56
+# emeralds' worth a day at 0 stars and about 300 at 5 stars (four times the first, quarter-pay estimate).
+currency_1 = "minecraft:iron_nugget"
+currency_8 = "minecraft:iron_ingot"
+currency_16 = "minecraft:emerald"
+currency_64 = ""
+currency_512 = "minecraft:diamond"
+currency_4096 = ""
+
+# Foods without a menu file (mostly raw crops and fruit) are priced from their food value. Kept low so easy things
+# earn little. The mod uses this one key for both "per nutrition" and "per saturation".
+value_per_nutrition = 0.25
+
+# Never on a menu: raw meat and fish (the mod's list), and the Christmas market's own treats, which are bought from
+# the elves with candy canes (selling them would turn candy canes into emeralds).
+not_served = ["minecraft:dried_kelp", "minecraft:beef", "minecraft:porkchop", "minecraft:mutton", "minecraft:chicken", "minecraft:rabbit", "minecraft:tropical_fish", "minecraft:pufferfish", "minecraft:salmon", "minecraft:cod", "whimsychristmas:frosted_star_cookie", "whimsychristmas:marshmallow_hot_cocoa"]

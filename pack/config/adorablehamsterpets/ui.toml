@@ -61,7 +61,7 @@ displayAgeInIrlTime = false
 # More stats than anyone asked for. Defaults to off— mercifully.
 enableJadeHamsterDebugInfo = false
 # Your personal switch for all announcement notifications. Turning this off is the same as clicking 'Disable All' in the announcement screen. Announcements can still be viewed in the §f§lHamster Tips§r guide book.
-enableNotificationIcons = true
+enableNotificationIcons = false
 # If true, completely disables the announcement bell icon for all players on the server, overriding their client settings, including 'Enable Announcements (Client).'
 serverDisableAnnouncements = false
 # For when you see the update notification and think, 'That's a problem for future me.' Future you will be so proud. This is where you select many days to hide the 'Update Available' notification when you click 'Remind Me Later'.
