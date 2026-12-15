@@ -1975,7 +1975,7 @@ hash = "1af52fc7d463e3763763acac682490be99a155d81b2d3b3e480a689750e89287"
 
 [[files]]
 file = "config/vista-client.toml"
-hash = "8654cfdf044a5a29b6a4e05b31facac4b8ac06293f4e1001228b2f292175a9c2"
+hash = "ff3d761ebdbd6553a579cfebb1a14b36f9b98a14244670a68e67064c254ed317"
 
 [[files]]
 file = "config/vista-common.toml"

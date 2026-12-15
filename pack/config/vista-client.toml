@@ -4,3 +4,7 @@
 		#World of Whimsy: SHARED is the cheap mode (mirrors seen in mirrors reuse their texture), kinder to laptops than RECURSIVE.
 		#Allowed Values: OFF, SHARED, RECURSIVE
 		mode = "SHARED"
+
+[wave_gate]
+	#World of Whimsy: off, so Vista never asks to download FFmpeg at start-up. FFmpeg only serves the Wave Gate, which vista-common turns off.
+	ffmpeg_enabled = false
