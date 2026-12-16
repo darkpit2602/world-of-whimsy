@@ -7,7 +7,7 @@
   ],
   "item": "brewinandchewin:bloody_mary",
   "category": "drink",
-  "price": 36,
+  "price": 16,
   "bottle_drink": true,
   "bottle": "brewinandchewin:tankard",
   "product_type": "shippingbin:wood_sell_multiplier",

@@ -7,16 +7,18 @@
 customer_usernames = ["MHF_Steve", "MHF_Alex", "MHF_Villager"]
 
 # Pay (Juliet after playtesting, 2026-12-10): an emerald is worth 16 (the mod's default), so most customers who get a
-# real dish or a latte leave at least one emerald, while easy food (steak, bread: 3) pays only iron. Small change is
+# real dish or a latte leave at least one emerald, while easy food (steak, bread: 4) pays only iron. Small change is
 # iron nuggets (1) and ingots (8), more useful than gold. Each dish pays its price plus a 1-2x tip for quick service,
 # each course on its own, split into the biggest pieces that fit: a Latte (8) pays 16-24, one emerald and some iron.
-# 512 is a diamond (there is no 128 slot), so diamonds stay a rarity. A typical Farmer's Delight café earns about 56
-# emeralds' worth a day at 0 stars and about 300 at 5 stars (four times the first, quarter-pay estimate).
+# 512 isn't paid as a diamond any more (Juliet, 2026-12-16): a Diner café with the right decor could pass 512 for one
+# dish. Pay over 512 comes as emeralds; the café's only diamond is Whimsy Post's lucky tip (whimsypost-server.toml).
+# Menu prices are 2 x the dish's effort since 2026-12-16 (Juliet: reward effort without a best dish to farm). A
+# Farmer's Delight café (latte, beef stew, pie) earns about 25 emeralds' worth an opening at 0 stars, about 150 at 5.
 currency_1 = "minecraft:iron_nugget"
 currency_8 = "minecraft:iron_ingot"
 currency_16 = "minecraft:emerald"
 currency_64 = ""
-currency_512 = "minecraft:diamond"
+currency_512 = ""
 currency_4096 = ""
 
 # Foods without a menu file (mostly raw crops and fruit) are priced from their food value. Kept low so easy things

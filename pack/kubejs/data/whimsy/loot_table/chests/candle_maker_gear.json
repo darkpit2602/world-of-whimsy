@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "whimsyitems:candle_maker_helmet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "whimsyitems:candle_maker_chestplate"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "whimsyitems:candle_maker_leggings"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "whimsyitems:candle_maker_boots"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "whimsyitems:candle_maker_sword"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "whimsyitems:candle_maker_spear"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "whimsyitems:candle_maker_hammer"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "whimsyitems:candle_maker_axe"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "whimsyitems:candle_maker_pickaxe"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "whimsybarista"
+    }
+  ],
+  "item": "whimsybarista:arcane_latte",
+  "category": "drink",
+  "price": 10,
+  "bottle_drink": true,
+  "bottle": "whimsybarista:coffee_cup",
+  "flavors": []
+}

@@ -26,10 +26,12 @@
 		item = "irons_artifice:six_shooter"
 		"irons_artifice:damage" = 4.0
 
-	#Clockwork Rifle: 7 -> 5.5 damage (20 -> 15.7 DPS sustained, Boss tier; the netherite gun)
+	#Clockwork Rifle: 7 -> 5.5 (PR #329) -> 8 damage (2026-12-16, about 23 DPS: its netherite place, a little over a
+	#netherite sword). The Whimsy Items Bandolier ladder (Curios belt) takes it to end game: up to +75% bullet damage
+	#and 30% armour shred (docs/balance/melee-vs-mage.md)
 	[[guns.overrides]]
 		item = "irons_artifice:clockwork_rifle"
-		"irons_artifice:damage" = 5.5
+		"irons_artifice:damage" = 8.0
 
 	#Blunderbuss: 22 -> 12 damage, split across its 8 pellets (27.5 -> 15 DPS at point blank; an Iron-tier recipe)
 	[[guns.overrides]]

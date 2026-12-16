@@ -1,8 +1,8 @@
 name = "Whimsy Post"
-filename = "whimsypost-1.0.0.jar"
+filename = "whimsypost-1.1.0.jar"
 side = "both"
 
 [download]
-url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsypost-v1.0.0/whimsypost-1.0.0.jar"
+url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsypost-v1.1.0/whimsypost-1.1.0.jar"
 hash-format = "sha256"
-hash = "db0987b8731f5a1493214a126a1ca0a5e59d1f4e4b79a4f13d72bfcaae0e6118"
+hash = "fb765187deb792b969b3cbb843ad260a2bf617fac482f7199d4d2a53313b8ddd"

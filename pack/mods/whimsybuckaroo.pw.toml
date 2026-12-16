@@ -1,8 +1,8 @@
 name = "Whimsy Buckaroo"
-filename = "whimsybuckaroo-1.0.0.jar"
+filename = "whimsybuckaroo-1.1.0.jar"
 side = "both"
 
 [download]
-url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsybuckaroo-v1.0.0/whimsybuckaroo-1.0.0.jar"
+url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsybuckaroo-v1.1.0/whimsybuckaroo-1.1.0.jar"
 hash-format = "sha256"
-hash = "d78612f7dd975d1ed9d175b7679ed3b6321dd723dd8da091f22c0b31607c4389"
+hash = "9b781ba3315f2de2ef5823b6002828354354c5a0b332ecb49ecf980967bda1cf"

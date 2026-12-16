@@ -821,6 +821,14 @@ file = "config/botanypots.json"
 hash = "4c2c8d447ff50ed3de32aaff6d16fc4cdbca4b4d9cb090b0c9795be1c327f124"
 
 [[files]]
+file = "config/brandon3055/DraconicEvolution.cfg"
+hash = "17408fefa8f6beb5cadfca7cfb7c128fdd17ccde530730bfe3abad97e680aebb"
+
+[[files]]
+file = "config/brandon3055/ModuleStats.cfg"
+hash = "82b9625612800ccde8e315306d9b5768501a82bf7d7b7c26eafa2dc36beb51f7"
+
+[[files]]
 file = "config/brewery-common.toml"
 hash = "c55719987b52b813da456fb42935d82f947b203996de8f83b463deaa5a9c4861"
 
@@ -854,7 +862,7 @@ hash = "53a0e119f787d75d376ce65b6856c53113e70889b33e3567fbe002246812dbf1"
 
 [[files]]
 file = "config/cozycafe-common.toml"
-hash = "bbd8562cc39a1479266e3a1b5254317e805a31b7ddf1249493b47516b043b2b7"
+hash = "4e0119ced3e66295279fb182fedeb63ab667ae167234434cc4bc18602e7a2e42"
 
 [[files]]
 file = "config/crabbersdelight-common.toml"
@@ -915,6 +923,10 @@ hash = "9f00a6b9904cf63a36c0c72f8346642962d538aaa78b59943b9de60dda82e6d0"
 [[files]]
 file = "config/curios-server.toml"
 hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
+
+[[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "cb0a19c292eb2eecf2683c2c608da63c9b3356ccfa709442574f01f3c6ce06e3"
 
 [[files]]
 file = "config/displaydelight-common.toml"
@@ -2063,7 +2075,7 @@ hash = "3dd8f5f824505761dc0596d9195950a1f568200c9835fd37344f2e20518d3f37"
 
 [[files]]
 file = "defaultconfigs/irons_artifice-server.toml"
-hash = "f1edef96aed10a2394134068a91a34be97c0a3397123ee18526ebaff31b4fefd"
+hash = "d84520befc70c2f6f61b259e712554f42b805022bfaa0a8c1d1cf94edf9cb9a7"
 
 [[files]]
 file = "defaultconfigs/naturalist-server.toml"
@@ -2427,111 +2439,111 @@ hash = "7d360edb064fd720cd25e4f073ff84504f0a1bfa145db69437246d4f535df5a2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/antarchy/blood_crystal_apple.json"
-hash = "887b3d2e363eee453d1ebe00f2da4cff373f0ce91d1d26578319fd46504ce632"
+hash = "738bc42d6f717e8dce136f70b99eae5938ea8972ef9348a2276d00305689fbcc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/antarchy/broodfruit_cobbler.json"
-hash = "be3d8dbd17b12a7ad66459a599d147c3676649fb85cffa081b2d6977443a333b"
+hash = "4cf50d210a52e45f61d028a764a414e3d72d9b3f3d84aba3ce06fc4843e732e3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/antarchy/cooked_bug_meat.json"
-hash = "3bb67d9d6a8839b5719a3f5e1e3751b4de1547e69fd54efa705d3f6e6fda6aed"
+hash = "4b98c7a61e0857cdc625064bc89ccf4d4a78f5aff783ee18629448eb9886c9e8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/antarchy/cooked_corndog.json"
-hash = "56d6edccc5ce6a492fd32d5357dc1352ccf0642f5c67a9297e517e6663038238"
+hash = "0fa2cf82ec92d95cebffb81b329149c5ece254156a4e9f01f2ce60e35c446a0d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/antarchy/cooked_venison.json"
-hash = "cb2859a60e43f2cef69e9709bc942b81e5868da100c696b9ec2815be7a8865d7"
+hash = "ce205f5b65ad61c3b5e479e8c207d34b5bc89e35e41415419c7ed8572a9e0ab7"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/antarchy/cornbread.json"
-hash = "1ee732fc40f3652a53eecdd6d0873d3425009a52acb1cf667758e2b11c6db43a"
+hash = "7abae486d856817d138b80e1bffea06bf7d470637ff6ca2b418046980df61deb"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/antarchy/kraken_kalamari.json"
-hash = "55692812914b54f612033c6d624037d86056434348634daa588bae4e32e998d8"
+hash = "8d3fb2b7c726d82e4040d0ed8457bab70404251287519b16e3f7c9cea59add0a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/antarchy/mud_pie.json"
-hash = "f111db3a95860fb497b937247a63d6cea5cefb19cca52c686b096d9fe4690213"
+hash = "4ff76b2e9f0b058aec17e5ff6193b8c2ede35bb4f6a10045d6529f4eac75e4b7"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/antarchy/peach_pie.json"
-hash = "8c7881d82aa066f181af89f6dac80a5a835664eddb6f9f7bff6abdb35a8cc200"
+hash = "b64300970151b6c085aa33420e20be6288fe974c31bbdbdf800c31efa56b85f5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/antarchy/popcorn.json"
-hash = "86158ef40af23be4a5bfc7fce7928407d3167c865a8fdba7b7478ef4bac8ab89"
+hash = "34c0286317a11398a32a64e584359ba4bed9fdf76e27e8f17f9398be5c5bcd26"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/antarchy/stratoshark_fin_soup.json"
-hash = "a1649d02025969d1d46ff7d1ca83d19d710791b45a4711db59277b61f4263672"
+hash = "df215c140b5f2a582ebf8603a5e2fd9549cb89e1d05b4107630f87a23a0a630a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/aquaculture/fish_fillet_cooked.json"
-hash = "fd7fe251975267fdd5e58604ef66499495160ff4737257bc84217de470435953"
+hash = "e1ecf3210fed3f7fe07ce2077e9b3160c53ffee91aec7e92c0a884d7e5e4d00f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/aquaculture/sushi.json"
-hash = "d8172588c08869fb769c6b4e1c63cd781fe98f0d1754af8489e8b98dff3b934b"
+hash = "07d3f306e14f842d43a1ebb65e53b1eee2d670033172cb78ab6357ff83bc19c1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/aquaculture/turtle_soup.json"
-hash = "84cb4d88197a85048cb4d6815e4db6a7b880242edc79acf22d5717cfb6176ea7"
+hash = "a2ca33b8fa6dbba53bb0a4f73482acda4172ed05cf8c1c5c66c7d2d142ee6ca1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/aquaculturedelight/cooked_small_turtle_meat.json"
-hash = "85ff794f2327658dc79ffd8f916bf30461335c2434dae065d97f10e9e44ffbac"
+hash = "1836133be88e4b1fdcdc0da5a8d3592822b183997a2eac086c134ef7fea3d448"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/aquaculturedelight/small_turtle_meat.json"
-hash = "0c8292ff046ea09fc1c59785e65939c864ce273bff6d7e34bddb0b60e5bead7a"
+hash = "cc423b774db8076e790fa74f94ad8470c23b7105649e6b06a9dbd9a3d8fcb8f3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/arsdelight/arch_soup.json"
-hash = "7c9b54187c5bd8cabe428ac41da96fc91df8078fe27e775ad3a946e48a8a324a"
+hash = "a6778bb447e9b62c0bad1be80d188858a78da48cccaa0f0696bc815bc2a361a0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/arsdelight/chimera_skewer.json"
-hash = "367defbc45895af0df4d70bd9e135139bbf9bd07f3945b3dff5c8ccf02980f38"
+hash = "f9c98d502f7f02731945cd013ae47c80a8c4ecd0905cccadacb585b31bb93164"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/arsdelight/grilled_chimera_meat.json"
-hash = "7198b71d704a28ec05c0324e1b3d0abe67090db9072a93751d6666cebedae16e"
+hash = "c7e0cec4ad18c1a40974c2472170edd784a9d0e78ac355c41305529f57c99862"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/arsdelight/grilled_chimera_meat_slice.json"
-hash = "7f4280951f47906a63d46aa01325f0215a262a554b98fb96366db92fc6d206ee"
+hash = "c66a7c7bd548e3aa318815b86742a7d0550c4893e2607e5af64176ed498950bd"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/arsdelight/grilled_chimera_skewer.json"
-hash = "34f277a17c569b01a227e6e848782af98aff41871da665954d18a6734e75fd86"
+hash = "ef94a299dda4002fb459729c9f96d67160d3509078b33a78c27f3c6446dbec0c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/arsdelight/grilled_wilden_meat.json"
-hash = "eee788393f77186ac9da9eaa058c790476b1e9f15cfdd22ad43e24b2cc09457f"
+hash = "55e6e0303a49ebda8e900f6be398e0e8ff8bc3607b567998d4c22d09bbc7264a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/arsdelight/grilled_wilden_meat_slice.json"
-hash = "0d35df1505367f0a811475ce07c9fecd1d240488ecbea2769dde7b7b66d635f2"
+hash = "70c027a68b9db44757483a41fbeb80405b1c8267e0cdc08bfa81208419f447d5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/arsdelight/grilled_wilden_skewer.json"
-hash = "10a58c839973e44e58c6efdfd171d6046886d8c2a332b9c40a3c4ae50b05c7ba"
+hash = "ee8e97aa3b29e053a71be40ba2227984e9d491d15ef1d93f696c00224c763ed5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/arsdelight/source_berry_jelly.json"
-hash = "1aa6a58c8b5b36684af5483393c86e10b7e5f69c90e0712161bf8ebfe39fa6c8"
+hash = "3f03662b20cb4b74f4450d34d2ebc1280d39c5ea10b4c5882396e087b2ac4660"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/arsdelight/wilden_skewer.json"
-hash = "d65c81114f37363bce5ce5146c42cc9338a88e781d2ad609e99954e840113db9"
+hash = "d971675d42a94b9cd0435df7294b9dde4eb2d085d0ab49d2b5e2b3eba4d61089"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/arsdelight/wilden_stew.json"
-hash = "0f8e94c190207b4d8a35028e72ea4d90423b3d0c3c6226777aaf3fa11776da78"
+hash = "5b6fa20bb96ad9bcf861e9e1cb9b34664fa29ac3e1db59198b3fa66b68750d43"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/atmospheric/aloe_gel_block.json"
@@ -2575,7 +2587,7 @@ hash = "2e48ec8cb998922f65e945abcb738c7e807dfca5339204f65b5163e6a037c91a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/atmospheric/roasted_yucca_fruit.json"
-hash = "2886d8c9280923733bbd5dfad474504c1274e2863ce685972c3f2b990714ba05"
+hash = "1aff5b5c4524b1e468f011810e05d905daf3170e9c8d89fc26e50e807c808998"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/atmospheric/yucca_gateau.json"
@@ -2587,11 +2599,11 @@ hash = "7889ff6b11ae1119af5caed71912a07af3d71d6c6767e4e22f9b7794426e7c8c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/autumnity/cooked_turkey_piece.json"
-hash = "1ebf8d9d5e4a2008c741fb8177c8346cce61aec5be3da9e5c0399a737b21a3cc"
+hash = "021f5b2f0cf8f4f0c2c912c93aa6c48f5d823054ff0a6995ff261609fcf5b9a4"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/autumnity/foul_soup.json"
-hash = "c09ce6e900277181af20c5e61901528c741df4567ad4559abbeaf6a59bcaaf6a"
+hash = "083d211983628943b7f24d2b6ca6cd929541fb890db7eb8994983779c6631c73"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/autumnity/pumpkin_bread.json"
@@ -2599,15 +2611,15 @@ hash = "1055e1cbe108d99fb725990c89c50a18cf121ac1467a0d3c3e006d0bfd4cf7c1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/apple_cupcake.json"
-hash = "850da30f0fddef31cb2cd35f7e7f4bea33da4363a025568db0dbd407e95ed189"
+hash = "e71196da052198647010da84bddbb1f8bacd49d3983d5f97779c315bbaa37994"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/apple_jam.json"
-hash = "7dfec7385c02a4a1213fcf7e1e42e5141b9b562b1e733017848be979978109e6"
+hash = "ab6e8c34dbb0f21b885c17c3fcf14b3d4dbf94f54ad4d3d9eb96ccdfe087d1e3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/apple_pie.json"
-hash = "36a48ec41592836d72dbc2823cc58dc69e3ae097d4b1a6517b47d9750a5df129"
+hash = "aab3920e0fefd396c789525ea41f9b6031a76f4b82fcf14943c11588b0fe36e2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/apple_pie_slice.json"
@@ -2619,27 +2631,27 @@ hash = "4ab3575b9b8f0e4ced5e9f3ead38e1ae7429e10908a9935e066b0ee32d3ef61c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/braided_bread.json"
-hash = "b6a5bd573b9acb5f6251e3877aa55a6dde8e6db8e6c53251f8fb609eab434c41"
+hash = "7afd84499de0810904cfa2ed8a817e4ce805f879fc8e2661d3253ea31f1332e3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/bread.json"
-hash = "8b08c9cfe73103ec4279ac153d84e7838763768b7519d0c49610f037b042484a"
+hash = "fd0a25857734ca2d6422630d0dcc691acdc901a8c5359370e4866926a7059274"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/bread_crate.json"
-hash = "e9b416f290a40ecce5443fd9b65fad7f147a01bba1c1d27183678e8270e1b781"
+hash = "ca76eb76d167020f9942255e26300a5fdb9b6930631f1d75cfade5f2169fc947"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/bread_with_jam.json"
-hash = "20a80156babea116a5dc81773c725d5524d21640b5eb4c6413136f3ca9eb7167"
+hash = "893ea0f25600f61ac9f328f8d646ad4615c70137d9c6a274fcf9ab41d9232848"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/bun.json"
-hash = "38637ec952be67f4114df7a154467a55ca8360a58615a25c9deb1d590faa8d3b"
+hash = "0ea6416cb7ffe87a9e73a07d8d2470add248a4bd1688795055037f3b24a6f733"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/bundt_cake.json"
-hash = "51f3cf94776dbf2624db4a9663ea2072feb98052b18fa8148b2ee1ec65428747"
+hash = "59d3287ab23f80d768db73020d38c516c0559dabbbc12687f362f6a2855d5444"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/bundt_cake_slice.json"
@@ -2647,15 +2659,15 @@ hash = "1d6e1369f99623793aa0923fd67c0fbb684cd623492929f16e6b13a2ae5f3a01"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/chocolate_box.json"
-hash = "c037b415bb442ca509a99c785a9398f7925e3c5e5eddbef76736de6755a493b6"
+hash = "7481d900beaeee71305478ba9e9f5728a9a2bb2afe03bea191d0d37b0896cbe8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/chocolate_cake.json"
-hash = "6ec09a635bf82a2c25d90be11b582214f68ef836a352e04dd58373d5dda6eff5"
+hash = "381d195b47537c8098102fac954507df6e4a1018678247983b5560465e966b2a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/chocolate_cake_slice.json"
-hash = "d8c44225bbbf5610873f87e0de43aea5c5a40a3cb369e81553218e021d09117e"
+hash = "2cf23564ca101a4ff8dfdec2b2894349d620bc0e77972756135286a96dfdf102"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/chocolate_donut.json"
@@ -2663,11 +2675,11 @@ hash = "8e7d24dd317f5bf28b6d04dca2392abfc413dea77e51ec7b9f12d61a2bef54ff"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/chocolate_gateau.json"
-hash = "1d1de8a732acc7bf6919b1e2ee14f03a56d745f69d888062233f0e2cded8a9f0"
+hash = "d405019bc558c0f62b53181eda20ee2a7c32ee65f90d6876a43746866be5b9fc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/chocolate_gateau_slice.json"
-hash = "2c94da05ca92aca95757483b978375bc7e59cf0e93116d8753114162e416e24a"
+hash = "7c32347e6c98a7a8244a9aee53d1d4afba0c81fe1637072c2a0ff3328b14586e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/chocolate_glazed_cookie.json"
@@ -2675,19 +2687,19 @@ hash = "706d356520440f3387b51da4e5f00e89bebfb91831be47480cefd573bc44b0f0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/chocolate_jam.json"
-hash = "f1f070ea7fa9c5f5049906d9a4a361f7b2f1c188f5a27edd0cefa30a9da6dd2d"
+hash = "a29f5dd63872169dd8f88a1187a83a2248a5daeb5a9b1688349e8ab2af423ca4"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/chocolate_tart.json"
-hash = "d5d3b8d3db5c70ff947f0bb8fcec4e2272c73f0361063ffb9c274d4fe735551b"
+hash = "ed4ba7e2e11bee6f126b93670e87fd7c416e52348488afa5ed5ef2c7c37161fb"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/chocolate_tart_slice.json"
-hash = "57a316bc290a346689596fca25ceb603691601183c48e8a6bb4a05dd2619debb"
+hash = "35c4e392f0fe07d2c8c449796193f7727fe7cfd40b336453a5392a73a9922d57"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/chocolate_truffle.json"
-hash = "40dc4089fb6f5b7a01c0aba3c7da01e6f89d4338289dd2351ae7082bcea53506"
+hash = "5a12f20506b74ab98c3648df8147eaaa93bfd2199761fa77b5deb45a1d8c903a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/cornet.json"
@@ -2699,11 +2711,11 @@ hash = "10383c6ac7a0e311b348d0de14d6ba82184376a629e7d7447feed17e09788568"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/crusty_bread.json"
-hash = "220f676715037256afc3390da33068af461cff7218fee5b6fee180be295772b2"
+hash = "dbe5e4b29041c5b863563450e931252d53700465bb6df5f2dbffa864e05874e3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/glowberry_jam.json"
-hash = "cd28bdeb94315d7443f27a5c07e459bceefa33495a41a9c792faa1fcc578de7a"
+hash = "30b52e4d3f6f864a9bd23463dd334934691e7f4bc2f1886b32946463a23048ee"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/glowberry_pie_slice.json"
@@ -2711,15 +2723,15 @@ hash = "204dc5b3d52cebd06153321294e91a9121d146b2cd77820ec0132bd624ffa51b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/glowberry_tart.json"
-hash = "a1ac59bc61c52c61fc39b464f948d82265bfbb7206beb2035052b87c85ab38eb"
+hash = "31abdfea1e17992a9109fedf41f722f612170853d3d38b17ffe53b0323de71bd"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/grilled_bacon_sandwich.json"
-hash = "a16225262813c37b4bb38ba34674187e615c0464d8a96473d47df7070cd9809c"
+hash = "2686f1e08296de845fb35e92f0f16ac2c2d57e65352cd4c8040fc26e5e0f47c4"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/grilled_salmon_sandwich.json"
-hash = "3e1b17b526c4cae1202ecf28f4f271f44e8dbe9a4f6aa9a2be1ec0fcd16ba30b"
+hash = "7a2f5082bdc541060b8efb2391c8dc01a8c6ee3d5f8cbb695691044bc4cf2233"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/hazelnut_ella.json"
@@ -2731,7 +2743,7 @@ hash = "93c11164627bf8a7157d85f687d3c8556e0410a7bc52176cd88089fbcab81c75"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/linzer_tart.json"
-hash = "7e64124f3a9a2569c785e3bfc86b0254e0529998d4b51426ba9048407de0f5a2"
+hash = "dc200261efefc4af4871bc5b30f25363881330808ab75b858b3d6c3bd4b7e47c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/linzer_tart_slice.json"
@@ -2739,31 +2751,31 @@ hash = "ab839e9115f74164ead4c62a3e2b2b3ebbfea0206ade16bb43f83cc52bff709c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/misslilitu_biscuit.json"
-hash = "57a3abbbee4865a16134996ccf09b79cf283f800de4623b5273b1a4810f3caf2"
+hash = "b03074d9bb2251c5ffae82fb9ada62d8963d738ce662f01b56004198ffb0a5d2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/pudding.json"
-hash = "7b02696db01dd3efa36e19f10d2cb18888c5efa846cf7496585c3ac832d85749"
+hash = "52ba643705e2a10bd7f301df22e1673b206d33dfc00322e029c00c29f817f41c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/pudding_slice.json"
-hash = "c08672ae98c78ddd858fa4e1ec8ec0117d0d5c66ffadb6143ef750398c34c907"
+hash = "d853ea9c5fe8f56ad597e0ce8ba8bd5b920306054cafceb87636897eee242f66"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/sandwich.json"
-hash = "dc545b6f2ec960963eef6eb4f4b7553fb5165cf4008589227874fe5a77d0095a"
+hash = "6658582d12782426aa6505d0a5272e600445c43d8b2ab2e4669d4f24429f0605"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/strawberry_cake.json"
-hash = "13b1ebd43e23056c34e13ce529d5b0814dff11e565db3939d68f559f469e053d"
+hash = "baec91f5a8a52dd7dac97a1e85968c9fac31c19e781580b01a3d5c001930d71f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/strawberry_cake_slice.json"
-hash = "eddefa97f5ee1ca590bac07dd88fa86c93ee30bdf17fe23b19d8e7a88e82b1b1"
+hash = "cf52f2d19b24f05b9ebaf94df30b1ce9716bb307bfae05513d0ab2fded285787"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/strawberry_cupcake.json"
-hash = "1d77ef7b51f312cbd5edcab4317691e4c1b91f62517b86416371bf3aeb74aa91"
+hash = "43ef4febea5c4652a88ce4bc12faf4926c88eae5bc82965efe1c06d349a363a5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/strawberry_glazed_cookie.json"
@@ -2771,19 +2783,19 @@ hash = "c5bc78f8eb2c26f8ebe1f61f0597656663fe0814c318d9962688ff7fcb74a1b5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/strawberry_jam.json"
-hash = "1dafeaa1f774f3a905f052a7c1b07e025ca77788121e89d6a4da77fc1e4b40d9"
+hash = "f55b3958b05b1415a1464e5786c0d7a5895f8e105c3f23243c78fd19eb6187c3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/sweetberry_cake.json"
-hash = "0d56bccaf92b320c39b66eefe059047733d3669874e6c830d3857c79f28f2453"
+hash = "d0f9e8fcb6a950d76363456179e8a8a3b369921757b41ef752ece454b59a0489"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/sweetberry_cake_slice.json"
-hash = "5055ed73a854c684f8f9a8ceb8c26878416d8fcbb2d1c2c215746a85800c7fb6"
+hash = "e16eae6abfdf741ed9df48ee148314002030a411467f3181cd86fe4b9674fcd9"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/sweetberry_cupcake.json"
-hash = "2f962048939f141ac53a425371a6da90ca9a669462640f0f9a3bc06708da3aed"
+hash = "eca67f880752273de759f3d981da5ebf779b4e307070f35e0c01a8ce3e9014d7"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/sweetberry_glazed_cookie.json"
@@ -2791,11 +2803,11 @@ hash = "d8563ecb4d2c3d2969b8bb27dec7e1d4a01c81ba3b263967a8e2d28367e2f3a1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/sweetberry_jam.json"
-hash = "fc4ae1c0bc53f4366a36e933478030461caf04a733ce5e7bc4cd9bd5bc6f6566"
+hash = "bcf9130623d27ee6d90ef653756a66986568ac957534599fac2da6c089618f60"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/toast.json"
-hash = "1b5638f97180dba6724684085b85868aea4e709817ae7936d2245839d597fd3a"
+hash = "7daf8148a7f7ff7041bdbb1fdd905e1fab9c9a3391e2d44c0f7c3bb2a7344eff"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/vegetable_sandwich.json"
@@ -2803,11 +2815,11 @@ hash = "345b0c0f5a571aed5b460db8ba65130e2edc3ac4f33ea5e32db3f57602852cd6"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/bakery/waffle.json"
-hash = "d79c701216240fa2f90e6fd8ddc7eebd0b8bc132eeaffcca7d33f5f798fde139"
+hash = "5700c52bf8fc9bc6cf1f6df65b2f821f6d5f481b06b5bf1fb1fc95d2bf5645ac"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/beachparty/chocolate_icecream.json"
-hash = "a08e48058da0c9bf3631947e120f57cd5367a7a9838f9a58ca340b8f68596ca9"
+hash = "c7aba2b1f63044f5766098e7ffe9a7386aae07f56b53ee95957c164987510c9b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/beachparty/chocolate_milkshake.json"
@@ -2815,11 +2827,11 @@ hash = "39fd800d60c2e61b9b2a92d09eb6c8531734ba24290a9f2364a96a9d71adaa29"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/beachparty/cocoa_cocktail.json"
-hash = "577b1da16599ec61d18b02de68cfbc36e922d7df06c9d575db9beb19e30b5936"
+hash = "3d4073f349e43e9068c0c3e963906d6dc6caaf9789a93a5f08e708fc92107224"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/beachparty/coconut_cocktail.json"
-hash = "3f53ab2ff628464a401792641691a2c866002341f6caa72e243b6863fd5ca839"
+hash = "444b9f2ed28ddf685a8521e818260cdcfa26a23e0f11e42fdd6a80a517480886"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/beachparty/coconut_icecream.json"
@@ -2831,11 +2843,11 @@ hash = "ced730d77dccf1e340deb0fc32833f7d05cfc43ff442388b6708ee8032aac74d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/beachparty/cooked_mussel_meat.json"
-hash = "15bac3ad7cb5a9cd6703ac3a7895edc4ee1a3a62a6e8e9db2416fcfeb81f72e7"
+hash = "d247a8d78d707f80ab78f1eda9042bf2b3272276975a95a2d5da1272cfe42137"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/beachparty/honey_cocktail.json"
-hash = "163c95e15a31530089089b375a0463936fb3b448bfab3cb9be9a4aa5137ba807"
+hash = "a81d546ded07b6f456cf5ba5ab97d542e903ecbd6250718025656114537a3a5a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/beachparty/icecream_cactus.json"
@@ -2843,7 +2855,7 @@ hash = "ef57e7b8ecaf69846698712046707518c701ceac1511e5a7335c3ca89b695845"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/beachparty/icecream_chocolate.json"
-hash = "4b5d936a59c701f09c8aab9f38d43e89872c0b1e9b095dc1ab2a5154c48ef6e7"
+hash = "8280267f257363d1abf0081e038b5bd84dbbb467ca20aae9c3aa8fa0da0a7ad0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/beachparty/icecream_coconut.json"
@@ -2859,11 +2871,11 @@ hash = "01c7c5d958841bfb394dbca6660252ca3ccfffc3232167cc6ef686864972ac42"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/beachparty/melon_cocktail.json"
-hash = "769bcafead7c46b44c5afa6819e02344c6f7a894eb1066555e2eee37d7473950"
+hash = "00732e0b2b25e3605cad56ba7352d53b379defe472776b09198ac94ef3ba1298"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/beachparty/pumpkin_cocktail.json"
-hash = "ec6070a34113ba4120737b7525497a4ef43e21542606be81ffb99c614c5335a1"
+hash = "633f4e12303fe8f75164cda09c7a81f30dc6816284d0564273e4c6804b421456"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/beachparty/refreshing_drink.json"
@@ -2871,7 +2883,7 @@ hash = "4dea058b27a627b3e4a29ee97ebc49e4a83b66a87cf04eb139e714e2fdef3440"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/beachparty/sweetberries_cocktail.json"
-hash = "e67c8d8fd4b0fac3c5425ba0a447b5f3105e3fbafd087d27d9ce2ed65eca3548"
+hash = "bd3d98ca9e81062872ec37d82ea776ed7faac6fecca0bd010a0330a1ab7cb7ab"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/beachparty/sweetberry_icecream.json"
@@ -2883,75 +2895,75 @@ hash = "e9473f37ca58977c01355534993489454c64d3b2ea5ff4d6c4c7fba7cf58534d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/biomeswevegone/allium_oddion_soup.json"
-hash = "855daffe741712cb63394c5b4ce0a04a8cabee4685410d79cdb20e02dc47fe52"
+hash = "f3c9883f90ca033ca2e9c794326fc7a2cdfbc54f5cf3a77343ffbd1c585cbc76"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/biomeswevegone/aloe_vera_juice.json"
-hash = "920aa3aa9c2a9879c048ac6e08fa3c5b40ba314626686918f8ddf25ccd8cdec4"
+hash = "0d81f85c6b29d879079492be14586a38c6179c613007c6b075f86e3dc971229a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/biomeswevegone/blueberry_pie.json"
-hash = "f7bc4837d5b0684139513b2bd4ae41186821289e4b06007a367ee3bc3e7e4034"
+hash = "a3cf1fb5a1bf2a661693f3bc504999548dec93509280dd40ef8ae1dfa3c32ff9"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/biomeswevegone/cooked_oddion_bulb.json"
-hash = "f3773df746cf2dac14975cb706a4abfa2c26461a7131716d89c3023db7d9383b"
+hash = "73562785ba9cd3c1c8b8880b53f2fed633fade53657dc52d28cf069ec0588359"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/biomeswevegone/cooked_white_puffball_cap.json"
-hash = "a921acc0f47d749a70e7860ba2847223f2cfea23a3626d942075d210e7f79852"
+hash = "1275b7152c576d0fba52c773217c591f03f92829ef1c828833d45fa3a1f985f2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/biomeswevegone/cooked_yucca_fruit.json"
-hash = "f8d44626ee4551166ff7a0ca36542fda5dd72f9ea65b668bed41407bde517f95"
+hash = "d1c7fc922c57c5a48e41e410c69c834cab94f4de9da4bd1ae1d2c35e2b7b0ec4"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/biomeswevegone/green_apple_pie.json"
-hash = "49bff3519af331647dbb4da456c2bdfbdd924be81721f5d67c4831d53bb42a0e"
+hash = "79f1a879c8e6e7e11d74a8bca07c17de2e1366c8516d0496d9fe85e950ae686e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/biomeswevegone/white_puffball_stew.json"
-hash = "8e893ee2e70ea2f8925e8508c9b2e3d131563d4c4cfd685f30943cc8aa85594f"
+hash = "12b0c5e86d4bfe12ad903da98024428dd626b10c8581be022499a0fd279d931c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/beer_barley.json"
-hash = "e6de1b3bc3f9bf76b717e73ea58bd9c84df6515fd8d29a5d731a8954817e0c06"
+hash = "4e8f44f7de2a0021fc37b5cf337460054137aed0d7fa9c1577990365362a6c28"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/beer_haley.json"
-hash = "e8500c603fd8de96981b8c3d20ce876788396aad5f54e8ab65a90efd65d77c32"
+hash = "d08099c1a9ec59d550e64fc6b10dd039ae27f44011630e2260ce4a75ccec3506"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/beer_hops.json"
-hash = "9170582b426a25cf899b322b88c8c0e982c54e1079d3c2fe27b64b25b4f7f977"
+hash = "85a920ac0c0b6fc20ebb0e0058f3fa6bbfa708df75b5eef01c90c6c1bdbc9603"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/beer_nettle.json"
-hash = "351ccf0eb5d8163baad3082090c2ae96923d7b62da12d1806cca4cd0dc1aee38"
+hash = "35318e4b4d4a4cc8f0b26fda3ca1a1fdcc8cf12f1cca58eebef72f722076fcee"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/beer_oat.json"
-hash = "5d890d2762624e7296a83d32f2dfb204882fe94ba59196fcadd20b94d9d87446"
+hash = "cc9e9734a8bdb45d8b9745df0fac3112a7b640ced83385e626eaecb732f3788c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/beer_wheat.json"
-hash = "3d3a64ea2127add49721b4b18e6d8498ec5dfc89b5cdc31bd0a32b5f2aca2f89"
+hash = "8eb734c9be75c07e519f93c7571951e6c3b0862a3b920297ab52c950ae12ccaa"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/dark_brew.json"
-hash = "fafd9f14c2aaa17e62f3e867f346b7e38278fa8a7636d05196f0811c9e6a99a9"
+hash = "ee7988b87387260e4ba54eb3c96ef2082c9ab97070fe728e500f7cecbe76587f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/dumplings.json"
-hash = "f682a68f47466812d83793a69d415fd8d51d6e8be89937cd8c2a9e169d2fa62e"
+hash = "af156cfe015dd03f811b0b5c6e5a43d5624b3d998b277ba0c025f3e30f26d11a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/fried_chicken.json"
-hash = "7cea6377873c747ad113c3c8354e96fb770986c9652c2da33c877239ab62bdb6"
+hash = "51426ace096a41c005e46140b981fb0beed6237096caf730062f6b485d47adb3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/gingerbread.json"
-hash = "6594a9924f525fef521e75db49ae619f8f7aa30895d0c3732657536ddd667617"
+hash = "12d28f2747b214c105b3dd048520ccd932965462740850686fc2c4b63b458fb9"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/half_chicken.json"
@@ -2963,183 +2975,183 @@ hash = "5611faa672f3674b3806c31362b49865d0ae1dc0ffad7a1ac2216a375405603d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/pork_knuckle.json"
-hash = "28169038841c8feca978365f817aeb6c2736f288341e2456db58765db6f26fed"
+hash = "6a4bae96c4e7d0ab0d0d6342e9599f88ae3fa185087e4f01c2efcd5437da32f0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/potato_salad.json"
-hash = "8fd014b1c244e426c2a758b490a99c8873986154a1ed6d3795de414cc199bd6a"
+hash = "75c8a3799dc1adb063778f8993ac05f6455776ee5a8bedd8331c1e92e6956f03"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/pretzel.json"
-hash = "8fccb040f97cc14695edae571c93c2d7361865326325391c19999c174c5a7a6b"
+hash = "871addbc22a34b32e4a971f0096efadf5bb81f29336a912e298c375b102b2092"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/sausage.json"
-hash = "4c912ec9798e84acbdfa0c877dccc25416f2fa8bea1051a82edea96237705ad9"
+hash = "b6d11f8341827c08e098a014b8b280498dbc487a348950e6bb0f42942531ccb7"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/whiskey_ak.json"
-hash = "51ed8813a239351ac2354e3670d04517896d495f2597a6a7bead3f86f65c2a8f"
+hash = "763fdcf5a9c68135a350ba545c007e8c470da6d87e163133c8bc900144c7776b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/whiskey_carrasconlabel.json"
-hash = "9a4105ccc32a36c0b901fcb23829a33fe1fa0353426ced717ce765388463dc5b"
+hash = "44c2d56926867b71763f4c09a7b85319d736f195cd400b9aa092209da084fecc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/whiskey_cristelwalker.json"
-hash = "c062465a3d7a84519a992bd5adcfb7f95cf37220578a7a0cfafe76d4c3a52746"
+hash = "ad5ed22da8a6143b82cc125c85ed93189317f901471647030200a8a169283db9"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/whiskey_highland_hearth.json"
-hash = "a0b013fb427d5dcd91f3f834969d557cc71a0598fb0d59ec8f6a36f03d867b2e"
+hash = "dd9912838b0a4da2bbaa67b7fc9c71f92fec5c78a6176354e49e0d6a7d9159d2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/whiskey_jamesons_malt.json"
-hash = "77f1f5cbe45c5b6d3cd8bc5c0e65e8a66a86b99eb219b1f6f898870fc9c57709"
+hash = "25c55519f780c4fd0c60b97824ae211a9ae7c8d64b34e47700265508436cdacc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/whiskey_jojannik.json"
-hash = "a43740a316b7dd7170295d00b7effe9a54395b54a1d62bfd971178297287385e"
+hash = "df609ddd09b8f157a68ed4b32ae2c0958fa86a867c350d3278bf73f5d8daf4e1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/whiskey_lilitusinglemalt.json"
-hash = "c08d116ad22d7b0ee1761054c2d05ddd4956d5108f67290c67922c20936c8c80"
+hash = "bf6cee2356c829db9a26c892dbb398f1ace2318cdf9664653b9c3c1a390c7449"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/whiskey_maggoallan.json"
-hash = "103ee65f321a182bc968877ac3b780d27937f4e92bda7d18f86febd19860ad3e"
+hash = "a7030cc321dbf2d42776d8e93cc7fcfa27283058fccb408e2dcda65a7b5b4046"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewery/whiskey_smokey_reverie.json"
-hash = "f5c15e99d912a55586cce0de6c2ed1506c539f9c5baca9d06e5f01f9531e5654"
+hash = "ece441ecc40027370b5319cf403fbcae3099e50220c9dbfc091148a1c3d0be43"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/apple_jelly.json"
-hash = "0156079554b000ea16eb375a3522411fcaaa822d9100a48f109f8c6c24db3a90"
+hash = "0d42781a792902c6bc47832f41a8b03bc06d0237773abf3f4e4106107c22ac0c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/beer.json"
-hash = "bedb70f1421bdba15382fa703403c4475f04a5fc18039803723c95a1e02d32b5"
+hash = "aa0a7c565f9b46dc0444ce5c1892c581e7c31dca30d318a1d64bbf69fb45cb2c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/bloody_mary.json"
-hash = "d4ffe3c6260be69cbb50f014a836efa74f5fa623fdf589903f210ca2408da212"
+hash = "eab1a7cc6a9c703077576de7c671a5245bacccb8b09b905b33d1da7700784282"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/cheesy_pasta.json"
-hash = "86a0cef0b8a91cc660c72e06fa065cec47435b5c2e57dc3d898049714b288fd5"
+hash = "9f5f028b624cd3617cd50b328c8e04d6146fb5e9312daecbbaaca6a37dcdf9fe"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/cocoa_fudge.json"
-hash = "046071c70abf78f26880464b6b168a68bb32ccb96a725812362805489fc96a38"
+hash = "539edb8645cd27f456a816545febedea4dbe3e85ba4573fd047ea2698e117a9a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/creamy_onion_soup.json"
-hash = "be35ae2c489f91128c6a604b84427ad3dda3eedf5aadb8495103b251ee94c036"
+hash = "714b1493313ab2547cd0db8bde7146745afee07ae5dc005adee67184463ec323"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/dread_nog.json"
-hash = "83acb698f154d4f4a4a69afe91f92fc9caf1281b5e33162662cf744b30443cac"
+hash = "bce021fe16c58375f2b1c29275808c89ccb6ce573d12af4681a8f45381511a52"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/egg_grog.json"
-hash = "d511df1e68c3c17fcabb80d7294f34fe1cdb9022a44b0cef917d1c9e398ef0b9"
+hash = "e5d2b7d4a7b9a62a0ebac824245bc79a978ecd188ed95c73046f9746c15aa9c1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/fiery_fondue_pot.json"
-hash = "4a40ac09b0e4e729901aedf6bfa765877abe12aa21b63f16df7af272fe52c709"
+hash = "13ff9af8f8263a08e28aa9f2b7c165fabedbb7bc3389ce9c0ee98d9cb3c2b276"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/glittering_grenadine.json"
-hash = "ff4291e32acab952b126883979e4ebfc630ad31d9d7f4906cfc858c3d786ae4f"
+hash = "2a04d57203f95c6d184533281f2ebe51b70b2ba8758bd2f4bf2506b9eb4aecf2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/glow_berry_marmalade.json"
-hash = "37a22af45166c42c28834f2f7713892d831fdde0fe46cfd5dcb91437be7cbd7b"
+hash = "074b466becf361ac941c9fd6e091496d792b628652c72e5b2286ceb0a9b4c444"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/ham_and_cheese_sandwich.json"
-hash = "b88495580fe01903804f2560e3ce5e9d50c3fcc2dddbe5a859c3dd0fafd2123c"
+hash = "3ee82cc52b6612cd4fecba7a1002cb7ddc0a73aa7aaf8b598a9a0c4ce14c8b23"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/horror_lasagna.json"
-hash = "69e8e79639026a5356aa5efaf53d61f32edaab804ccfe1172c043b6283b3ddbd"
+hash = "e9e5aa6b763f6a2b1cb92046f03da0d7b58535825cf14422b3f227956b053df2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/jerky.json"
-hash = "97e2cceff99d1525d9d0cd32e4064320430439736e541e52ced729ec478280db"
+hash = "b16e55907f02686a843fc349e6dbcfbb981e5e19a0137d23a5cb0133ba523d54"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/kimchi.json"
-hash = "5569b972ca1955a69b40d4abcb33983cf9abfe58a430ab1afe2fa9b02c6180ec"
+hash = "4eb9d189bd5108cbba4385810af9578751c1204b5e7edba7f94ab2109be4086e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/kippers.json"
-hash = "9e8cd144af35fc0a8a92f0f7bd041bf36792eb8e6f88f3f1e1971fe99a3f0ac4"
+hash = "8e1fed808ff25306dfb9f55be50ba5812eb48d5ead3cca69551ed1b8907c9712"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/mead.json"
-hash = "137155b0deb2e8e75b0ff8a5a23c962e1ad601e31bfee494a9ddcdc30344693e"
+hash = "ec5f936de04fcb63127c7c3905d8535b3cf4aac5120099f94a7db52ebc2628ac"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/pale_jane.json"
-hash = "395c13155d240475cf5646c2b1dda525799768fe3a2c746d94c17ab2d1ff5b7d"
+hash = "75b440d6756dd88f65f0fd5d6af987ce0eb128c58d37fd708da8aa3f4fcb5bc1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/pickled_pickles.json"
-hash = "35dba3a3d4e0187dc859c491762b066b5cd8f492055e05b6050b1dcad80865af"
+hash = "37a7ce7a3ba9316db1a45762f25d374a56ce712ce66f2ee23ef414f2c99a56e7"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/pizza.json"
-hash = "1c08bf4976b7c0a13be87035d45347e7299e184844ac9277d8d4e6998a350a0a"
+hash = "e52590e5d76a1e52e6567a31bd59e235dd28d2066e5b9d5edffcd9132a07d27d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/pizza_slice.json"
-hash = "cc54a11a96e41191d410ec49a15928623e12e2091701acf6769ae65d9e8d9893"
+hash = "2a1357c382be74f92eb2b888c8d3ad4dca12f0e15a52e55be6e8316e8f9d658e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/quiche.json"
-hash = "236cb69803fe6562049fa706e2dd98acf7a8b6fd7437362893ec2d09c14e9dc0"
+hash = "bc09c1770e34ad1d80d898d1695639a41ff05b18294893db85379bf307be8ba5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/red_rum.json"
-hash = "985bc4843ef24e0e29818cc4e86dedfc753e9c6387ba4b3a93d6cede76fae2e6"
+hash = "83506183d878f2538f22df0e308ada8aa481db324b8cb5080e8b7a501ce12293"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/rice_wine.json"
-hash = "e25dcb9d218941e2ae095966bedf3d5e704468b2fa41d14b9c0eb1ff96f7b1f7"
+hash = "6ca21a2b34f0c243d1406b443570e99ad3d20a9c2486f9af4ba4bd887b1e773d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/saccharine_rum.json"
-hash = "ef7f613ce9b504127c9b1c1aeeb1c33b3ba0987130ce0662532ed2407e454378"
+hash = "ce626e55340fb7e98cf14268341861d23f952f3a8527f85f7174275b57c136bd"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/salty_folly.json"
-hash = "3685b56db08b345456d38106f507f08026a0d136ca3a8fb004592d114ff334c3"
+hash = "233680fcc52efdd73b982009cc8e0460d73338d6e5ff96d60174b0f274f1ad57"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/scarlet_pierogi.json"
-hash = "c37187502484ddc5a1b4f95fbe331e8f7913910687822d3014267754b35cd218"
+hash = "87aceece7d9beaf59493aeb8638a98f9c4d8936375b962602a03939fb758b6d1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/steel_toe_stout.json"
-hash = "4712b6b6d77ad4e0bcd42152af86d7c04782d0b6458b883a8a5aceb0f3c26437"
+hash = "f8cf454c112daee2d6aced5ddc6da2f10a2f6c339bd9d4fa536cb70272bd8cdc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/strongroot_ale.json"
-hash = "b8df4d46f5eb46c796e4433332d636de17c1096b085e31072c7040fb459ee1ca"
+hash = "e41786e9ec0ee77ff4816fc718c6d4280bc3b453653f0339e4e69fde42bb553b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/vegetable_omelet.json"
-hash = "695bce53ad4a8a64370e14b0874bf141435aea371ce1ad6b0e43acdc7021d4ef"
+hash = "65d40d8f129b828ad0935af3c597c2cddb6d83c839f9715b7c85dd13a7e0425f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/vodka.json"
-hash = "7963b5b7b33a63ad2ff0d24ded8352c54e60d44b7d3ba98d94750483fa5c7b22"
+hash = "e6b7b561206e245361ff520ff069c58b41fb1a8969823f13f277fb7d5622dfc1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/brewinandchewin/withering_dross.json"
-hash = "29c27645b84235e6aeb451aafa7b937dd3312e8967bc86b3790f1d52e974a39e"
+hash = "88ae5965aaf4f48aef9ab22845aae150d2ba63cba41465e75e01252f44b5625d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/buzzier_bees/crystallized_honey_block.json"
@@ -3155,27 +3167,27 @@ hash = "58be221c7d51a4d4ad547c4e6ca015da42a6236003d2207a626dbb9ebac98ff3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/beef_tartare.json"
-hash = "0515e066d952c4c6d70c62588d1d2c365a2290006ced7b10b66651e76c9357cb"
+hash = "a74a82278aabb193af23a16da74405affd19d339a70f62cb0ebcd7e554e59e36"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/beef_wellington.json"
-hash = "905c3d54748cc0690b1465ebcfd33b9ea0c62af315ff07c7b9dfcd64d202c73c"
+hash = "dca630fef23c4888ec08d835aed63982c92e66fc209ab8fbccdfc80f68753920"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/beef_with_mushroom_in_wine_and_potatoes.json"
-hash = "d30652ad7f8a3304ec458c33df5335ed197faccc6ff74d1a613037a1db47a767"
+hash = "add676ec889ec10d197baf2c40779031b59e656c550e5ae73c10bb8c1212d193"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/beetroot_salad.json"
-hash = "aaf55f37c98c8641f6966486ab9f5c9bc81df8bc48acbbfa1f2983b3834d3544"
+hash = "05962889a2aca535643f9ae9c7d83636a08fb9cd88f42d942a78d71497339f88"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/bolognese.json"
-hash = "0c20dee2da3aebcd5236f225b0d6838a0aed7cce409a8eca454db57d41fc6e62"
+hash = "eb8cfc67d943578f38519b98da993f113bf65c85d47c703648b3085d98732014"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/chicken_alfredo.json"
-hash = "ae0c6c92c18aa40d903e1e9bdb16910a409cd2464b640d3bf46683143a375a38"
+hash = "187cfe8caf4472943230cf076e158439f53e17dcc50b9ed5a49b3f55fcb62d05"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/chicken_teriyaki.json"
@@ -3183,15 +3195,15 @@ hash = "895fa481ea2c0fc6f7f78317a2bde90f8183d4aa84b85bbeba8d1fbc053ba2af"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/chicken_with_vegetables.json"
-hash = "90a4a38d9d3584bac3a4d35257d11ff23740c53d5cd647fa84db59dcd06bd93f"
+hash = "5844a633ec9fc64789dcd8fcb8bed4e87557fb239f68a6943fec17e918c3c029"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/chocolate_mousse.json"
-hash = "e61e83e8deeb632ad94434d3098b83fbfdacad2b324d2a01420ffbacf0380d82"
+hash = "643c5f74267cc6ea6f51d79dee926e4ef71ef2504508b967c2f36bcd86156cf6"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/fillet_steak.json"
-hash = "70219b23945d4d732c381f4932d5d65885b780307be1ba98a3a5fc6aef5846ea"
+hash = "4609c57e9d80665f1b1ad90356f22dcb1fa9f7c8a2efee5eccec154704b9fc29"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/fresh_garden_salad.json"
@@ -3199,43 +3211,43 @@ hash = "40056c865f8331d3adbf5bdfb84be0d7a34a2e17353c8d7e18cf34af7210a2e3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/harvest_plate.json"
-hash = "3dd8625dd4173e36c599ace8ee2227df965b31ae6c271020ad85dd4a52dfa200"
+hash = "baf1faf02d11a7cf66761bc0ab6f432f94308e84eb0110476926698d84f01f8c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/khinkali.json"
-hash = "9d6f0d9e3cc9f61c0233c8adbc2937f5d4a6d13fe93a4d40996ae15696f6c369"
+hash = "2f76953daa410839c3e1622c15c6ec42aad0c0a71165fea8dec6773cf80f5139"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/lasagne.json"
-hash = "97b89068b61f34068aafa0424f47f5fd58c088f4a31c641aa86c830a2ee7b150"
+hash = "d9eb84fbea812d1331c862f4edbd11c95cae685acb5ad47557fb32d317e940ad"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/mozzarella.json"
-hash = "f7033d3a8b77dab87b8f9b5a8d41dfda2a3485ff632b10ba397e3bd760ff728e"
+hash = "67806188633d22de6eb0c6ba9c20d7e20d7011fd6fa57ee488e7b1392badd5dc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/mushroom_soup.json"
-hash = "cb13e92a81775109fa0edae966e8c2ecd42685ec287c7498275fcc14d61dcce6"
+hash = "2d127b3c9df49079b627ab70ce597e4883e5a1b3603ae4e46e1172bb54bdeaed"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/omelet.json"
-hash = "d42a8af7ac1a4a71889102e5b01a73ca2cfd22c22be69e96a252838ed38c7857"
+hash = "4e49391e5a86696de57adf93113e10e9cad2a4eb9cd5b39dd1431794cacd94ec"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/pasta_with_bolognese.json"
-hash = "e3b9d172e58a8723b929ed3592d96f1024ece0419985b64f0d280cf606f6c983"
+hash = "ad1e54dde43cbf0cec01750f223b15e4600091f7677673d691edce93bb934b19"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/pasta_with_lettuce.json"
-hash = "76c1945c108045fc08a37a992c9201410e87292a727bcc93883206bfa0d41fae"
+hash = "318eb19fa111f51caa2d2514c409078def69f04eeba1030a6af4b65e68f749ce"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/pasta_with_mozzarella.json"
-hash = "8eff782923452bb007945f0234108782910be29f31410ef99ac554d197b7aab7"
+hash = "42a4d07b7836189539e5a3335d2819b66fb1fe8c4e6d01801ec6bee33d707889"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/pork_ribs.json"
-hash = "2a2355b746d02045b2b941586d0dc6412569e76587d5965f28e29bef183bae30"
+hash = "c0c9847ca4b29a2c2b0318ea766b662754437106e99ff569f0462b9ab9eb0ff6"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/roastbeef_with_glazed_carrots.json"
@@ -3243,51 +3255,51 @@ hash = "32030f9e301e4e0928fdaf50c7d89a4216723f1e0ae761c320414424be99595e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/roasted_lamb_with_lettuce.json"
-hash = "016b348b1ce887aa8a31518e696a97a11138526125662d8638335e911bd20485"
+hash = "80d070f5e3dcba1540da0d736af01b1d7ea48d7f4ed33bfa05771b42354fb5fd"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/salad.json"
-hash = "da672ee0fd2df56d721f48536e0e6d57fc52198d39dd63c1be468dd845e25489"
+hash = "f899d46f0725dfbb51bcdcb0a39bbbcde519b766c0e4ab8c9226edfc941519e0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/salmon_on_white_wine.json"
-hash = "c70c38c828359f5d3ac46622c864117ab1a16344f4d0bf0845894a600dc41b15"
+hash = "4e0c0ace16a723e35a998e467cb0e9beb0615b89c6c40682e27f331a9b7fd258"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/tomato_mozzarella_salad.json"
-hash = "c5e7a0e19f88153664a5ae74ab028db5801539ddeffaf9fe7f939231d22de21a"
+hash = "509236c50cc1871767daf3c9ebcaba800f0524dbf282f91831f3ebd3578d0a86"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/tomato_soup.json"
-hash = "86bf0ab383172f0e550ccaa5ecd20fd2bb74d6c78b9b069ec3fad46056fe01dc"
+hash = "be9cc96a385650d2fcfa98463bd0d985faa3c83517e96b8acfed7ebcc77873db"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/candlelight/tropical_fish_supreme.json"
-hash = "0c131f1a96141100142a8928aa776505c6301e1c5bdef6bd4a02807a77bdaca7"
+hash = "b3159deb837c3e22db903a727d00478a60364be9c1fa9048d45264e0c5bfcda1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/bisque.json"
-hash = "9340f904d44d3b7e43a03d59efba07b8435d4f4c9780c6fb35925f7e6e5ac742"
+hash = "03288e865449b30bfe11a1966a80f2bfdf11540e823478888a25c4284c7898e1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/clam_bake.json"
-hash = "ee4966473836d0b4b3c62a166836d0d781a9012c619f2233caaf3d33cc9a0290"
+hash = "bc94795bf35eb40b8aa04111bfdce7770fd215ba0c34bd03c39968e01d0713f4"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/clam_chowder.json"
-hash = "c57782e76b2fb6daf14653bb7349117a83d933ccd65ac4e48194d5a9db0140ab"
+hash = "9ccb2bf26f7833e72abbc56ee6ab3fed64586d36383b29daf2825b7a2e9ae49b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/coconut_milk.json"
-hash = "a6e259a016d899c41a2c924b9ce6a3c794df369ea6b876c1d9c51a6dc2b2f9fd"
+hash = "b81949aa7b2c3bc00e14f369b0193d7331667a3b4ae52f468aca8b2de19254ce"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/coconut_pudding.json"
-hash = "852e50e28603d624978dfabeee6b2f41f87856bb43e267f314246f4a1c58fb85"
+hash = "e61d591fae5135d5f12a3a7a005d92ce094363c3da7bce4e0e026201ca0e12af"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/cooked_clam_meat.json"
-hash = "b845f88fc497a9b2bbe010b98be9bbb927d8dd8ace82378f92ca821351eb5c0e"
+hash = "58730a04e0fdd9799fb7ed24505f39deb037aeb68ea69267d62d34eef8c0cf52"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/cooked_clawster.json"
@@ -3299,15 +3311,15 @@ hash = "4ac10806bdaaa29fc23eda4187e53fb2d9d1cab9001bde095b025082bd8179b3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/cooked_frog_leg.json"
-hash = "ded921fdb74eed97bd5979b2a3d8c71e6a3facdf235974c30a1719ca99e51991"
+hash = "0c414e2d5a1b76949efa43af7faea42e8a02fbe553a79bfb2000557d76ceab0c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/cooked_glow_squid_tentacles.json"
-hash = "66dae8dec3b42f9aa8ca31876cd749bf2ebb62960d5092a46f667c5a3fe50450"
+hash = "25ae5f32fab17e2f2964bc82da94a929b7d3da0aa9fc426e5edd1b46347db586"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/cooked_pufferfish_slice.json"
-hash = "74ff43d259903f4b5b92bd3dab61a6cedf8ab895a470bd04c6724fd69808a217"
+hash = "aca63c81c0e4dc5d5b921ca390004851d7c72597ae3ccf15c26bf131ee0fcd84"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/cooked_shrimp.json"
@@ -3315,31 +3327,31 @@ hash = "370f120d213eb2d2adf6d77584bed64c3d47b58ed74ffcbcddae16ddec06f31b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/cooked_squid_tentacles.json"
-hash = "f1bfedb14a7353d273c089e28c049b5cf2d6d260e41ba462c0db41c0cbb75a51"
+hash = "1db1c94bffbb2da841f20edab194f9560e8c7a1d075305141e2a10b22c0e8128"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/cooked_tropical_fish.json"
-hash = "d27be81827f49dcada78a44901148c9ba0c9b937b1e6823295fa3fd62782bb49"
+hash = "f05fe8ab6926ee56529dab92c649e3473c376c6dd86f03276b8d59c3ed957864"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/cooked_tropical_fish_slice.json"
-hash = "ba6d721993f047080cdd80dce3e4636e1f8cb53a97afcb2aa7c2b92545fdcc76"
+hash = "2f6e6b47efb5be245e25dcf0714f79c0d3e30331a999cf673fa97e50985c361c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/coral_crunch.json"
-hash = "807646350374705ae9e9964b68ab6ddf637c02c1fbecd21edf5d0c152b4a639e"
+hash = "06f4c4e8aab5d77a1e2403a26f95e7670d420ddfa79cf2605fab042bbd633a33"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/crab_cakes.json"
-hash = "e842eb70f6cd0403646ca2eb4e8e503081b99c762af34024ea54b2c5d1dc1d74"
+hash = "ef018aa29bbc4581d5c52ab4bf13a10beeb784a8619b15ab167662ec2494d696"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/fish_sandwich.json"
-hash = "7186775b7e5aa75b6e9a7dacde9c406b0ad24573a92afd7955da2e308935803e"
+hash = "a284351bbd521bf360ed4ffcff28373a093c617b62f866a9ace403d94f978c23"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/fish_stick.json"
-hash = "8aef78425c73874910e9f1a488842491858243f1cb45425a38df742c98e4991e"
+hash = "e246bd8a9bdbfd4f327ee549a69813bd6a480d5061ef3554bbe29a2d7bc0222b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/fried_fish.json"
@@ -3347,7 +3359,7 @@ hash = "893a30972ffed08c611386ba831c6ff63a2c0b30a6f3ad2996ce6ff8b25dd85b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/frog_leg_kebab.json"
-hash = "b6b7662521c9a87b6f77af5a8f214fe0f6b06fd2768446e69a8a5ac58e8319e7"
+hash = "bbb5e44cce82ad1c5672189dfa3acf39ebe876bbbd767d9e7d612283021d4586"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/frog_leg_kebob.json"
@@ -3355,31 +3367,31 @@ hash = "470514d312c91eae1a5ceaee26285235cd29ed23931efa3f0519bd1e7e0a2db2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/jar_of_pickles.json"
-hash = "89024f0b667d3407d1cb2fafef20fe948b162066e35c7d7e9dca2653cb4e9b54"
+hash = "3eafee0cd4aae7651e9f05d7cc900eecdc77724931abecc2815dc9a48ea61660"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/kelp_shake.json"
-hash = "8e4c31928dd58a47a5fd68d3c1ffcc2c0310780e03318e5453ce99969c6048cd"
+hash = "f807198e124f81dca29b145679c4e56b1e58750241ac841a0170965397dab593"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/sea_pickle_juice.json"
-hash = "0a59bb04649976fd783bea0ce4d8943a37a4f2541722f25e165163cf580d1dcc"
+hash = "9ce53df3cf432f5c427103f750cd27aaac1866a711a2918d10a57413e7b05628"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/seafood_gumbo.json"
-hash = "652387d314627cb3d99f35def4e0e2ec52f06c793416fe42898d10ba29b8cbc6"
+hash = "2eb9c970e5a86f26487c4a3096cb03219ee10b38c5bc4a840717d27c8cf53ab6"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/shrimp_fried_rice.json"
-hash = "706bb2f4c086e3ed869e9a4e565f4ca7fd23db7d4474cdacd5b1c20b7f3cb67b"
+hash = "3ea66aa78359b88a1b9732b9de91033d1a4bbd7bed86b9fb5946a85f159b4fc4"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/shrimp_skewer.json"
-hash = "63cbb1b741cabe9154003ec20eb9ebac71fc4bdeba8392fbef097ccd23c635ae"
+hash = "ea0cb174b06e74e4f1664abde21563eff5747767ba454a3ec91c8d6dd8ccd52a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/squid_kebab.json"
-hash = "d9351698b29a58c623e3b39882e97d69f27706006a68aba42c8fc53db970b591"
+hash = "29d4f84a58d5b87ce57a270a7ff678b6eb49bf0d07fa630ba2bcacedf0ed603f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/squid_kebob.json"
@@ -3387,35 +3399,35 @@ hash = "d3996703836a7b533786344d1de6fd14e04eaa9bf24dc0b74c348c34ca33c697"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/stuffed_nautilus_shell.json"
-hash = "83a4b0b3403ac671b0192ad9623d88a1eaa8513ec0d7885a175bfb355f4c920d"
+hash = "63c2b447728ac7fefbfba8ba7a3615fcd7a66091f69675292ffe84a0acaf94d3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/surf_and_turf.json"
-hash = "27133895f5a75c3c9b46635c7c8893d3563f01e1872f5f4eaeedc2c0deca4fe4"
+hash = "9f5fb30020365e7fa2ec3c3fd8efd5457f69d29296d7138425badef8b673a513"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/crabbersdelight/turtle_stew.json"
-hash = "c123da75391e7435922a5d854317cf45a8bf3e0d7da3746a85923d95a95b250f"
+hash = "36198fd36006f810e0d444c5bef6385420948bf97caa591af1b1a6092ad3f3b9"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/create/bar_of_chocolate.json"
-hash = "b4d4c2171c21a2d766b2050d85f9a3b4daf71fc85e70cca0f0eb0522f1b55ddd"
+hash = "7a9a639b6fc7bd1217db7b02ad2377ed3939e35d1544f39e01a7edda376d251b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/create/builders_tea.json"
-hash = "11859e0649bc5ba7f82441ed245bd386dc8c57e0146929f18be99192433a514d"
+hash = "ab59771eade4e2a4c45bba88a3a62834ed95228c5fd90917519bef9b07f8a40d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/create/chocolate_glazed_berries.json"
-hash = "3a589dd40d0ea0863c2ca7afcdd8743cca8697b51d7152a39a4d50a8f81c987b"
+hash = "2af197aae2ec5f3efb7e23d796e709145232393ce21b716eb5af642152e8fa0f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/create/honeyed_apple.json"
-hash = "37d2c2bc8a279132110747c53f483e7d03a36d9554e4abe724592ee2ddfef463"
+hash = "fcef7bd7a459cccf7ba654d3f9bdcbead74261acac5f7635ef5f90bdf1201ae9"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/create/sweet_roll.json"
-hash = "4f7517f3e9cfa8759fe3d16aeeae3be955bd333a58ac35c6127b8849f7382b01"
+hash = "16314c4903227bdd1fa8944a45330563024b29317997431dac1c7187f1f2e820"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/create_central_kitchen/pumpkin_pie_slice.json"
@@ -3423,355 +3435,355 @@ hash = "04006bae23b6c6e64699c1183dc339c1f8760373cbdec32a11d1ddd0eacd97eb"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/createaddition/chocolate_cake.json"
-hash = "e382c5f0439c900c526276a174e035975bd050b19aad7967eb4502764ce0485c"
+hash = "b5444554ac5185d533db8d2375f6daa49879b570b6e90b795db80495661c9a7a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/createaddition/honey_cake.json"
-hash = "f27febed6b8897f49f5c74ab3fe1ea6d19dc2af72e2552f0cf08f9812df3f6d4"
+hash = "b081f95eeae6a67a2414567555052ae79eecf49dac1bd58d4dbd9c69719ec71f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/almond_brittle.json"
-hash = "8cebb7d4c17cd755a0efc5ef4c40cf8a5784e45a9c6abd1e0df8efd991a2e63c"
+hash = "d39fae7cdd2e7195fe3aa52bd66ea01c5ad507cdf63ec1574dd674ef77faecc0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/anchovy_pizza.json"
-hash = "63099b94a08df576003fad5ff95b69c8aadc2dfc70997349556c5e78e03227c0"
+hash = "9356a43a232489fec92336b121c6823f6658c6529b700de37fa658ce8c7103e4"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/apple_pie.json"
-hash = "30b6278034b4f82ebfeaddeed6e2d92605b58e7813be7e6373044985a66d02fa"
+hash = "9292f0b5a2886d6a27d968a045f5898dbcffc85cf2a9d0a78b777c49aa591daa"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/artichoke_dip.json"
-hash = "117b3709f6734774783b7338c3df6657282cfcb1f379bfc05aca276f6c5423be"
+hash = "6ddc8a49a78130eea84ed571405fa7fdc68401bf50a5d3e0cb8e5e9c55b1da4d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/baked_beans.json"
-hash = "fab0f80b1084761d30ca9607f0896f7530e44060fa85ca32817113fe668b386a"
+hash = "6451ecdecb195570ae99a18e13ecb3aa69679d15bf0317341da40835b3a2f693"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/baked_crepes.json"
-hash = "feea51a8fa1a86cc6cc7ad4b4956b7fbba599c41c0970f6ed4b120333a752f90"
+hash = "c30a8a40855de7970f12ba9f1950b328aef60d218345fe5b3bb051fe20455855"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/baked_sweet_potato.json"
-hash = "1142e386d3549eca5db9b48b5a827411f3182be450918727328a371f175d3190"
+hash = "9f2ffc31f8eede93c126a6c33d0fc6439221d41a37382f869eec85acb313bb35"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/baked_yam.json"
-hash = "46cc4a301933d80ec162c836d788efbec2f3ef64c70a2692a2f875cf45e5e603"
+hash = "ee995a029cddc0db274393bc9783a696460678be442ca8024b8ef4862b4c410e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/banana_cream_pie.json"
-hash = "94d9ddb8729aacedfeeb22c908ebe72d80bf5455931e924097d18a54b82f571c"
+hash = "9254fca24eef773230643df272220d23c9f04c825f2fa59545b254cd8aaec371"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/banana_nut_bread.json"
-hash = "048724260dc438bc188f15246580994d50f6b89bd58ba84d4c236a696a25d570"
+hash = "69e456c6407e709939023d854d0fbc8e89199405971e7e43d5d751b5c40865f9"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/banana_smoothie.json"
-hash = "2f44dcd667de68c20ea3fb546ffbc1b4e73574ac4ddfac997b955f025e77b713"
+hash = "5f0406361fdbcec391ce73cd3d11d5295facc235cce9126a5b995ac45cc3a6ee"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/beef_jerky.json"
-hash = "243ee033f88bd8eabd996901b757353218514a68e858e8458936e0c6ea032f9b"
+hash = "7fad90d1bf6219adfbe89d9427bb4025d3432948144d8902c8a880323862792c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/beef_wellington.json"
-hash = "5fc998eedf2bedf5e0c9a2aed5608d7d818347ce9326a14f6da2527c9ea4ab2e"
+hash = "b88bada0081e4b76e4a798f83ed1ca141d4b3dcd56088aab9620f85c8b85619f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/beer.json"
-hash = "206c108fb2d15bfe39fbb4dacc13b74f5096128b05946a19882f55b136004094"
+hash = "c0a79b9064bdba5597db9d99dcf2f5c407ae5ded89bbd35a6831751b940307e9"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/beetroot_salad.json"
-hash = "48bea80bd7558565895c68745cf1eb469036c62aa60be76197742840f8f956ef"
+hash = "e9ca51bc7f04a7004a1774759c643f6b0f3345bb227fd35ebfc43710bd46a617"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/blt.json"
-hash = "164c59ad08fafd24bf40ae01b084a505ae12b8847bb0311496c16f588c47600b"
+hash = "40425e2fe64447dad534c69d2a87090c6ef9d70a662fbdd7cd4d51985d52c6cc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/borscht.json"
-hash = "401033011ec3b41a43b40c52142bd78551653696cb7cbfa5f341e3716c2b84bf"
+hash = "527a2dc9b327d8834932a99bb7216247549f6f924e47fee9f295cfd1da9e959b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/brownies.json"
-hash = "1b7506c70a3d5ff46704ecac55bf5760a93f7d40efce467bca125d8cbb82d310"
+hash = "0ee8d9664f8f2aa95084dd04a52ddcd5a62644736d31b15f9a5bfc65c426c544"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/buttered_toast.json"
-hash = "05fd53187dbe1878ff61aa9f79ce5aeddc3c89ed0fe5670348f2d453c82fb59e"
+hash = "602b54d99ceca01bc501546547b5476e502538da6dd87be4a869269de3a46de3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/cabbage_roll.json"
-hash = "08b0469e8b1e70f07ce2dfe6551ca30879d435d101a810e35e313bccc330404e"
+hash = "1c14fae5c5f2ec3c9a4fb64ce1c7045835e299c954b4dad2d57b46656ab2e6f5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/caesar_salad.json"
-hash = "2dc7b11914b8bc428cdf79ec396e7128988fc48a0deca4e5d02b6d4409704949"
+hash = "ebaac239d4b49ec21405ee328a3bc6cbdc3f19ad481dae142959fd5b651240b2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/candied_kumquats.json"
-hash = "97f32e17b80721785326c078a0ac94d2e6cd90fda1ba55c9e1966a233ae146f6"
+hash = "3963360d43ce0d3fb8e072e13bd76027ca59c70e50dfb3b68a4956e69d328310"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/candied_nuts.json"
-hash = "6836c82223c2ccfc34ad853eb596c1e57caf4323f5bf511380356aa55f38e8fe"
+hash = "af62e0348233dff452a2f39e5b6a774d4aeb51aa4b4f5e9c0f0d2e2cd57c982b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/candy_corn.json"
-hash = "3c7fb01bc9ffd06d300222c76e1fad84f64c7dd653a2dbce026bad1955a04a11"
+hash = "e6b877d2246cfcf7740122b12894e6c775afdd2d1800bf3f430532c1002baa6d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/cashew_chicken.json"
-hash = "4e1536470060910341b7aa0eb9dc3ec7a1f9c373ca0057cea72bfaf84d52336b"
+hash = "a4b5b16e43f362dd1832816a2cafe104150817dd7e9fc5ed9e6bd2b0392fa5cb"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/cheese.json"
-hash = "4b2decea76a5ff60cc0a69cb3df044c473dad927ebd0b225f52fbf4d52fc4fe7"
+hash = "ca3bafe540ee6dc929c60f7b1b483f048d4e50b8b2e64adf90595f9375a0a93d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/cheese_pizza.json"
-hash = "da44f7314a93f10381e5bed8e87bdbbbfd68e1b083456490b15e5f952267021a"
+hash = "83aecfa5488c187182b36009988c42185e4584bff8e23c8126b2589ac259ad44"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/cheeseburger.json"
-hash = "91a401f8823c681cf8c21dabde95e19f7bce1953a0016bb178630b31eabc5721"
+hash = "77ef579f908bafb502c458234adeaa51bd04e707cb9d383b23c9d446ca6da0d7"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/cherry_pie.json"
-hash = "f81bab09eff0fe0fd7bf16a278e4a18625166fc37963ff1b9b02704acb018526"
+hash = "f92221a9a34a5255b80d432351b7157e89f7b480738255f5faa4a40d7bd1c4be"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/chicken_and_dumplings.json"
-hash = "19f144ef59f07be07d110734b507df978fa393de089cbf813e60716873af50f0"
+hash = "6cfefb81d9a333167635b4fa7e0bda19965ec0a4cf2ab1134cf3baf2faa08e39"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/chicken_and_noodles.json"
-hash = "33c80b3e64d174bff8498b09155d0a7e8448a2faf741835ab678cdeee23e5fe7"
+hash = "4fe213586aff31bf23eda9b3209b6ae67841e780e7575cc50e5c2fc742b91226"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/chicken_and_rice.json"
-hash = "ced51f3d5ecb96956325195c7af84a48e949510836a43359db09a63c5ad31fa5"
+hash = "0b9619d09befcd28869181996a564b312728ae62da32888d3fd0a10c32a550d7"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/chocolate.json"
-hash = "9064b516f79cf77eccd583381d5b66105af6fdba4afbd3b5d87e6f918478c457"
+hash = "130e4850b5f8cf67f48631bc5574f69d00a429659320786636225249d7fa23b4"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/chocolate_milkshake.json"
-hash = "07743114bf6c55bab7d60e4445df015a08300d5014d0dcb76c99b7d7b2cedd0d"
+hash = "2f9829ab3cb4aa96d6fbfff3e2f758147b338954b734e7b8d33d40cef561aa23"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/cinnamon_roll.json"
-hash = "8bef11ae4a53ee1b74ca542acf8c65ae860fcf2a8da8f561038421d4202a62ab"
+hash = "21046ad6a8271792ddca437ae50d89317f76122694a43364ee579f19bdf77367"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/coffee.json"
-hash = "6a4e544775dd4af35f42cea0f358c89117f31c89c4d88ce41bc887eb7de6b1ab"
+hash = "234d9820069b6f60bfbcc38fe6b2d37921a5c7b6fdaade019b733b23d25451f6"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/cooked_anchovy.json"
-hash = "dd0343829ef07ff03d09222d50154daabb20aa24b1d98b28dafef3bf0b5d733a"
+hash = "6cb2c4986952dc412ae0fcabe4de9abfbfb974217bb8e6c4ec5a29ad74f4b308"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/cooked_bacon.json"
-hash = "db644d3b67dd484d0afae7889df23ab53e6cdc5f595011cc4cb33dd7df1ec3a1"
+hash = "07e60613c5e1a49c75602ef9c2f43e5cae6a71df13531acb2ee684e5f9e1cbe2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/cooked_calamari.json"
-hash = "79a398aa9c9bb4bf63793f86721584f6255343b97f30d26ff06e2a9b67b38bc4"
+hash = "a0eb1aaea1ee5018c72d3a0cae822e38999fb8a6cf3b5773f300e893cb0df87f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/cooked_ravager_meat.json"
-hash = "2978c804126aa58acf0921965e3d501b5fab61c2990555b397715e2b045ab753"
+hash = "3cd4746700948e23261ecd26643ccab4c264236ea62dbf5ff1547f6a6629e433"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/cooked_shrimp.json"
-hash = "77ca3c85e83659be3b4893e5f0e00758b3e7d1d80413dadf18a51116879aafc9"
+hash = "0b3afb5ed169df337345e3b648098dc0346d95af9324d3abd41b67fd8b69c6a4"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/cooked_tuna.json"
-hash = "4fad2282e64e2ff6df4877040c6c5a64cc064b54950db3cc6f1340d1c54fd98a"
+hash = "c7720dcf464058bc1a08360683fbad991cc35e41f1972064dcfa769715750ba5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/corn_bread.json"
-hash = "bc99f0b3e8f05a084cbc5a5ff3e1a4fce07cf725f3484c4b223d6e970658d9e5"
+hash = "e683f1b4dd044a62d4d569dabf855efb1f11cdd1dacec9e0bb160ca4300693b8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/cornish_pasty.json"
-hash = "d606d07bfff089007f248998b3c55b41492e3661be2df0b21d4820528bafd79e"
+hash = "2b2f2b415f0028e8a77b6bf4d2f7cb7c62de81271bdc5942f17cfae7f2c30f96"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/crab_legs.json"
-hash = "4a8358d90acdf0cddbb558e5e05fb262a7d175eaa9af9ca7ad55fecf1f0fcd75"
+hash = "da3968ca4def708863ce8dd4923c910adfa3d2647dc53d907771ab4731e37b39"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/croque_madame.json"
-hash = "22c905af1d718e2787c25fc153b2a78ea4cf3e621c5634a4e4fa5c1bbab2678d"
+hash = "4c8dd2a90b4009a33d372e70743d1ca89df49fea911fa2fdce722efd30577483"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/croque_monsieur.json"
-hash = "6c4cf368d75cdcabf24a3033843fc510c209128f31370e2897e761b41a2624e0"
+hash = "d16d2cd695bdc82cb871f7f19ce9223e01f7cb52256d907ec66eacfa2ddcae00"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/cucumber_salad.json"
-hash = "e95ae969e46d45a02d7f972cb85fde0372a100f6d64447d54fac5f1b4f41df8b"
+hash = "e73b42808e22035aed584bc14d3ddfad40ae84e30c38086ec8ab6dcf03f82c02"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/dauphine_potatoes.json"
-hash = "94d0189c5a366b03a1ad33b3622f2a7019183cb1243fd253c1b8dba1298de5b4"
+hash = "66a6f5c76c6eee62df1a0161f6bdcaf4befc943797e72059ed5021c2b397e397"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/deep_fried_shrimp.json"
-hash = "8bb91e18b245e5011636115f9454999cb8a7a7ba955aa68279f484d231617973"
+hash = "23f2ed802515cb9a610c1ceb8e57a9544d4a4fda9c7c574a4daa581fa4dce1e1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/doughnut.json"
-hash = "e935c5b911a54a57d63d07fb3aca2eb1e2df7c0dd7de19f53d3d9af7ead02ded"
+hash = "8fcb6d382509e0de4ba3dc460421ace00ec62622cd02494c8a10564ca9dd44e6"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/egg_roll.json"
-hash = "468b08cdb8200ba99a55afa2b8a0ef4dff034062f25cc10041abaa6f9410985b"
+hash = "312c4cbf51050f7b4bca0b8f2d90331f5811480e74307f2b5e7c02c009dcaadb"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/eton_mess.json"
-hash = "91f47d23c029211da24522e5ee53dcc8a41b847984931bece738c411cd489c0a"
+hash = "b69eeb1fa588752f0596033a77fd5bac48b35c4740e94b7c182150b709b4c492"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/figgy_pudding.json"
-hash = "17eedfed23d38f22004dd6667ae1f460294e46165835179907bccb4a727d06c1"
+hash = "cfca674b5a9705c945589a7483a484749e6b09f590f809389c069b91ca324139"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/fish_and_chips.json"
-hash = "ad862e1a604e26547612c4f0e2ff567e8ec14167f860353b8c57b5d18c284426"
+hash = "03e111edde61318571d0880306e5fca84601bf91e290eae7bde45491834f18e0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/french_fries.json"
-hash = "f14c10dcb417c516b1f5a6c4ca60f95026a1f06157adc953e1c44cdf47827dde"
+hash = "6494f8c437a7afcc0d242ac417257053ea798f0822da54837b921c82ede604f1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/fried_calamari.json"
-hash = "50c6bb62f44303fc86b3f9dc5c932b1c028758540e388233f257d3bb9bb85d81"
+hash = "b0d72c5a3c0a391a8c2c688d464eac8d7093d3aa762e8f26b06f3636372f2a62"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/fried_chicken.json"
-hash = "8c96522367f17472109f62e98cc693f29d7c8f66578405f91f46d632a264820b"
+hash = "a1c95846c975ae9ca6d67a283d4537749fa4d0f45dc64a9ad1c38494dc5f75ac"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/fruit_salad.json"
-hash = "6440edebf771c67a26eb5335e9ec01cbf1523f8bdfd20b9bd28ecad7f5c2ae8b"
+hash = "711f477ccbac9152c93a08c044d27ca5c9f4b2e6a2c6e9c0ceb0d588228260de"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/fruit_smoothie.json"
-hash = "35e7f423c89a3635927f0ec081abb890666c118664298e5ea43c414e503450c2"
+hash = "e80b0e775086089f0c7a0fdd2cb108df0516b6922bb449c84a449b5e2f949fdc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/goulash.json"
-hash = "10e152248d3f02fb2b4c1f29fb026aa25c6381d6900c2f57aa50fff8eeb3e6f6"
+hash = "926037f6608a98a20578d549e55e747308c39d6265e9a9b61e8dc16c0134a771"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/grilled_cheese.json"
-hash = "8b2a8cbca0475d644a70246a5d301270aeb2368ed3b7077acc3b50a43b149c63"
+hash = "a9c44c4e325c07e041088a96fd2394a126afc7fba55536e8bc213dabd7eb9d0a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/grilled_oysters.json"
-hash = "aa514e9c0af2adace099b282ac18a5f2f8825805bc5afd1aa21963a10067fda9"
+hash = "1891f80e0b6450e6175e7a41183a76da47e4ce58466c1fca8ca44b6f4cdd5511"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/ground_pork.json"
-hash = "371623bf1218caac9c7c54c3a128aaaa0715d62cacc9a6071ce1f06358d99886"
+hash = "2c8d7ccc32db6ad45a9b1d6bc74eaf82c3fe00bbde183adca4715575f62a7888"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/ham_sandwich.json"
-hash = "85e739cb43a976cd3aa287421593d6342eca17f8e86e8aaf605e5c69d4c1e127"
+hash = "5f57eed6b6521e302ba0e9277f98e96cacfe8bd18d280cf89d4155af961b1c27"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/hamburger.json"
-hash = "5501e35cc01900ee5fc575e2540fc8385155a4660889a4aecaaabf8f423af512"
+hash = "2d98d5b12c27c44d7f87a3f86d6d7e1a73e510110ea1af04ce195e7430a53e12"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/hashed_brown.json"
-hash = "1b9ef55d39397781560ff8e2da0dbb0773b04f9571529fd4f420124c8a1bde0d"
+hash = "ba0711b564e08a2862a948d0a12812997ad47a2597878b6283018c184af88ddc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/kale_chips.json"
-hash = "fe9433e8b4de7f75e27db62d74e02098efb2cd872c6e9ae980d6ce1be83f80de"
+hash = "0b0ffb29276bc35be6384dfe6f50693653e97407303d2f5e3050d79c27ea93ae"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/kale_smoothie.json"
-hash = "4062a698ea1262e99f1de822e14362cd0f229b1ab7aab04017ac0a1f445cd321"
+hash = "61fc15c8ced91c4fe5ffd81057cc4929423559be4cf7640edd20d0acca1a71b1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/leafy_salad.json"
-hash = "497cc93747e187c00d5eae34aaef36c85168e16f11d3fa50774f75bd536a9f22"
+hash = "4d30c46af18b673319d430ce295c77baa186cbde4a1a6cd85d65019f10c97a0f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/leek_soup.json"
-hash = "8248aa92edbf4722708e9b65c0b111865220b199aad39f91a6b3d434c93cd175"
+hash = "490fe75bcc7847d6597ef639e104851ee614d2269fd864a76ad3bab496e8760b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/lemon_chicken.json"
-hash = "d328a86f2d8e7bad156b1c1507247566e4b94e3e8e8325f185c61d47649ae516"
+hash = "a5c7d894a7d7587b9eb72e295c2decb4ae7de38adfd08a823dcf47b3c56f4710"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/lemonade.json"
-hash = "2cc492a83081f3d3225420b80e32ec18b79ea00ebe28a693f8020a683e280bb3"
+hash = "79aff4061c21601db6a23cc21c04aa9dcd8e7fc5b9d2990bd8261d3ec81e50eb"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/limeade.json"
-hash = "315118d3f95c742dd29dbfdff232b14a6f3846c3a86932450111dea0116e1639"
+hash = "9fac50b024edbe2880913267b3bab07fcd05e50acf089e4ee86e8f557e7640f1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/macaron.json"
-hash = "e0a2a481a9eccb330cd8e04a940fcf89e2ba693f965bcdf8e1acdb0bd74b607a"
+hash = "cd5817d18c4bff705356d3256c74c1fb0ef094b57dc319c76d86f66a4faf7bb0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/mango_ice_cream.json"
-hash = "d7a23a03bbb2831159c98be53b71b0c1ca26b41d056896044319a461b6aa2c08"
+hash = "aebea70a4cee52baa95623e0544fb5165fe2d566f7ff58a6ec0ab84e44cdcb48"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/mashed_potatoes.json"
-hash = "f61b8fd9c16afb299330771715d5f3e4b5e23ff372e47274e2d7d3792cbecd25"
+hash = "c9320f89fcdd161fef7986a448a7aed234bcc99a36bd54b0d9b0f4953f71a5c8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/mead.json"
-hash = "983b49ad474faa1cce6e44cfcaf75aecb3b9ac6ce8124a252c341ba7be13a80f"
+hash = "15334cbaa28871ed9f4b8e68411770e6eb32e5b67f454c9286a5117574475e26"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/meringue.json"
-hash = "cfedcf9462ba6ab772ead4e2c507cdffd7fd92d2c86c742e6594301ee24eb7b3"
+hash = "1652ea915e8aa083f8d1ee4478faafd547c553b8a78ab095abec08f21c7ddcc0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/nougat.json"
-hash = "fd3278fb41608fad58fe4b406882264c7516a500b5c1a986b449390a4b2388c5"
+hash = "0f340cc17cf946a74154a76d821b85cf614c649188863e969e4bd33d06b6caa8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/nutty_cookie.json"
-hash = "181fdc333491ba75c1f242d55a47a861608f1c4897a3f6200ef66b0ce224545a"
+hash = "f2f26aa65cbfe20fb62ca8a1ba3c9b14349527c5e26f31405ee0390518f46093"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/oatmeal.json"
-hash = "cebcb2e8ecec163d0930c812283663ce106eed11fb56eecbec5d4cb446ffe556"
+hash = "e6a00ca6041ff74e30825a4ffeb30f3b02c482665f20a87dd990b360dd1158f2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/onion_rings.json"
-hash = "9c7b4e16b4562f55099c0f26aa0dc631062900c9cb91054ce33f6f8f2a88d468"
+hash = "9943ed256c9625668149dee6c2dfced38ba3b5e06595872ad6d50458e95e5a6b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/peanut_butter_and_jam.json"
-hash = "d866ee96a34e5b8c1cdf152b7ab6ab10cf1ecd1865a1c5128dd28f5926a9d4d9"
+hash = "f54c72636f46089b5c56330ed238b126adeba15379a6a0966f5b8286f087b9b3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/pecan_ice_cream.json"
-hash = "b0bce9b84e343f496914eeffaf4ce7de3417bff7fc737bd50151d21fc9254015"
+hash = "32c51ba32d2c4e6db5ccae7f6a0c3942b9a3aafa169d5089cc401f1dfe32477d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/pecan_pie.json"
-hash = "1e37ea00dc02c273eca918e7c3e52b0851ea4877ad44c7cdf599f90112fc3652"
+hash = "03ee077456a19bdc2c28cd6e657ba89f1ce1e35827d6a39a330207de76c6927d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/pepperoni.json"
@@ -3779,71 +3791,71 @@ hash = "5c47749e16deaa0f3854171f160ceb77cfdc362d64a46439dec68931eaea7647"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/pineapple_pepperoni_pizza.json"
-hash = "a2c514002bd0c8e75b60237dacf96f1c449302da529f3860b7e91be77befd2bd"
+hash = "4f85a0c21fc8203b621aafd410451d52a383a493b888e8ea1b47346c684c0abe"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/pizza.json"
-hash = "bcb2864f05cd8fb3ca24bdc9bcc76b07e4576fb9cbbd0e6b43b774e76bc921ce"
+hash = "fcc7e4cd6a67f46e8a2a6864d9090ab49e815e3288d0d147936220c250ae6621"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/popcorn.json"
-hash = "9cfcac5a144996fea6c03ef3760b1e22a399d7a4a07759a7384a5a11ed330966"
+hash = "f1a005f905e2323e1cac9e5ed0ea6ca3be75780bb6fd4f5b2e45a450883e6bb0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/pork_and_beans.json"
-hash = "aa012f4debe4a802b53d78cfbc3691fa226c088a249d0ee1b04f9fc6b8ebe27b"
+hash = "e2def41d2b315294b06f36dcd79e8439b33ea97be0144ebb397bcda78442bcc3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/pork_jerky.json"
-hash = "cd40a8c6b408b606b1fcb0a508995d2a588d182bf64ecc87d84b89df3587e493"
+hash = "20fb8a1c4d240cdd013291f30ec894530707092427c3a482727560819b248046"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/potato_chips.json"
-hash = "06d613f6fd41e620450a47066f8ea10ceeba513bff6cc6b31190c9933b6fea77"
+hash = "eb480386d14c1d48aa2697120976abbb0b76ee795b9bc4264037760d83c0d28c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/protein_bar.json"
-hash = "1c6e67c56c3187c087cfcb6033fb638162888fa119840bb45c3bf6219bb8e264"
+hash = "b5d1230b0a5bf1db1393838425a33e6b895833fc78d2d1eea53a6315fae0a403"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/pumpkin_bars.json"
-hash = "1aeb58b9184198350c42dab50fb41f48b6918aef1d8c452355fc883e66083c5d"
+hash = "c641c52da1f66c3f6c59d622cc1ceea65acf7233b12205ba5f20da8a071534f2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/pumpkin_soup.json"
-hash = "bed7884e78905c4a7902a50b79908dcf3361b226a0ff9733daebb5335605ddf5"
+hash = "7988be453a4206998900cedb2d2bb4d443952aad83b84382682a73e678b38ff4"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/pumpkin_spice_latte.json"
-hash = "9040121888357565223552a880e9cf7644df4b5de460a78533928c7a826c8386"
+hash = "882eca1e45bfeba964abc6a0de4dd0236ff026e51f3262b667ad8fe81ad66a19"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/quiche.json"
-hash = "47ac26e996ed1a98be28c067feaaba7619f788cc80da96be7b744c3af1d6d753"
+hash = "b496fc92b75d72bf59298bb9d831e0eb6b88cc476d4fdf9e3729b2efab184f39"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/raisin_oatmeal_cookie.json"
-hash = "ab0c4b6b49f92e6c9812120a36bbea48413089f064c4b881962bdc0e7696caab"
+hash = "7a64a4b3ac8dfaad05f9464d1fb7272ad1cb3354d78b9560e96cb260c9935494"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/raisins.json"
-hash = "33f6c37e82c70731276ed8e108b4387759368734af1676c8a758a1c460056821"
+hash = "bf56a4ce69dd5db39eea75b8d794d6d9ddfe501d5a91258a1b9c1ff3e373c81c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/rhubarb_pie.json"
-hash = "72ca7813a1872b4b3ffaf80baaaa69648e0b9a203905acc613f59fb31f176a83"
+hash = "52b3b313a0dd402051d3cd88f08bc52335f5cf9be3ca30582275f2460c1101ba"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/roasted_nuts.json"
-hash = "378850b169bf390f1ee05ad7e3d0ba96f99311b71b4cb13bc12bf5a06dc6ec2d"
+hash = "d2050bc5f4b607b50c0681cbf7a088def36457ec670938aa7df877d3a78f2278"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/roasted_pumpkin_seeds.json"
-hash = "431f81e4a6fe7832184b342b44fe73dafabe6dc1462240f325cabccb02c5cc22"
+hash = "48c1c7d90482af841c54d52301c9d1a77af4bf445832da863a53a309c948e419"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/roasted_sunflower_seeds.json"
-hash = "a82af5859059667a930b87731fda3882f56b41720304d328c071b5fc15ae309c"
+hash = "d0526c1ab7e005ac9b8c811431f8ff92dfc76f583f495dd9f7edb8b55c310b75"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/rum.json"
@@ -3851,87 +3863,87 @@ hash = "3956c7b94118eb3af2257e012ce97a137b2a9ee48a95030b8cd2d551f6d8b69b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/rum_raisin_ice_cream.json"
-hash = "8b52f0c64b01936ea172115523e69e749c38f6496ad371ba931c07fe47f1a6a7"
+hash = "bbbb41fc03cef53eb7e04d9b6428833561896c57373ed11b428311cc481c8f15"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/salsa.json"
-hash = "e46e7be56e8a0aa5a977896806126cd1d6b6138ddcc3b604b394f85e89b79fb7"
+hash = "33466972984b5d80a027ff8ff6e70548b0f033602a5f738da7c9f405e067553b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/saucy_chips.json"
-hash = "813a10e3fb8bbf236eb9761361cad26b541548dcefc0c09d0f2bedef7f06d408"
+hash = "2f6b4cd202c7836c02f18c40b01a9de5c81f6a7538b1cc79cdc31ff4867c2058"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/sausage.json"
-hash = "9cca8649823bb0c2c607cc499627d668459301d538b88b1709d5716e10b3c7d8"
+hash = "b8761067c111e5b1a01a56067366decc505f677dfd54696e98b0454da06b4412"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/scones.json"
-hash = "128bdedc33a661e858e57f5a3f476012fdfcf4a7a1f238f22603e5def4bb6641"
+hash = "3d4855edb87da26fefc5d65011bae534ef362462c7965ca659e898c391ae10f8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/scrambled_eggs.json"
-hash = "c227230134dedb6f338a6a2013f97de114d78774fcac673399b9f9e718343412"
+hash = "4cb2aaf3a6cc3960ba8675c79fc45b3937005414577d811914e53fd2d0c610ac"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/shepherds_pie.json"
-hash = "c04bb8015a1494f227ff5c475344288e9ccefe8bfbfe3a0d03505de9c808a4f5"
+hash = "1cac8dec324ba2d7a039c491b3d0be47b9e9e77df260ea09771b595fd8afccc7"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/snicker_doodle.json"
-hash = "9954bb9cc540e9f774040ed83fb543926a732c8f90466da97638fa922fbf7cf1"
+hash = "26847d2e103e06a63aa9319ac44769de57d5ea6b9bca0856e3057b063a3cb18a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/soy_milk.json"
-hash = "9d27f9f5a39704244972bbf8f11996aa151e18a534af5ae6972826a8f2b78572"
+hash = "ad211aeada7890908806f20e306ede89433b41d801df61e6b71a679e91204562"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/spaghetti_squash.json"
-hash = "e045db1b890d60ed2147adc98232a4fae1e51291208962330064c1139cf7c992"
+hash = "01cd09c94c03cfed5be734347673398a157961705f5edd8c7bd6d7441742655c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/steamed_clams.json"
-hash = "8f453d34592ede8d6099795d843724fe9880b812d72d5b091ff2f382f5f92ae5"
+hash = "5917b74c7ec69ec1bf96bae4adef4ab30183fbe20fe31af03464c05827ab305a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/steamed_crab.json"
-hash = "a61a755cca23097324dcdb8ce28cd986835647e9a54761120d2f89753f4fbb4d"
+hash = "d121bb4deee334926a21d4c7934d7c574ee5ea40f251d3a7ec418908b2282596"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/steamed_rice.json"
-hash = "ae57cce816b3fb93ee5bb9502b0b1985bb0a92544ac646664382bb0cc5268110"
+hash = "203f9acaa551705027b96bd05721485c97986eea27be15a2ac85f89cb4774d21"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/sticky_toffee_pudding.json"
-hash = "746224bb16a2dc1381091f7a471b333cb444300ccaf4b85a52b4c6b4d863c76a"
+hash = "ad6541512ae399ee6f2b4156e1814afbf2a69467cd3b114384de4c9c7e357e48"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/sunny_side_eggs.json"
-hash = "770c4c9573ca95d595da18e8c7f58b1a9dd1edec9be8ce1d07b6d76150e7a336"
+hash = "8801f0af872eb7d776dbbca034fc1b0e8143a12f21522d62e1fe2c0d8f31eb60"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/supreme_pizza.json"
-hash = "cad7ea0ae87c04e521477ce633f8229a749d4bf7a52fe3fff35c320174a4282c"
+hash = "c5b67bd656e728947670289efefd45bb70882ad0355c260d239d6fb506204e8a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/sushi.json"
-hash = "c078b1386666f22481720164259ab08aef88600960054005b8ca7859e1acc8fa"
+hash = "4b04626cf7e478884a9025b7dfc220ce64752cce0a100bf8dd6e6e9bb7de1845"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/sweet_crepes.json"
-hash = "06a40633fb49ad0ff54645249e3e7e07ebae3e9228ba4e57e6ecd7afd8c5f5a2"
+hash = "0d0e43544d061c992d1efd4dfcd91a4b097490f2f3d0ac59a93f43c5ea8ceb25"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/sweet_potato_fries.json"
-hash = "4f57f7da9890d1b611146e853d0b5a1ed33216d34c30ea9eef7c3770b0aecc1b"
+hash = "bb7277e9aab7ea032dcea7e21722ba6a70a995d7256442caa0c51c199fb70387"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/taco.json"
-hash = "a8a645a243aa70373130f689b97ebd2c8eb130a2d3780a17f11a279beb05537d"
+hash = "33a7521635359f67649c1b2376bfd4c7e6c4f9185f3432b1c60a536291145be8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/tea.json"
-hash = "1ee30dfb6d0d47a8ad02351583962e3e554ab753fc0c1a631c3a7705ad96bcf7"
+hash = "1bba8629cb4f5f2c9d1fcb13de90a76405d52e04829a656eae2703c10f790edc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/the_big_breakfast.json"
@@ -3943,35 +3955,35 @@ hash = "c59c4a6c21c50d32ca30cfdb6a5d89c7ed9262e4ff3a9a1926696ab4ee5e07ad"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/toast_with_jam.json"
-hash = "a386dc3850bd63a246e69edbb1a7f3305eb5b0bbc12ba42b0e4fd38efcbc6257"
+hash = "45818eeb5fc6155f331ef727c144d601aec35499c4dfc3f9a1977d75ba095c85"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/tofu.json"
-hash = "ec4e3a01412eb1d1b8692208ed927fc3122a45628585ecefd6d604fcf4102fc6"
+hash = "6d3d4fae251c69b83bfee120938786e59abde87b4dd7eda1e2c245b46f78783f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/tofu_and_dumplings.json"
-hash = "e452f97de2916a6fb65c2faf61a7fbf7970181f34a9ff8ab4eda5608c681fe90"
+hash = "4c5f6063ec9709686fc134123e5064842c70f401052cc89c86a96d9f0c577f44"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/tofuburger.json"
-hash = "c3c6bc0ad3ee66cb3188413894d03c382ffb549b8bd7c5ef35e281d6c983d063"
+hash = "e56bbb374a5f1cfdfcbe5a681430950d42f64d6ea0093b56bf0aa5b2c8f9d75e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/tortilla.json"
-hash = "b91d0b090385bf195ef5ba15156ea8dab5be30327c60f948548ee9bdd30babf4"
+hash = "a01c490e1d70c444682f4a49e79e8409c668e3c943c1654576f2cdf09c66b1f0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/trail_mix.json"
-hash = "044f2899a0c3f4ac7c22042d32e41940edc39c336cac8bc246b32a026d16ac84"
+hash = "a9444759fd4863c1800562028a333d1037283e5aa4d9c4edd665312f0b375e93"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/treacle_tart.json"
-hash = "e74bb3fc9e4c5916f27819004bd308eb322308eae5b0239798e45ae63056406f"
+hash = "ce95f143606006b341a71ba742ea997df7ed7ada0d7c1bd5981b90583d8cd25d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/trifle.json"
-hash = "dff6d613f08373139358589169b8e0cddb066b5e7696c523d737fbb0db6854f2"
+hash = "181a43423842539bbbf0f8968d2deacc5aae7c3b61cf6c83acc511753c2413ae"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/tuna_roll.json"
@@ -3979,203 +3991,203 @@ hash = "5fc7897e43dc79c335b777db590d201645da0db4aa618e1d1bdad6fe5fe62702"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/vanilla_ice_cream.json"
-hash = "85a4fbbbad16868b7814c3091573798a8aa054df87bc726cb244b4385843226f"
+hash = "9159e43adbf6dd614861d344bccae8441df0811300e593138b8f7aa61798ffd2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/veggie_salad.json"
-hash = "45a97959ca61732bd5865de9e19f764d4c1c1bcd1adf06dc1a9790d799a88626"
+hash = "166081d69229798f012509920ce49c5f6b1e1d9dadb7d931d55e7d7be3235bdb"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/wine.json"
-hash = "f4227d19949dff73dd4f52c6be91b857beb064680fad03240ff68638f1748e6a"
+hash = "69469a9ac0edf574e4e3b70193c5f00c8226188a438f5c43b515303540aecc13"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/croptopia/yoghurt.json"
-hash = "fb4bada918ad9f851e0273d46fc69c88fbec205612770d8e721b0bf81894345d"
+hash = "95b4305f7caf9e473b8ce1400e0b6ceac9f99c694d153d93831cf363b75d9551"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/ec_ad/coral_stew.json"
-hash = "1dcdd25c95892252eb74b95471e8056a6e2e4fe95b71c015e1986c99dd136e9a"
+hash = "5da0bbe283ac528a99a6f907ca641817d92c0d84d136ee7360d719a5f6d096f9"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/ends_delight/dragon_breath_and_chorus_soup.json"
-hash = "901de8d789d62859496efb8275ae8b549730c254d6bcac6611996ca7d57c9882"
+hash = "6b8cf3de65f2aec39da7362fe6885e01d74869eee1c3a6dd912e95bf549a65e7"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/ends_delight/dragon_meat_stew.json"
-hash = "b6722a6c39548512d0543a6bb55906598f858f59dea0a5c569da2b48362cef60"
+hash = "3b70237d519ab20f69a859edf5f1c41600f50f0638bda6c8c92dda5f3e4d1c27"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/ends_delight/roasted_dragon_meat.json"
-hash = "a50af16bf526ac2f94de17e1e7282e8a56edb4591560b41edda89cd229539ca6"
+hash = "4f16bf69a13a68afa3f8944705e938bc8dc4cfe07cb0be6ca73ae3f2b3084d7f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/ends_delight/roasted_dragon_meat_cuts.json"
-hash = "12ef5e2db15d741129cd0b1bc4e45785a65d05c7bab9863a6e95fa5e35346b81"
+hash = "f6f7267247adaf7069780e9804ce3a1f336527b0f9a9d9987a53ff8fa1581dd1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/ends_delight/roasted_shulker_meat.json"
-hash = "fa9f9bbf1bcc7ec548b7e626880591f50009bd7f3ed84da6793de40ee6e3ab71"
+hash = "192dfd686849a54ec1dab1537de5744d13b9fa29909cca7ffc3c6ca5730fc947"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/ends_delight/roasted_shulker_meat_slice.json"
-hash = "1de97b15fd43fcc8b745c7586a010bb677b580d9c64762608e95bed345d6d480"
+hash = "15bfa8d0f71156a3bb3e9c8670df535afdbb6d871db8780c68b717dc2f965374"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/ends_delight/shulker_soup.json"
-hash = "e8bb1a7887f552e3c96cd91e9bfdf1f0bb03d70a87f7f52ba8cb8a10d6fdb644"
+hash = "2e8ae8bebd75baa39eb717bee515eb87beddbef93ab59065a7967bb7fa9030ac"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/expandeddelight/asparagus_soup.json"
-hash = "f3f1779721834dae66d444887b0ea1c8c2460e96f817cc2c4ed84978e2b794c7"
+hash = "824d9dbf47dd30c3e15ebe43372ee562400aac1792be020b9aeb4155d8ec02de"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/expandeddelight/asparagus_soup_creamy.json"
-hash = "d616800ed021dd9b560ff61252982e4fa352f3ee3f15efaf8488e5f0ee74ee94"
+hash = "a946f39382487c570c07735894245a87c4a4dd4e26d2716f26cd6e1da8d8af90"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/expandeddelight/chocolate_cookie.json"
-hash = "0dce19354280d19419661b20829223dca2f52599709353fee22ae2ee2a5519ce"
+hash = "1eef78dbb2db38ebf69c9cf4efe5022c4034bb5292498607e100092b5f82377f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/expandeddelight/cranberry_cobbler.json"
-hash = "21d71cb7e8b3bc29bd22a282c03bfa7a96954183a11f3614f6b3c38ae03a6f49"
+hash = "0bb1a8c124ae39dc35d257f9bbbc6357d756c329be4e9e784d488c52c8d518aa"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/expandeddelight/goat_milk_bottle.json"
-hash = "5e9fa005935d0b68a4772b8a5d6ebe2f143a49e45752524817e6a537cc5c36e2"
+hash = "e7bd590d3c4c3b1bd1d912a7a20f2375e84eafda6925dc19dddb5c1f2f0fb8dd"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/expandeddelight/honeyed_goat_cheese_tart.json"
-hash = "4e137852c7733aa2296d12e7bd5fffd4a39573851b5ae4b8c917f2679d49f3cb"
+hash = "99b467530e7576060c894044ee732367bb5ec4e543fb45a6cf374ca60ae982bf"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/expandeddelight/peanut.json"
-hash = "713e056b502c50a7421707e05b2c155025ae72d81fbdbd21e273f226479d8e86"
+hash = "9f44f0165be12f2b8eeb0db52c2f87d343301b29511705997b7d2ec2ee8ae6b8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/expandeddelight/peanut_honey_soup.json"
-hash = "8c1cf1a6d9788ed4ffc2dea99daf231c23421d50c3be4862fa2f16a185248451"
+hash = "bb0c218390112b828c0510b827cc95facaf1b701b1d85ec97e45d9639a1b7b88"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/expandeddelight/snickerdoodle.json"
-hash = "8dfc0c027f75522f8229ebc980ae3fa28b48360311a826d01f1cc3378f3244c2"
+hash = "08e1efd975e89bd88f492e7ea458c2f09f199284fc62109571e4084caafcf5b7"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/expandeddelight/sugar_cookie.json"
-hash = "9e05b45b85244128a8555567d1c8e041ca68c2b8bafaf5907563a68a894d6185"
+hash = "0dea7406a9bfbbf4a1622955b7df43edae00613395d505f93bd90d4c57788d78"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/bacon.json"
-hash = "ac37604a544b7007afbc2dbd8544479a076a11e1b7da9845d01c7df63ae38396"
+hash = "d5bb691f74a214301d9100d69e6524b9142a5106018d49bf12f997e4d7ba7234"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/bacon_with_eggs.json"
-hash = "fb6505c522b95390cae7c8232140ba1a821eded1696f5004818af7d3c761677f"
+hash = "dcd370a62ae2cdcc03b9d9f7d49aef0956db64671861f06ae39f3a5d62ea1e80"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/baked_lamb_ham.json"
-hash = "8b2416307f64a75763a23bfc8fe5967a1bbd3ff7ee0073299c2aa86751f24349"
+hash = "7aea624c8b4257b50ec12eb5bfd32a6153f727574f2627d84bcc06c1d0a41e91"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/barley_patties_with_potatoes.json"
-hash = "fd922eba033f40713a031195a86eaa69d7dbe6d0a244902bae36d23af820b463"
+hash = "260530207d8308b58e3ad80b9ac440ee2eb61b921b359576ac2a865ea6cbb941"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/barley_soup.json"
-hash = "c1d635e3c04b5efcd135c1c1b0db570d719767c57471ed4f2e66950a86c03867"
+hash = "1ad04d601361ffe9ca1c37971867d0e708d9d967fc959edf621ec427a1485d1f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/beef_patty_with_vegetables.json"
-hash = "7cb0b7a4ed3ab6ff05c0a033f5685f25db003f1cb78ac07d29d6f0937009eb2c"
+hash = "d5ea966ef949eea0e9a6ed64433f6ae2bc9db3f4d8bed5f9517aa7029a0322cc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/butter.json"
-hash = "fc81fb6692c85a834a4c55c7285f5900cf5878c2dc3218a4583c292f8a777d61"
+hash = "c03a02780210a4e25b022f79298d74c06f6b99898faa44dca8d851b80dd645ae"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/chicken_parts.json"
-hash = "c95dd6aac2cea1b553678e5ea8838f37dfdb0d0040072f0031569b76feb05e3e"
+hash = "edce094811de0f19bfd3b1d4ee9bf46a8b1e7a6e4a5caf01299b49abf0e0ca3d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/chicken_wrapped_in_bacon.json"
-hash = "e39ddc53169ce59a2262de092b5dbf8414a1aea503d253152282d815d2d487e1"
+hash = "a905024f990273e55250e70ecd9d97f0e8e1db6c3a9c1e19ae2f5eef4136c1ad"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/cooked_cod.json"
-hash = "43079d03e824a98c656d8dcdf696b64f9b1ad9fe3e03aa33b6b002e672352e73"
+hash = "78092fe030046fa7e6901a431517c6b361e4602329d3fb9a919b02ec714f8372"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/cooked_salmon.json"
-hash = "ff75ba04390c10b7b1c999693000962d8e151b74bcb8ccdb163156fee6ccc9e0"
+hash = "de33737ff4145670a7ccb76afb9a52c5d95dab1e0fc0ecd55db5e5729e4d182f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/corn_grits.json"
-hash = "27735569387ad8c962de5cdf04b9e411f75f6597ca4f175d4fa7b365dc4e8abc"
+hash = "e1267376c5a634ad48797346713110e183b05e500e525f9d6802a89aa5b7e4a8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/farmer_salad.json"
-hash = "38d03e1f130d9dab66d8428064e64b4e8f6107b13c3c7a87773bc7da5ffb8c54"
+hash = "7aa3d0a0a52b77f1de153f6b00ad51ccd973ae8a26068514414ea1509b57f775"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/farmers_bread.json"
-hash = "6863af35eb14bca6bdf4616c14f9cbdabbe2a932f4fca233cb5efcff41d850b8"
+hash = "1ed0b2e0867d118513599f7095ab7e6662140c3f648f50d5d44caf3acf4932b6"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/farmers_breakfast.json"
-hash = "8b4f358eadcdf5bb9e96d4b83b2331ba95fbf881bb7430920e68388253523667"
+hash = "c058f266e6e0a2f5fa9a575233714c06296ff90e6a885a0c44d00a5b28e3c679"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/goulash.json"
-hash = "c8b7138792ac0a8dc2cae7c7fe766d60806fe250fd58fd454cd56b07cd920661"
+hash = "51c4ef81804da5c6a2ad3ea5a69efc8ac74803143b28f83bda3b413a08e2c010"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/grandmothers_strawberry_cake.json"
-hash = "83b43bb2e788e9a5e1aef048fd6e80184d76e8c2ba958166abcd98ebee87c495"
+hash = "05ea2cef125afa37c82414a17c7411d63f669c71406f8bb67fb9243c7da63044"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/lamb_ham.json"
-hash = "bb3479ce12835f20bfd2c60e482a9fc74db3a52004f8f0a0366d25eead7b030e"
+hash = "e3cbe19553c7474cca0ba8dc0d3f756d04fcd1681f6a601ed39d134eaccf5624"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/lamb_with_corn.json"
-hash = "48c6d6a01fa7735c0379eb43e6965bf56219dcea0e521fc769772bc42862ae46"
+hash = "6b7e82a2d24781ae53fac24e99810340631a7c507f4aa7e3a717472ecce86970"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/minced_beef.json"
-hash = "a78827d4fbdeda3570751d3d1ba6c2cb52c270dc5d0f527f7a9bc3b305a7720d"
+hash = "a67a4526f5f15cdc1784dd66b04ae6319fc02cb017331c1ce40b59d5a90718e8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/nettle_tea.json"
-hash = "99597f64a145ee40b68b68a69fa4c3e28e4146d75133f4811c8d444a73ddcd30"
+hash = "843afa6d4d56154441c3cb4454f8c830e19982ac81e757bd252519663ef587b5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/oat_pancake.json"
-hash = "6e02b42b869400527617af1a476aab1c142598ac440906e73d2e694bd22d2811"
+hash = "28aa5e69edd2708be88d6c83ee004ee76e562975d9593daf2b2587c2ea848909"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/oatmeal_with_strawberries.json"
-hash = "70651e6a0e13a3775a41dc0819c9942635adfdb7c9e405de4c09b763cda14a1a"
+hash = "b1f9852b32cd2c79e5426221064c01164e342dee466cade3dc7dcfc45cae0ac9"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/onion_soup.json"
-hash = "4de55b6111716eb0b2b2ed1fb284024815c68e727f928b2dbc2be5c7dd9251b5"
+hash = "1dc419d725ac2ebe24ed395ec945f9ee1228a76af7b24d9128e3beb05bcd5640"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/pasta_with_onion_sauce.json"
-hash = "1bd0c08b586510c168f7cfc9c0340ee682ef3551b5512ef0a4b727ba74e98019"
+hash = "569781c9be2e1d27e87c4bf5203a0c768a0431dd47b052618cfc87729494cab3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/potato_soup.json"
-hash = "81f147bf30a96b03ff82325face568a4290264dd3dd61eeb15fdd289d9f9b591"
+hash = "eae475160b4d3730cd776018ccfc2575f5d06aed1f2e161193889d18ecb99e01"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/potato_with_roast_meat.json"
-hash = "0c7a19cd3ba1b175df145e04c6018f7d551d55b993a29278025efdc006909d35"
+hash = "6cfdaf4f5f7077a7f47d5cfab0080702652793f8069e8f456e123ee58ac1a9a3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/ribwort_tea.json"
-hash = "a4108d2e2571c6e46e7a3db979e343ecd114385c5e513a24950f3fade93d3a7f"
+hash = "3eef75c712f04dec4ff6e0b5b296c51db68b08fc633b280114f34a7e53cda5e1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/roasted_chicken.json"
@@ -4183,35 +4195,35 @@ hash = "a6d9924387b6a6e70ea4d20b5cb98443ecaedfe98398b210e2e52e8f71f02d5f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/roasted_corn.json"
-hash = "69f365c7c28a1fc03293f777d090c7fc9300006248a8bfb9610659de1be2688c"
+hash = "aa78b355adfaad8b37316066958b112c74330c1395735027b6a01b9bf9d8e45d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/sausage_with_oat_patty.json"
-hash = "eb61f7209742673fdf1fd6527d37c029d928ee92183bd4161f3f2dad26c30a39"
+hash = "dbfe60c6de294a2dcc29e774b72cefcf59e7dfb7c4218e777ad2e9fe2c3f5c34"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/simple_tomato_soup.json"
-hash = "08ea62a39869a97f046ad731b892a15e2c697844799e2506369d32c74bcaf2e1"
+hash = "ee5b7367b9e345c64e556c8bdf21a224df1867aeb34305f79cb32c46fac22189"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/strawberry_tea.json"
-hash = "3b859dd98afae1ed6ad44debf37c5b17eab30c0bd8a7600ebb3587a1a43f9f66"
+hash = "da44655ac18cd610100c4f3a8a617596d9e8c7ea740e166df1cec57d51a43c1b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/stuffed_chicken.json"
-hash = "ccd10d219afa8c8eacd1ad32eb73438d87ea9a32cf46596efc3bdd65ccd3c02f"
+hash = "919c1994e9a267f8f6a9db90c039093926f358a051e8a78e48014e50de099626"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farm_and_charm/stuffed_rabbit.json"
-hash = "57a74352fa3dc0023f3f98ad2f366c9c9f16da3d71a691deb609f6bb048fd5e2"
+hash = "8f3080ee674a083be7a5146e6887685c626d6d3bc03b429bc89e14100d0e1427"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/apple_cider.json"
-hash = "d16d238e73977f3d8769620f578c4ab2107b585ccc8bf7a81a2184da74b3d561"
+hash = "4fb144ca27db6314380684565dd9947bdde389bba0809066642506c6bc89778d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/apple_pie.json"
-hash = "30b18e8830192cd208e5fd5e6b0ef879b58f8d94ec62d21ac2a6a3dabccb862a"
+hash = "9bb9b0e1cb75a03a9f34ec14c4ae6cf5364346177b3d3d96b358d62e626df7aa"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/apple_pie_slice.json"
@@ -4219,51 +4231,51 @@ hash = "d78b2218a4a55babb3e021d9e84d81d0943e2938594a90e26a11ace6850dad30"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/bacon_and_eggs.json"
-hash = "e3aaf2e78607a40dee3b88710c0e05a06d1d87af47dc839d7857b7fdc9f0db4b"
+hash = "76dc67b88e0861ef067803580a7beb51a7f095a405b6a4cd7ebb38b46cde976d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/bacon_sandwich.json"
-hash = "503c96d35c7f5f98653a480b3394e466753e5b14fa8a8d70d7f80dd6b557b665"
+hash = "705c3a2b3d3d34439ab08cae9c308ee2e7671446a781b8b43220ef4015ed6d2e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/baked_cod_stew.json"
-hash = "2ea1c56ebd2b0ae9f9dd17ebeafc4d1ca09d181d95384bafbcd705ce5418d88b"
+hash = "2fd11715fc025fe9403c35e260d5def899b231f6b5a86a4b98d93cfd58c825d5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/barbecue_stick.json"
-hash = "99bf3da90137eac27c8b05f4e6166a82ca2ae179ea795c4f8dcd4dcb21563df0"
+hash = "1ca9f4321edde92faeb2d08ccd2cce07f85980d44184660460a07c2f8af0ee82"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/beef_patty.json"
-hash = "f65fe4f50a99aba1967aa1018284620963222f1d08dbf615404afed2df7238c5"
+hash = "7e94620a1f28363c1d28862e5e2aad6db01dbb4050933b94922aa4236d12a2b6"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/beef_stew.json"
-hash = "eacbd66b27225070246ecfc24940b0e161f8b885566d6cb9a7db17430b8e9cd0"
+hash = "d242e9e2867b4a96f9c1244345f9ca1f7a0fe664a5fecd722ba8e1feb0533302"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/bone_broth.json"
-hash = "3f050981b3685577532a0fbe751d5f198ce2de139d23b3ec2633646d5c0bfa0a"
+hash = "40ee9ab2e526e5c4a11d44a8bdb6d8e422d8f1529b851be0e3a86c84f6e5e4e9"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/cabbage_rolls.json"
-hash = "1d97472605144e7f0ee3afd3cffaa08c2838a3eb7212d5a7ab7ff42598341471"
+hash = "bb761303dc684feb9fe848bc2993583719a7d4ce70d9484032ac7c8221cb5035"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/cake_slice.json"
-hash = "af272ab7b029adcae824b6b9702cbd929b3d496b1200f23e4c3dd3a335d26ada"
+hash = "654d9aaceec37b10f985708905d0608c766594afd453c83a026b7acd5de88a66"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/chicken_sandwich.json"
-hash = "a599f30e219bc97566c3d018417920eabbde632c004c37690d38fb8024a0e7cd"
+hash = "b56f25d8852278eb417b1ba3e98bdb2ae00e6f661b66f98608e1f9522351bccd"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/chicken_soup.json"
-hash = "c9ff6250a50380c3c7b172d5257d5d868501bbc8080cccaba8724754a2a50439"
+hash = "836700195c21f2fb9702e9a517e964fc11992ef7ea4a26b5aeb574b6840f4aaa"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/chocolate_pie.json"
-hash = "0d55336659dac0d4f9de80c18f2ff0e45fdf9c4173fd2fb4443eafabfdbacf13"
+hash = "b3e22b1213459d03b7046ff16ae8f3df2818d784304c90a9c9f072057f701518"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/chocolate_pie_slice.json"
@@ -4271,23 +4283,23 @@ hash = "e8d0da72531bd61412b170fe142ad48bb4d5cf6883c8d85e2dce7f2241981261"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/cod_roll.json"
-hash = "86269dc88bb7664a74e798a9584aafabe4065056fe7e700c1e43b7ba722551cd"
+hash = "de5f9055a3ac42996f1dd81a10d69b21a842393a51bdec444a9cca2b1af86679"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/cooked_bacon.json"
-hash = "0b94b615e510caedda73d233560d7ee2f96c8c1d2ea4c68fb175e4c2f9ab1d33"
+hash = "588966f56f43721b509c2221acd9db6b1f327928366bb2c3ae2f69b8c51b972d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/cooked_chicken_cuts.json"
-hash = "749d47e8f18d20f46a5755100b6d3fe4fc58764ae460e057d6f31131efd00071"
+hash = "9f99476f29d81d56509fd45c470b2eca497ae2d819cd0d8b0ec146448a8b9d0c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/cooked_cod_slice.json"
-hash = "a694c696faf85f9f7ba43657f02e93f116407e50fe0c39f76518ea230f45e2f9"
+hash = "e68ffce98385d3b02e4b4e8cc710e7fd75513dd3ab85d83130f5d4b7761051ce"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/cooked_mutton_chops.json"
-hash = "0006f0178442f0fc18c49b33c74c85749244904a1398bf13fe158642dc9fe962"
+hash = "41fb9b8f932510724d4bf2ab6aa2a83ed0be92328855f0dc176fb0a63444fcce"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/cooked_rice.json"
@@ -4295,7 +4307,7 @@ hash = "b24bf9075945450c7c3fd88a5c94bc22f9fb40b731367a09849eab34172b6f48"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/cooked_salmon_slice.json"
-hash = "4dfe472634ada125078b8fc9c508b9b92fbf855bb14858ff9e3baa8328cc5dfd"
+hash = "ccd54102c9cd07897f4e3e665cb5be0aeb24a3a80a75bc8f51f3b089894280a6"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/dog_food.json"
@@ -4303,31 +4315,31 @@ hash = "a11faa658a5925418619357925641580c32992de2db8373fea6bee4677da4648"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/dumplings.json"
-hash = "2414b9b0fa195ce4a3c0ae22aa77bad9f7aae58714eb5acb766669f89a735ae0"
+hash = "7473c6a486ea48605ca15c56fb4793e6149c29f2af7848f2e84a51da16cb8240"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/egg_sandwich.json"
-hash = "72384a08c76e920c52de30edef82c5f78f396d79a0ce48c8ee3730d284b6ac00"
+hash = "f68f28785898f70f615328d1c32a156daad4ef21bfd23d4328a65507f0ed5f51"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/fish_stew.json"
-hash = "dc4985c7e44c9f74fafd39e318d8cd5ea4b8b0c5153da91441c1ac11cffc59fa"
+hash = "7bbbb7f81e9fe2efe3762d635de82762dfb728507781dc921c9c1e01f93752c0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/fried_egg.json"
-hash = "4d4f8ca2e8f60719a37c9f83b117b69be3484a6169cbbd9f76ec844251b76c1d"
+hash = "de7b71fb4f9fed604bc4ca0622255cb3cbd20755898201ceebf59282d59c44fc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/fried_rice.json"
-hash = "f2fc9dbf17a28c298ae6bac848f428fbe08129b9839afba05f7642c3a4766a6a"
+hash = "3163f69ec771eb84d51975a2efcdde444c89840a76bd7efab81725ba7ca3ae09"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/fruit_salad.json"
-hash = "c4e0c4cf5f562cbd0102589d70a20463c87ab4ccea15329eb4a33e8d212e09ac"
+hash = "400b254d2534cdea31876f166b6af410c16b459458dbc2fc4598b07e8cda4270"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/gleaming_salad.json"
-hash = "3c279a950a2ae8918829bccf585fc1d8ce6ae0b45790857e315803c99b406f03"
+hash = "e6e646fa9b8adccec78abda91e1340e9d9ec5274ed1ed66984cacc6f0842876f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/gleaming_salad_block.json"
@@ -4335,143 +4347,143 @@ hash = "3f54fbe394b4cd463a9a9f75d2a6c3fc5e3addb766e2422406f7ac0579ac67b5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/glow_berry_custard.json"
-hash = "ccbfbd1c08f19d956ea8faf6f4d5acedded055d5ab7eefbb655d5f49ce4dd9b3"
+hash = "329ada202cbcbee0cf478642976274f320a037e54e86e3f46b9b45861ec138c3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/grilled_salmon.json"
-hash = "cc39ba09cfe53e8fe176ce7872b6c07e458922f536b5c33dee89673370423d68"
+hash = "9929e234b452a6ed27174f6c13d54a4cac0f7b441e9fc8aa3ee44b48e145ee51"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/hamburger.json"
-hash = "c1075503188817d8c41ff1e2f7bb755d668e45260c006bbc632fe234455ddc44"
+hash = "4b8814ada0d8883fc460747dd36ea56af2bb632348b023f5a6e5a2e4bdd33616"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/honey_cookie.json"
-hash = "615c6569ab80fe08deb1cef7444351f7cb1609fbfba151c21f989d6616b3f8cc"
+hash = "52dc1f8630eafd2e52a71ac7d7f1b6877361a89540af2978d318585ea8d4bde6"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/honey_glazed_ham.json"
-hash = "3d0dbaf51245c2eaf4922cee886cf57c791d87da37b9c0ca0263dfba47565e12"
+hash = "10572a00febb30f06cba1a7bf7307e5c185b97962d80980f2d6b265ddac5eaa9"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/honey_glazed_ham_block.json"
-hash = "79af20e7d0ae40f39f6c178ebedaa9316984bba7d10691c1a1077a60544526f0"
+hash = "57b61cc39f9366ebe2e43d1848f0ebdc6ad2a7dc8831a73952f9c81640e1ba52"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/hot_cocoa.json"
-hash = "00e17cef49b85d9e4f6473592851fa8b268e1bf3e667d779b6428bb63587ea1c"
+hash = "68e8c0a4a2b9551143548bdb16b8d51aa918c5da38da22ce9f459bcff1669561"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/kelp_roll.json"
-hash = "5965fe1660a68ab248109ea8d8cc6a277de4896160df8c4307acae3c8e74b6d1"
+hash = "90fdd2b9738a1f66dbdc84499013afea6ffeda8d1d8054e96163e59a3b38fcd6"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/kelp_roll_slice.json"
-hash = "2341e597581f811a98334ff6463d015e21babc6296b056d5376157f678547d38"
+hash = "c2a4a5c47e619601392560bf61bcb8446ae13865421f6b7fa4ea15cf8bc0119a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/melon_juice.json"
-hash = "b9e4f88a810fb80a7cddbab6e0c23a7d943363ada4f27010924d41d0cd2903b7"
+hash = "d00726ce05c3bf255c7e0e099ebc9615569439fd487de6dfa4326c3dcce617ee"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/melon_popsicle.json"
-hash = "34615d37969463a3c0168c543268999ae960708c664357c1399457bb63e9943d"
+hash = "2f28e070742fd813862d5fda6c152355f26c99f27094466c31d70ff713c4273a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/mixed_salad.json"
-hash = "2dc98fb1e458af4f676171c78df5f26a4a6d7df833f762b8c705ff4bbd3bd9ad"
+hash = "22a383cdbfc586f05a6ac81a0a3900b2a9de8daf65ffaa991b0d23a4b68ac69d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/mushroom_rice.json"
-hash = "6a2e905e9644990997f9067df2cebe3fa4cd7161e2fc6c0a7862183951f255c3"
+hash = "16dfc0d887e7b715c96027e0c9faf82dbdffbd5d6b18f8bd136f7bd1439939a5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/mutton_wrap.json"
-hash = "2a350d01efc37415401dca73085bc8bba37d157ae3f26e4d7e37cd6bcb9d9ad5"
+hash = "b17562e7c3cda932220d17cf394fd191afca3787ed940646d6e53e4fc7a92efb"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/nether_salad.json"
-hash = "bb457c0cd4ead96bc93f8d21d5e20a27eeab8c8dec2b38d5ab49e336a68d715c"
+hash = "2de983ef3b45b5823af55713f134fc8ed05437bd7268fdd8c972616672b7d077"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/noodle_soup.json"
-hash = "a5b604af3ede7cec18022bbe6975d6d945189edcd3b228ba8b31237f79d43c37"
+hash = "e05035ae71a95fb69ea74094e3da26859570a980a2e31ba7e29637fa8caa9d26"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/onion_soup.json"
-hash = "55f67590d8306145aedd21425820a6e380a6747e0e3c3b9d7dce9770808e3c89"
+hash = "042b808bc13461e2dcea5b7b7e1335630f0560b2f389b41cd21d29397d5a7e2e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/pasta_with_meatballs.json"
-hash = "502c121847585521a3bb958078ff45409a37bc666f4c2d434a60e9d18bf14f58"
+hash = "ea3700b2b1e95bae65ea4cdbf68ed929dc3350a7df419a8c6a88f130cd71629e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/pasta_with_mutton_chop.json"
-hash = "c473990f665da567f8c2388581fcdb56160d577a322ec2861057652ad4798651"
+hash = "59d8b91336833e63e3b73eb03a631f354c43c58c649e3379e3fa536da3de5e30"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/pumpkin_soup.json"
-hash = "6e7b8a0350bc398ddefa1458822c0b1909875daa7f6cc7e714268367c1d7dcc7"
+hash = "ca3816e22e976fb171b8621134ccdf47cde10bac3b6651abdab2a0d57b6cd2a1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/ratatouille.json"
-hash = "63e5a78703cbd5a7b62c6052e02b8b4aed7154232cb8963f1960806ac7a613e4"
+hash = "da7e1712a738f217a960598dfbb0e124bf0630b11837a81498cb647f512c1feb"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/rice_roll_medley_block.json"
-hash = "91471ee3ea639647f98fabc2376d35adc38b03a5814437aaaa69ebd085bbfed0"
+hash = "ec9a465552a2ed80aa68ed3a9d4aecfce48df2bda1ac528a18c5d445f5b70b61"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/roast_chicken.json"
-hash = "baa505337cc5227b4c8c49a348f4177086251a2f8e4594fe4ddd602ef8a5aa2d"
+hash = "3e2f849d4872379bb6214764c6692fd1495bbec407b9ff8fe2a961b36400b278"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/roast_chicken_block.json"
-hash = "3885320c23bc1ccc741678a9ab15462f2686b5594be0c2bc633ab6f1f481f71d"
+hash = "1552a0d8ffb28683140cd9294facfa0a3c553d0e27fc3be0a6a97d7b86e7540e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/roasted_mutton_chops.json"
-hash = "21aef1fd2932a92e7cca73ac851e7b3f8f755e75511afe3116cf8d817c9ac5a0"
+hash = "a9ef03c25d4fba0f88f14a9294da1c411599f253de019e38597736d7217ca0bf"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/salmon_roll.json"
-hash = "55e2e06d77bdac65e256a2ff731d8af13014fc01d94d6f5bb47a161a49ef3e5a"
+hash = "e6e3f62c4315e8bfc7886ecf7b738b1ce0c3adedb8a0ab612d4d73625058a122"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/shepherds_pie.json"
-hash = "6113bf6a78e5b08728c3bfc7a43d2455d44ad34a678bba3ff79aa2d5faf40f05"
+hash = "1a5ef7cd9f7703ab6eed36afa331d631ef652c3935319fd89787a44aa47df72c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/shepherds_pie_block.json"
-hash = "02c8291bf75703f05a21385e95d83a5655944a6ee40e100c6381bbcc66c01b2e"
+hash = "7ed86ac9e0ecfcf606b596c05734013d826528060e5d7110d0ea70af5027fe94"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/smoked_ham.json"
-hash = "bb2e27f589a2329d0da7585100ec874a2e722f33733126cf7178e01a6b11917b"
+hash = "85662e7018286044136ee2e92a1a0aa81d9bf9a3eeb63ba22557a3d1acd8f556"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/squid_ink_pasta.json"
-hash = "35b9357827115da2ed5161132e88c3dc9fb39a2376c6bc7baebb133512819b60"
+hash = "85cacf648cf5330926c7897fcb3b16718127f7fd0ff52cc9bb4915cba7bbdf02"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/steak_and_potatoes.json"
-hash = "a602affcb262c6cdb393c2b52c3a1c57a87b91d28c83a51437cc9c60d20df5cd"
+hash = "43a8478a9ca9c2c9312d3cc8ef9dbc2a4273de73b9ad5d1c06d5d817a554e9b9"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/stuffed_potato.json"
-hash = "f8ae00bf15f7899ddfc71c485732a0ca901fc5443e826d7f08297e16b96731b1"
+hash = "a77dc2fea68e2afec37997f9d7fd29a19c1135a4b0a88a79c9b9b387fff3fe12"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/stuffed_pumpkin.json"
-hash = "4838bd5af17761d5702b944fee5ac70b76466b617bc10104daa41a00e56d8583"
+hash = "5f4d775bd326f291e2f1e1d493c6b0737ce88f28823aff6fa5a23104795abc5a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/stuffed_pumpkin_block.json"
-hash = "e66832f8d3f731842d1d25fccb5b7990d734cdde39264593abb6f48622d870fc"
+hash = "fc6b5fb682c996f4c509030308582e7f9d6ad4731b17f7b0531dbf176d0f2e51"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/sweet_berry_cheesecake.json"
-hash = "37d7de0667da6702904e3bb14fffe33313a22de92dad7ebe6f1eafa1d1c4cec6"
+hash = "7459bd3378696c776800bc9fc3d06f9534c130cfc32bf21469890e052a847ed0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/sweet_berry_cheesecake_slice.json"
@@ -4479,19 +4491,19 @@ hash = "0d6472ae98d726c1cfa7a7de4f14b6f7d8a966dcba27bde2bf2bd1d778c35127"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/sweet_berry_cookie.json"
-hash = "31d52e1949526f07631d2130cca5f9bce6540f39c371b7046dcd864c6e167744"
+hash = "4c47f201049750d4c3e324998624740a6f661d8fbcc287cb759db4e4f6a67535"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/tomato_sauce.json"
-hash = "d5dc3b9e54283c0daa5e1b4a41744690ce0c87bdf5a3d83226fb01582aced6bd"
+hash = "911aa9a69a6e8690fb5d71b24aec5000d6ec7cb66b2ff6624318b7acd4113035"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/vegetable_noodles.json"
-hash = "ba33d91a9cc257bedbb6925f252a6dda530e95a5964c9e52384553612706d84b"
+hash = "af77c18e5527ba13b89ca09c856a95cf1368905f96df186487ebe6a2ac7c1f2e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmersdelight/vegetable_soup.json"
-hash = "904f73e0f01fba00f7446c13097e8a1251763ee2671f1d100af8fd0934c1c9c6"
+hash = "9f86dfe0c0a8f8e00ab3979ec87728986025c004d248c082c1f6ec9aebabab55"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/farmlife/cooked_galliraptor.json"
@@ -4503,47 +4515,47 @@ hash = "99bf4e277afa9f8e6df7277a6faca3dcf223bdd9841332d11e53e898e11d26d3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/herbalbrews/black_tea.json"
-hash = "925a0335fe03b90a57ae010548668ad06f291c7547a73457e66f5151dcf3b69b"
+hash = "ea054a6e1fe80810938010623be486956fbec39250d786386a365992b9caf7d6"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/herbalbrews/coffee.json"
-hash = "1f4cf390fe5c4662dbbd501c0de7f0318828b25c57abcdb4ab77b2829da8917d"
+hash = "095487a9434db6022bcc79c4b442b71d77db841b117b3c38d32c3359ed46aee9"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/herbalbrews/green_tea.json"
-hash = "533e8a8bc5d11a853e1d239a7e659a7d76697e78539b6ed650987bf7ffc87a65"
+hash = "ba019d17823ae19fe25387889002879f8eabb9809e52685a13b838ca7d6d6805"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/herbalbrews/hibiscus_tea.json"
-hash = "c11d0663f3c06dfa7ba9b9327633f3395fcf877b423f2e67009434c08db4ba33"
+hash = "b06bce716b22a319475e78bc22bca4f4292c7f8fc19fa376774caa3cf8742d2a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/herbalbrews/lavender_tea.json"
-hash = "2c707e3430335b0c726a1980666f63319d82b7f1aa8dafd4fca0957063baa364"
+hash = "a13f24f7dc766225f84c18770b2f95d88aa906840a4f8528d556772c2463409f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/herbalbrews/milk_coffee.json"
-hash = "688e048f8fe676941e7bfc5568a95d62616c52b3bc7b1004421dd941c01702e3"
+hash = "add707c375533e60c036f144b6c211318f51941cec9c3b1a082c3a85cd65b100"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/herbalbrews/oolong_tea.json"
-hash = "115300c29ee065d4b718e52e9e240aa4730851c78ae2aaacb0e176495fd4a8e6"
+hash = "07a9672506a2a162ac3b284db3d144cc59744698a0cdb481e9e869d16cea4bcd"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/herbalbrews/rooibos_tea.json"
-hash = "d9a00e1ed34e702f851d0ea6d3cfa5c8b56b0cb613c6ca9260d2c7cd5b8207d7"
+hash = "8a61ebd1451c1beabcbeaef5ce14ededea29f527af603978aff28a2c5e115b58"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/herbalbrews/yerba_mate_tea.json"
-hash = "b4e3d030f45d1be85dad2f58175c430986e2a83667f03cf8f3f1edf9b4ef5ead"
+hash = "564a5825f8fd0c6ea18e8dbd4e9269cfac9c543f8b4be3e99cb5cab02704a919"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/amethyst_cheese_slice.json"
-hash = "aa48eac5f291b9bc38ff17661ec49a17c8d512aa0b9754a0e7ac5cfc0a243979"
+hash = "8cef5e728e7e8e219db5d8a2ca1e7d75dd199558d8d9b14e3185ff4a3db98a07"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/buffalo_cheese_slice.json"
-hash = "1cf12ba5d833dbd903a1a524ab4bf3fc838098774692c9b1b49586752c01421d"
+hash = "c3b9b355237f1831a6d5115016cebfdc958b25e541ab89efa6b07a99d9d68ab5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/cheese_roll.json"
@@ -4551,11 +4563,11 @@ hash = "215f2aaf949a1c29289d7aef29b637e88b72fe660feea19b7eeeaa265e14b01d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/cheese_sandwich.json"
-hash = "bd1a9518c3ce7a02c077ebdd5ed624ffdb246316788570a9397d2ebf1a47d31d"
+hash = "ac2c45d5c4b85abe4ea2562968350017415a315bca607d81d85df16fb28417ba"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/cheese_slice.json"
-hash = "fb1588ea6e6917c4a70a124e1a4969044a20429876295525c52522e2b383b5f7"
+hash = "29882512d5da53761e9f269f942aec10bd9cf0911ec0d375ca2f0b65b0d92b4c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/cheese_stick.json"
@@ -4563,31 +4575,31 @@ hash = "97b44a272f96196443fe916a3728d4650420476c3f36c2cc1dee677d01f350b7"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/cheese_tart.json"
-hash = "49892edea08f16f861b9e6302963d2848aa29b1e3a4cfdd8144c3ccf2c475f72"
+hash = "18e2e6aeba847cf1ba7f59058fd8cc7cb38f761f405b4accdf173929ea30a095"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/cheese_tart_slice.json"
-hash = "c8784dbc54cf20ea052d7a86636ff190706da4ac5e7d2949770af37a848ad33d"
+hash = "0c02420fdfd4c0a24979c1468792d7dda86d9355e18a14fa369c0d50870cefa1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/cheesecake.json"
-hash = "bee7befce117e2848d73133ff681b8cf48dd51c0c40fc20ea3d37cfdd19921cd"
+hash = "fbdc823a4f3db42da89e2418445ff71fd7fc191211bb8b783165685de1060be0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/cheesecake_slice.json"
-hash = "6571906f477317aeeabd33008a2edee901fb27a6a6406aff772f62c6dca4709a"
+hash = "557036547c44a02bb1108ed08171399e90c5caa9b10ab97d7aab505eea3174f0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/cooked_buffalo_meat.json"
-hash = "d0fcc42403c760ec82940ba09e1fec86046263f48be4e9de3dac56d1d0fa626f"
+hash = "7f8124e5061874bf4c8a0cfec76ff3a20408def4bfc9aac78f299e8995ae6ed0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/goat_cheese_slice.json"
-hash = "508657900298818fa5774005f7aa909243285e7d145a302b6f515a0351fb4fc1"
+hash = "fb21194d74a836755f96a82c45eacf5865cbb970949f07d55f039f0bc574876f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/grain_cheese_slice.json"
-hash = "ef419bb52c5cd8961f46ca1b93561d9865688afdb519f149f5dce60a93589a9e"
+hash = "4a2aa78ea434d723ef454726cf2a792f3212e7944307581fa3200e2105ffc2ae"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/roasted_ham.json"
@@ -4595,67 +4607,67 @@ hash = "c31f5d70e4e3f84b24dccd2c9bf15e323d4860139753cd2f519805eb12072af5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/sausage_with_cheese.json"
-hash = "49d69e6c31cbf5362077426ff2c76f9827f4597bbf79b4b67a05a8e7aa93f6c9"
+hash = "7b98f550b09aaa0d2bed607b18f8b0cc2f2054359287838ee518886c0c228adf"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/sheep_cheese_slice.json"
-hash = "9b5b4b5fcedf942766297917350ff6ea73635296be3ca9d5dbdc59215c74f3a7"
+hash = "a01c423ccd36e7b4e4998549ef967e33391d79a22ba2a6c6aea4c1604269c7a2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/meadow/warped_cheese_slice.json"
-hash = "aa13634126fbc23a1e306b5e1307e63bfe57fb7cd898af25f354675eff20fe21"
+hash = "199fd8bf29f0e9a835486fbb0c455fcac30ea8ed7a162428be8fb0f3e98c1a7f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/baked_potato.json"
-hash = "7929619846ca81ea8ee23c6b5083111a5f5f295609f839d470f27535d0ab69cf"
+hash = "b6ec4d5085ff1efdfa385abe3497ec89e1265af02164de9c14f0a0c952a12314"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/beetroot_soup.json"
-hash = "98e3832d78cd8637360480fee9c3b278be495d7c16eaa308f5c6bc3372a8d0d9"
+hash = "1d9bf224ae1ffb8aa5bda18760e75cf0c532f6cbb7d16071c68c054b95f49574"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/bread.json"
-hash = "40769a53aa56999be2a609d928fb8673f791d6ab0413c3a8590890da369daa0f"
+hash = "c16a724b8a6c876e682c90cd2ff57f56163d804fc4c037a281c6485e4bd9464a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/cake.json"
-hash = "bf6fab488db7557437f272280f3be23d1ec6c54273587c45cbb4ab91da81d5fb"
+hash = "6915ac0ffa65a97ee790af4c8cdeed5fe0b80a56ee48654c18640776e4b3b08f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/carrot.json"
-hash = "893842442827ebd964217eaf0c0d8573343f1f872a297ff1c5b8339c0bb817fc"
+hash = "127c22573071fdd80471732178af98c66f3a86fa01afef28d307c334fbf5e02a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/cooked_beef.json"
-hash = "2f7e33e09e85f11e0b16b0324fdadeb5c270739860fa1e14f3d8c6d30a3ba8b7"
+hash = "c7fe09b90030ef91b69bfa85d7a334dc8cd02c77dce80c5ba08a5afd886444e2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/cooked_chicken.json"
-hash = "9029bf9b4e754166630294b26797ea6e817078f582ee87a8942d1405e08c1720"
+hash = "cd016ec423d0408550bff6ddd2a64bb240f4f586824c75a8917416f259ee8509"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/cooked_cod.json"
-hash = "a1c2878d46ea251b25e2dd02717f8334bd279cfeaa6ee168f9c3eb6a43ec5583"
+hash = "a91c2dd1ccabf6fee63a95f08b72baa8bef3dcceace5e35bc1593376664e86bb"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/cooked_mutton.json"
-hash = "31fdadd99370fb831269b683eebfff53fe34cc13177654d33164da136f818bd8"
+hash = "4882f3ad45ca4b0d2b8a0a4d4b14358fb0c18f3a26f0b47e7e42753731125a42"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/cooked_porkchop.json"
-hash = "14a13ac429835da57fe147e489647e04844e70cdcd1edfabae29bf6de34fb764"
+hash = "d0fa216ae1adc264c35ce43d6744b71cfff67bbb0b9bd399725c425b42882cd8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/cooked_rabbit.json"
-hash = "3abd382add5778fd8168878050815de2b7972327e2bbbfdbb8e2f22bbb9b7c0b"
+hash = "3e345e64ae8b01009fba38f43f49a5c87577a8fb098d123c5552353cb2b31989"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/cooked_salmon.json"
-hash = "8f16eb0aadb5770cacfc1d2c2cb66f9ad0dadc48f37f0bf2dba117cc01aceb6b"
+hash = "a989b5b464a9041435e6f57de08357022f5e17c56110f3ba9733146160e533a0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/cookie.json"
-hash = "a40f9607e30b82a7ad3589c4abceddbde6f3b0004cd96a657368eaff80230ec5"
+hash = "c5c6649e43fe11e4f65a758ef6b067e01bd44d79204a566ae59f773a16e3c179"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/golden_apple.json"
@@ -4667,27 +4679,27 @@ hash = "7347e52eef06645d36dfdab041f2aba2e5eda4e9e2185171972519903b06b458"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/honey_bottle.json"
-hash = "acfe9bd0bf0a7b062d76b6d91813445a4143b2b1fb1b22644552ee24465f6575"
+hash = "605fd15fb87756f8f1a0d46e8b9926c39931bccac911666629fe1116e6e69258"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/mushroom_stew.json"
-hash = "fe2156c327661b15f43513e050f5768c3872aa9a22d91a0d286eb3859cd96122"
+hash = "6511a25d839bc450e9a318c23704d55a77034d3cc848f87e5537fa489e971934"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/popped_chorus_fruit.json"
-hash = "5e91663bfad249af1a56f323b054bb42916e68b12bce07f5c0e4134c56d64407"
+hash = "9cbcae5dd9ee89c6299b44f8b6de0a7fa8364ae8e2b019bfb720324eab6f2b31"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/potion.json"
-hash = "c0d41da31d3be894d08f28277b2c3edd8b8617c7d9683206337151e10322b945"
+hash = "846e0ae417fb0a3710508531ba61d1764ad9a7945dac9cc7c794a066655213f5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/pumpkin_pie.json"
-hash = "d962cd9d8394afb11e8a162eea8975af6b2bbd4c2eda588643f210cd1fe2fe64"
+hash = "2f77a49748eca108306c96fdfa3abc6fd789bd540f44279a0831541b63357a72"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/rabbit_stew.json"
-hash = "fecd3da1b6361baec7865ae1495e04df30dc6692b890540b485eacabc2853ea9"
+hash = "93d30208e56e9b82c3f07e3c40b689de4324c64d6adafb779642fcbe5f6ed717"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minecraft/suspicious_stew.json"
@@ -4695,11 +4707,11 @@ hash = "3fb0884822495023f39538682e5beea6191caa3581dfee777d67cfcbcf26703f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/baked_cave_carrot.json"
-hash = "9b22803901e99c6bcb414d1336d273cb69aa2234222a46b304e16cefc4acabd0"
+hash = "9a01c7a490756fc63d675038fd9c1f1528a45cfe887133f5d75f462276ba9fdd"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/baked_spider_leg.json"
-hash = "9b49614cdd8d1e72e49bc8ac3da653433646e930b094e4c898ff48c2aef871e6"
+hash = "588924593633df73ee8c4994526e2085c1c61b4afc0e8305bb0eb920efaaf5da"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/baked_squid.json"
@@ -4707,51 +4719,51 @@ hash = "4643ef06d3b2d95f853a29eda95d02171461a147a3d7c3d829dd3630b51520fc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/baked_tentacles.json"
-hash = "2fb2274e4032235a602d535cfb9058c3412a283b509b8d822c6e5ff4d43a0aae"
+hash = "a20ea580b8c620cf38423d7ba9962bec8073b8fcf1fde25c82a56276f895e4ab"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/bat_cookie.json"
-hash = "ce8f31c655f7843c34dd8d79bc8d7fb543ffee52e125aec16e2eab532d3ed3ec"
+hash = "5cfae78412887273ce50bdb4c19ba7ad0931385115db960a791db8af275ad315"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/bat_rolls.json"
-hash = "2b97aaa7217c8c76f95413e52231fff35319765a390b61c043d5dbd724412fb8"
+hash = "a3e7b4a5b4334fc5fbf0be8bc5b39da4dbec3b11a048768f7c184a25342b10e4"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/bat_soup.json"
-hash = "a4300316174056ec1acc6253240a2753ab69821b9d47f8f01f2ddc828ec7bcb8"
+hash = "d8d8ba05a48ddc3d07d4f29819253fdbe4c28d6cef7fca496d9ccbe287df1266"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/cave_hamburger.json"
-hash = "2a8ac953670fb552ca83b9fa1e5c9963df384064a95de693bad1e53bda2b5a9e"
+hash = "3deb56cf51312a84374269544d6bcc2396b647e3d79e90a619c885da198bea13"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/cave_soup.json"
-hash = "0a170979e5afa83988d5734a4f087a79bc3471b2e044eea38e9b292abac0e90f"
+hash = "f5f92fbc80a13c30f9df7edf66f25906ec227129e2f4bb1a4b127e82b29a2da7"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/cooked_arthropod.json"
-hash = "5cf65b5f2de3395e06a6cb45117a866b9c6d69794ab51596ffcfd70c95359570"
+hash = "4bf1427b7a57d278464488485981d1da15b6d6c10677b4f6ec368022cb9a3013"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/copper_carrot.json"
-hash = "9a0dd6ef88cff41914f4da069d9417bbd3d92fdb87d1f91db8aad690f28b3467"
+hash = "f4e690011b641b7691ab6b709b3f1dfc51d3dee83a4491c13cb2a6e20fc248ee"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/crunchy_bar.json"
-hash = "0687ac10dc5a0a91fbfd8c05910f18e5f9d1c6174a428f293284077e4588b60e"
+hash = "46dcad17730a2edd07dcc3bd2f3a0a5c132c7c3886b41a924c29f061914d86ea"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/fake_meatloaf.json"
-hash = "c7dfe7c56e714c082ad4220ec3985423eeb16264c8e64e93b97160b24bb1b79c"
+hash = "ca1c813cd029ea61df41094822bdc88f89f1bd94d0a411f9cc7a06a305c878aa"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/glazed_arachnid_limbs.json"
-hash = "07caa82b803ba717b0bb10d6629ff822bcdc8851e68012579c7459d73350ecf6"
+hash = "1dbef49546344bb6a263681e8b7bbc33ccab4f34e3ac9d3b9041ad373ff4a8ef"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/glow_ink_pasta.json"
-hash = "4bf7b81909034e523cb53d62bd34b4a149f6f76954a0e1a6120e891702d83dab"
+hash = "28516844840ee4f58734ef9ffad0be7d904ffd13243e7a18689d403dee5e480f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/golden_nutritional_bar.json"
@@ -4759,99 +4771,99 @@ hash = "51bb89bdf9cbd17dda41f585582bbc9d34bac2d129f70b1e19cdab0b486867bd"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/improvised_barbecue_stick.json"
-hash = "1c08ed9180da9027cf38a6a9d53305976cec995eb55c86798a5bf4dda5120c8e"
+hash = "7d512a9f83733afb4547567b96fab9a21c38b090f07e2bfd1db22c1fa4ade617"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/insect_sandwich.json"
-hash = "401620ab1b6859eeaf112455928444d36a9b21431e5e6f06405590cbae2a6587"
+hash = "c558c666f503bd188bc91d6077e931f84a218bac8412c29a0f96147c266d432f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/insect_stew.json"
-hash = "606891c423f8e42f4042e88beb250464e834d50934391b56aeef238a44a74898"
+hash = "e7c6605ca5f094b085cfd9b7dd7c4c6afc42a46af631ad3e3d84ff1c157bbd51"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/insect_wrap.json"
-hash = "e24cd940505e76a85256f32d7185dc957745baa9b055b7e1e48d5bc9c7912a78"
+hash = "d152967b202c28b8951ffd5b22b3a21979b11734c2a9b9ffe6e58baab61def66"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/nutritional_bar.json"
-hash = "5ba02932e1d786962aa337c91685ae7bddeb31660e55cef8bd59ea0ae2f16aec"
+hash = "d328355e111148f77f59d94a45b702d4b0ed39ef81b7171d25f78655ad94d42f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/pasta_with_veggieballs.json"
-hash = "103b41a3b164629d5413e43e433992e063df455f644601191308254c1e2d744d"
+hash = "494c2e26bba7e070a33b0b13fbdf739760d5300e8baa5f90e0151fc7312635c7"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/seasoned_arthropods.json"
-hash = "72a2c6c970b7329054b537732fe2e6b26e923a9922217b8812458cfda869eca1"
+hash = "1ca7eba94d84d353d3b500796b907a92de24a3497f80e4d72bf898f6df5770f6"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/smoked_bat_wing.json"
-hash = "afb545ea2f99651b618e3f0f31e36d62e448b2452dc8bbe52b6c00805a9576be"
+hash = "613e049f6d3f5bbf75e2ae5b7ff28ad234ad41ebd727cbc2d29dd505e63b5407"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/squid_sandwich.json"
-hash = "ce5d1fc7e0a3726d0b6fd614ef2335a0564caff3a984cb7042d86b9c9d63aeb7"
+hash = "3a73f69bd076c63b621d7d62e94b35147c077a3311a0e1a9b3cd8d77064dae41"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/stuffed_squid.json"
-hash = "4ee68c4956fb0da395b169922baaf9db96ee11f5c5c01aa6f3febe05085362e9"
+hash = "b3539e5ba1c2ff5b698b91447fa5ff4d90d288d63a69ba1a2c0a3e765e24eb41"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/takoyaki.json"
-hash = "d67860f008ed9926e9d398c7712d989376b1d7918154e4f7cb7b1d707aad9390"
+hash = "5b30418de17de8026564ec05a9193d06bf76f9b78da324965f8d7bbd97240c01"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/tentacles_on_a_stick.json"
-hash = "85f4b27bcb88dec151003f25d3fe8154abe0cba93e5a938805cdc8a2a3443b97"
+hash = "d36e1ebf921a765a5b004634254e24d9d6fdfd9fd1b7a398bbbe567a0d3c7d49"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/vegan_hamburger.json"
-hash = "8da2c831642e0a2d7382cbf8a9e831704621c4ed4bdadc740c50b81e71875c80"
+hash = "b52390ff7c27b9946ba7ba6a5c43846cbc70a02ea675665c710df386bd9597e8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/vegan_patty.json"
-hash = "95adbc1368e091a6e4c4d7375f1396e8f42b181b1d8e8741f74435afd593afca"
+hash = "2c3470b37214ba1b9f947979e8b5cf92a9b6e4cca641f66818ea749ec5beac7d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/vegan_steak_and_potatoes.json"
-hash = "802281bde8bb3209480d601fa728288d984e7fb2cee0969f56e6e44c70f0a695"
+hash = "ce1c40e746f3ce867be937280a5a63756d311de0aa2a6d08cd614f4514bb23c8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/vegan_wrap.json"
-hash = "62cbaa3c966b464a4a1d188cd41400476420f19877e0963cf2a5a20589598434"
+hash = "6da3aba6138b04ecf22e50b21d3a3f2f4cc5cc3bcce2abf197a136edb5108f23"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/minersdelight/weird_caviar.json"
-hash = "50265603bff5d814b63f8915864935e0ce08638e967792d9c58314b444514edd"
+hash = "4394c95e94b63e97df2eb8f5a0651f4be8d4c343762739a3ae775e2b2ffad345"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/boiled_egg.json"
-hash = "72dac6df984bb199640ecc6a2ef234a03c9d4e8a4793fbb6d17bfb5924b2a0b6"
+hash = "e508a2bc2206768f521bd114add58aae2b8eeed15debcce8b0f40cec5fa003fd"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/bread_loaf.json"
-hash = "fff3581f800e4edcd2bf6b4ea263ff1b57b78651aedb45fd77500cdd5ea106de"
+hash = "8908f9bcfdc7f0d0e6f9f0dd9fa24f0d081387361e92f2fdcd82a13ab443c799"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/burnt_roll.json"
-hash = "b1b24603bba054d70b2f52dcfb36590adb05b646d6ed0787a7b4800cd1e4394d"
+hash = "e6b835092d05fad9a6b9fed2205772f549fe2f04500aea624b19ac1c571f39a3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/cooked_loin.json"
-hash = "93c4fabb7dec401470831fedcf62fba46e533d3a023749983db0ca52a6031f44"
+hash = "b90d35118eb85333bd581c8f0a1eecbc259c7674b534b78ac3c45f5212276c65"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/egg_soup.json"
-hash = "1dd2582c383c54a90f1396d8a1b0d9344a1cbf20aef4dc8da1004a01720ef6dc"
+hash = "09cb6bdb45eda913d410b280189f5cac9f6019c16661825055db0c9337289ac5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/ghasmati.json"
-hash = "ad2ff3f736e9770aba69bf55db1e091871056a95cab520d802f9ff61770c003e"
+hash = "08c1f7d596d66521e6d2ed35d42108e7f11f51d1837bdc8e49863305f689bd56"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/ghasta_with_cream.json"
-hash = "93995c89b9da178c509d25b8cd96d502e3a4ccbd6af28d692cce510df0ecd51f"
+hash = "59b5fbbe7067938b6437ad6a3b8299276f6a275b0accdce2c445db9e672ccc9e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/golden_egg.json"
@@ -4859,7 +4871,7 @@ hash = "db0382a99680be1820f027ce3940a881ae902f3fd43ba3c94562a60ebc42a0bd"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/magma_cake_block.json"
-hash = "db21a4b5b4330538e8b726fbec4ce2fc76a241b2f2e4c7ae7210c8c078327381"
+hash = "9e6e4f2590dca99aafa74342ae2b1dc02c98d2a15cc5609d5b8aea91770ae008"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/magma_cake_slice.json"
@@ -4867,87 +4879,87 @@ hash = "4f70cae91b4e8b63761e4247fdcee5a71d2ddcf6716c34fc27c129819b5dc860"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/roast_stuffed_hoglin.json"
-hash = "174289dc7c5862a1ca8cfb856724d35a5ed0129991c07783750f7291805713b2"
+hash = "7e97f6c43a216c3bc49800a8f8452c98c9eb552cb1d332a68823ad1c20a50b35"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/roasted_sausage.json"
-hash = "5507853bf06ac44804737eb0ef4282c740f064a8cb5d9d61952595272c5c32d3"
+hash = "f53b0aec885a7a3b7f5a398f45fe71c7fe2cf90916d776dc6e6897f18cf7a19a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/rock_soup.json"
-hash = "83b83c3dd3eeb2f9dc9be3475b0c12cf09b64f9111a91f2a9455a659d81bca6e"
+hash = "c10ffdc19731f91a5e6f8723511472cddab07d38863d054ce3ec8f811cc54c02"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/slices_of_bread.json"
-hash = "9a674b4c1f39845192270d8b97ca682b5ad8bc259424247a54b239134da6f943"
+hash = "bdcc5d4ffefa1a0c9b07c3c6d7d06f4c31c62814ddf0b84e75f11564806049b8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/spicy_noodle_soup.json"
-hash = "2fb43f6f7259ceb823d48f527a4ccc1e9763f70c9f50c8cfbdda6abac200927e"
+hash = "392d9b2d43cd527588997962c54f57ce4e7c3dd2c2b691bd56847a11d3eabc98"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/striderloaf.json"
-hash = "2ee303bfa246c6a725cd06c7b9bda573983ed1a59739953b49e342cfb51245a7"
+hash = "03964710aee24e0795c956bcb63427686342f1c7f2f1a6f20b30b77c98346eaa"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/mynethersdelight/toasts.json"
-hash = "1732b6349fc5a7c63cbd950b65bfaf39b8ee860c42a75ed618304598620cd150"
+hash = "081f340ad924e3de8020810d5fa6342fd11da3d1fad7c047e4d56b28ac3aefb4"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/naturalist/cooked_anglerfish.json"
-hash = "c38a356561aeeb288c633b84751485ebcd6e9cfdb74dace913aa0c5ee807c557"
+hash = "821fc756d9d9d5094e74efef25d72aee54c90397a3dfe9e51497ffbd7193831a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/naturalist/cooked_bass.json"
-hash = "26cf0511087502d089254bada3e2e22196e35aa145c3eb8e18cd02cfe00d824b"
+hash = "e5da6623c971cc33284dde0f0076b6e0c297d6ff51a55cfa35d493c3fd9be125"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/naturalist/cooked_blobfish.json"
-hash = "66f652f227239ebe5450629a65d4470ea7eae0c77196c368c13875027a6ce1e6"
+hash = "a630c33e926d192d2d76595590686c6ab528a9973fc858fbcc374f47519fa395"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/naturalist/cooked_bushmeat.json"
-hash = "2a664b52ecc5d96120154388e254c7c5d96f07ee0e16323bb14170d2c733de95"
+hash = "a173af90465f504d132faa5a547068cebc5a2a660977574e239d93986bec9721"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/naturalist/cooked_catfish.json"
-hash = "5de1edc7aebc7afe8a7c5d0da5bada3e92b416810a7f7218781785277d8af2a0"
+hash = "fa7ac0e4419959e1a05d2f628492978094df38895b6ce066998752a36fc204e7"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/naturalist/cooked_clam_meat.json"
-hash = "c9a5a72acfd1cc1c999b3bf2fcb84a2f184632aebd5b281aa6d9242eed554ca5"
+hash = "1b91078791826dcfe95c25d518b78044a8dacea977344043dfdabc5c6de1a029"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/naturalist/cooked_crab_meat.json"
-hash = "775601237f741116de57c1fc289a93d9199eba4eff5496acc55aa095e9115119"
+hash = "ecf77e3743526e53a0655f71bf276e21afe30f750c35001b706cf078d1023f39"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/naturalist/cooked_drumstick.json"
-hash = "38760c5c135f246004f5e7c1f06b855390814aa9c17b7f0a43756791117d6f03"
+hash = "8dbcfc56bbc51fcf648332ab3e0680cda497437254f43280b1f43668b658e154"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/naturalist/cooked_duck.json"
-hash = "e853d83681f761581b11e0ccafa823f21e8ee9f0ecac63f88c81b9deb5edcadf"
+hash = "78443389ce1d2ed67228b8dd923deddee83c27bd09de7bba48e6fa87ffaa97d2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/naturalist/cooked_egg.json"
-hash = "3071d98bee838d2a34bcbc170dda9dbf44be172936c8e9b72413887099f94886"
+hash = "b53070630072fa16133b83a019b3f26585aa5cc3f5db66c23ded1a30eb8064fc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/naturalist/cooked_lizard_tail.json"
-hash = "b69c0c211906cbb572bbb0c417123ed05680dcc278d05932d10001883b10088d"
+hash = "4e5bc4b045d3f3d37b35b46427f6d5385fda3e281fb5467702da0eded6691a66"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/naturalist/cooked_mammoth_meat.json"
-hash = "6cba70eecd06e3ece3bc78111fbcad0c0c8b9175ab4e1822fd1e793c7dde7eff"
+hash = "5a502323030b370a684b60bc0ee5ccd30706c7fdbeba9f3e203fae47a32e5945"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/naturalist/cooked_piranha.json"
-hash = "b8a89169ce204e9cbdd8ffebfd3b5c0ddfe10297286756dc8b4d0b8546c99b74"
+hash = "4abfcb49ff588f9c73d79a63394a4146c1929da4b07b4231dc83f24d70e4323b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/naturalist/cooked_venison.json"
-hash = "f5b763713fb81f8795953e78c43d33b013ef48db5d240e62fb727b76d652a933"
+hash = "1ebb897127876ea299b7a43c23459bd54cb74ec23ad538a2ef5a91f1ec2007b8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/netherdepthsupgrade/baked_blazefish_stew.json"
@@ -5047,19 +5059,19 @@ hash = "ac1978115a603c25ab3177b58638dc3fc0c2ecc4dc142066be9a9255bbc41e6e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/oceansdelight/cooked_guardian_tail.json"
-hash = "d561aaeb5e0cba6f58c98640202314fd5d0c6b013829cf7cf471714346ce9a00"
+hash = "90ad49ea18b135f93dcf949d933989eae9982de5bc7f917456a96662599970a3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/oceansdelight/guardian_soup.json"
-hash = "3089c3aff25f8055ad2524976b1d660c02527ba82c5d0f9c47dc6d05d7a2e0ce"
+hash = "7a6ccf00f85da6bd10b94aa18ba2bbbb3d41e180a4b9ce61e5a7942d3c1996df"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/oceansdelight/guardian_tail.json"
-hash = "0e78187d26e30a3d700157c02d242edd4fd2ea51a588d30f8a6a3ab7c5415db2"
+hash = "573619799b1f7727841efbb5e64e05615797c7f3302c6c857b9c63c82be68d22"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/oceansdelight/kelp_encrusted_cod.json"
-hash = "8519b748fcdedfc4f6ba8ac10870400d90f28ffccf555d90260d5e487d19d48a"
+hash = "3885acb4982d32b72fb78293fecaded9fe4e3169e10345e835fc449f6562a2dc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/pamhc2trees/roastedhazelnutitem.json"
@@ -5071,7 +5083,7 @@ hash = "092d2c92d205ab3a5aa80ddea2cb2300592a282ea1af2b7ebfb0a6594b2b1bb4"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/refurbished_furniture/bread_slice.json"
-hash = "b4b00c88a0a8c8c72810007d239e60fb59e92890b1978855637e9a10a01ce001"
+hash = "e6ab77dfaca9e0092e32719320d2781d3410203b878b09cd470827ce0c781889"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/refurbished_furniture/cheese_toastie.json"
@@ -5091,7 +5103,7 @@ hash = "f3231c875b5a1c007a75dd80d90b906026a1d196e86da11abc35470451dd5de2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/refurbished_furniture/toast.json"
-hash = "8620603f5b41e9800153f04db1817ce3f49f85cf27e9aa3b269a102ae276454c"
+hash = "3107a754693bc76a5be167bc12d6833ca591b4cb04027652818e116a34dec37b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/refurbished_furniture/vegetable_pizza_slice.json"
@@ -5099,7 +5111,7 @@ hash = "dec01f890d17840138b2e99b3429cc9cface94afe33ee318d74e8989b422be7e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/snowyspirit/candy_cane.json"
-hash = "dad2d495eac90d0b9f15480bf94ccfe3c0f3bf5c62d738de50fcf53b880b2035"
+hash = "3294e34273c2a7a841a4ae579e3e454428fc47f6b0ea3c6ee8e9e65abbc9b907"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/snowyspirit/eggnog.json"
@@ -5107,7 +5119,7 @@ hash = "385804ef7795f8ecca30906e6f6093b280d0aefc8072b90d3731f66a2a13048f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/snowyspirit/gingerbread_cookie.json"
-hash = "8fb3cec4e4b99f8062537c4628dd8b2f6c86714c135fdf2c03b1be4f80120dd8"
+hash = "a45be290e1c5ec048d8c68f0c226bb41726f5d41a3f60615bc9459a03bb58a10"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/species/birtday_cake.json"
@@ -5119,15 +5131,15 @@ hash = "466af3ac2d003d95b6d78de11c55fcc6b0a6c19c3e9476e07a1f7c148c7be99a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/supplementaries/candy.json"
-hash = "2b8b4559b8dfc491191b71b505f41d1f1d362000d92353e3e9d42c9851257d73"
+hash = "6ebb93fab667630c2ca619057f1df6debc1e92053f22a18733c52178241ab66d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/supplementaries/lumisene_bottle.json"
-hash = "ec0ea1f28899f0c80fac04164bc7b795fe2a0795f4e85f9db72643f8cfd14dfc"
+hash = "1cee93a748f434397c232a0dd3d49ec5a20c511ab985699a4ea6c2d3d6db5954"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/supplementaries/pancake.json"
-hash = "718a9d90f51190a0140bd733eac94cad5a88177c3baf60152687f2a15b08b2da"
+hash = "9fdf158e658a0c48370efc08d4ba6223028e5f498c6e9e08c8e7e39bb7adfd06"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/untitledduckmod/cooked_duck.json"
@@ -5175,43 +5187,43 @@ hash = "438897db346bb2595667532e6d346fd807650ec8e484674237f7735fbecb2bef"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/baked_sweet_potato.json"
-hash = "493dc08916892c272a8f9664d6aa6dc0b326faf18be237bda9f0d3fabe79bdf6"
+hash = "397aeca04eb6480e405556d227341bb17cd163d208ffa88cf8e7899b08319921"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/beetroot_brownie.json"
-hash = "5782f946b84da02c15e6911ebfd8f6d0031926ac722e5bb5bc5ffe6532ca99fe"
+hash = "b48971f05742b1159a3e2621d106106d0b8fae73c605973e7ee364edcb38f1e4"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/beetroot_brownie_tray.json"
-hash = "aa5c11fbd253d22d150fe6609fb5befbb8c5e7113f6a5406b7534ad25daaea21"
+hash = "5acb7dc47bc8c18ed2e16ed9adc51621f48aa1715b028c52026e2d8dba507ac5"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/broccoli_salad.json"
-hash = "5f66fddef17cb953a313e73d680329f147bc3403ef03eba5922ac5846de74913"
+hash = "f3fc65bc2d377e89a656a87d5914374a770eb77d3ced7b543a3f9ed059aba78b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/broccoli_soup.json"
-hash = "6df564c0ccb16953e4f9de97c33c555ef23d1c159ac40b10a49d89f3127fe4d1"
+hash = "1b6e2d8da78107aafcebe1d4685400ee393f9259164cdfecb6b17b74615466ed"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/cacciatore.json"
-hash = "87f7655ed0aeac0c5474751f6edf1b3522975e47fa18b9cfdc49e94aa64e5b3e"
+hash = "0fc028cc3749008ca772dfcbab11b5ff94289c37b7c5856770243bd2fd268983"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/carrot_cake.json"
-hash = "bb0a08e6933ee2a82ff8bd4ef445a743b0183cc075ec4f447b4e9af9f97116cd"
+hash = "dd96fb3ffd09f24b323b20970245fe56b6406ea358ee399b0f8bdd0e969d1dc3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/carrot_cake_slice.json"
-hash = "39cbe103603b524e9bbfb383a8d97de317b14a94c1fc34e7ccdbe762e791bb9f"
+hash = "b05486440812384bfa4740adaa90a214e8600786ed0140b9b80c76fa70039285"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/carrot_juice.json"
-hash = "b6965e6c82a61c8c8c77fa19a51d562588af5ce434085556b4a7f07c26ee08a9"
+hash = "083a357d672269b3f8b0cda1dd4a05cf6b21424d8401c07e29de94cd2edd89fa"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/cauliflower_bread.json"
-hash = "69f12281cbd829360af06b4525cf7bfaf57bfb92205a63111a22309916cf144f"
+hash = "4d209daa42d2c3701f33dd57ab1ea828b0ca6e5592f0199392d6a61bb6af98d4"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/cauliflower_burger.json"
@@ -5219,127 +5231,127 @@ hash = "23fb3276e25f5623f29c59ea9fbf331d0137e9436f5a0a5a99be66ee3e39339b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/cauliflower_floret.json"
-hash = "6dfa9ccb0304832b0c6968da1b7acb6b69fb83f129c7efbe91fae22d26ee0888"
+hash = "34c5b678bc30bc13b0bb8d07e47ccb675cd20dc598adb2b83e80f8825e585bad"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/cauliflower_kuku.json"
-hash = "96d8da3e8f575bf8345bead3c3a90996463483e8fedd09b51fc67ea247c9690b"
+hash = "4410b25327633959bc6de1b9dd552a881e0e1d9a709cc1483552b7cd21ae28a9"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/cauliflower_soup.json"
-hash = "f1b81d728cbe5e144c971bc5ac995203cae49cce6ec915e30bc490f35761a083"
+hash = "e4788f1e6131fc693632b2a471132f646b9419022b63ce1284936793285bf1e6"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/cesar_salad.json"
-hash = "e47f239147b80e2254b2ced22dd09299eb5148eb8911a291b26575222ebc4906"
+hash = "726c67a5e4c710a740997567bd1f0c43e89633a4cd4d0018c777d92fab7591e8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/chicken_fajitas_wrap.json"
-hash = "b0dc95802fae931ef6ebcbe66fa7255f1708b14d9322a69c4397cd5d386316d7"
+hash = "d1af294469f3c0d49622062d58c71d2739a1c372bfeb27e4ff9e7aa8f228f1b9"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/dandelion_and_eggs.json"
-hash = "6307f32af6b8cbaa596292212262418a48265d0ec9172282a22f53c085efd958"
+hash = "2afb957ea3d5a1b638252fbea123387c3e62ac1d7401873889dc548a2e15bb00"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/fermented_garlic_honey.json"
-hash = "dea5560783d6520640997fb69b31c3a8ee7d9b04372224960d8cb0ab5a36bd05"
+hash = "823264b050bd953add5c5614c5eb69e989ef7f1a2b4864bcbd6125e477e72921"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/fish_and_chips.json"
-hash = "0aa1c62d93480dbd17ebcd3a4f9149cdc3a2e0eecc0cd2819c1865c8bedfa8fb"
+hash = "48922c77e75e34aa1c50ec034e851dc6440134d6250dcaeba6e2d0511e4e18ca"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/garlic_baked_cod.json"
-hash = "b61c1edb0b6a4e157430c00f33a6509198fa8c99282dd1ab73bc71915e44e644"
+hash = "8e0690c4af64829b2416678763093efba5083af01a8d727460b1f44507b978a0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/garlic_bread.json"
-hash = "b96e414cda7e039bfde170f24c3c52379573bc9fb62942c0e899dfa2423e1b4b"
+hash = "24cea9b7abdf2e890a34376c3cc255a98fcfccfaee2ca8c938fab43112421a36"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/garlic_chicken_stew.json"
-hash = "5d331fdf6d8fcaea01753b14827b77b2e3a2678231a3344c1906aad282f1cdc9"
+hash = "a7e3142d15b8ae0095e2fe99a76e6a093b66617cf4545ddc47e36eebf11867ca"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/garlic_rice_with_cauliflower.json"
-hash = "aa58839f8e0845cdad182c215897e7e67baf9cee8e583c15c3b9f5d73d611b49"
+hash = "efd035613ef562b15f83292005b500d0656e92d53911122bd8439bc69564db17"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/garlic_stuffed_mushrooms.json"
-hash = "8a724265905eef4b4b775a41f5b02e0070fa2f54c204fa508ec2f7e82b5d4f05"
+hash = "35c0d1f72d9237befe692e109a4ba03892821e28466284ceded17bee3d1631ac"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/lasagna_pan.json"
-hash = "a959479da5a76165fb9aa9874d91213ac9853ce959711e49e00307ea2323347e"
+hash = "49a0c6573a4218fbb10ba607a816a21cb0a90f54d6782aa2c4c6b793e058ffab"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/mashed_potatoes.json"
-hash = "dc89c4a95ed682feed3ba411ddfae4fd2ceb0e02d4ad4e4445089422b88e3000"
+hash = "93ae84c46526302f77fa8a2cbb0a2353caa0956f76d4fd99694aac3122c916eb"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/mhadjeb.json"
-hash = "5927b4c3808b18c3605eabbfd47a88d3fb4b4fe0978624ca326b82f1484081a9"
+hash = "7eee76dadb28151c04b0b6da9db8a981c57aaf719d5e320273100c606b9c4d82"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/pasta_with_broccoli.json"
-hash = "193e166b118282c3cd20c51bedef4f4241d1310c628d1b855be9dc1504b03192"
+hash = "6bc34a1c0e05df6051c690a4971bea7fd82f6629bb3ff42a61003be5c01d318f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/potato_noodles.json"
-hash = "f8d519d3a7ba7cb5e1838aae865f76c425e7b90ef50806d233ca1cd962a48a2d"
+hash = "6ae6dcb9c8d6a77c6c51e6c6547c1a7385a98def847faf7cec9cac1c04e34c01"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/rice_and_vegetables.json"
-hash = "2b5e51ea506c934a62720b3d5696e458e24c81f14976b6f6c7220380b3c019d7"
+hash = "34a295432e88116752d578ad22866e329d8be670c523df5c42b0ebb9a318092b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/roasted_garlic_clove.json"
-hash = "2a1875fb78243c10d509c12ca4f81bb365897032d933f4697c8c9c2cee618bc6"
+hash = "9c509627ed25589c706e926fedba5954d57dabafbac594c41fdd4253b46cca65"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/roasted_vegetables.json"
-hash = "7c4bf465ea67e8625b29b1e214e1f71d6b960810e0ab93ebed98431d2707a951"
+hash = "d0b0842ae606dc8aaf0c81845e6fc035b0576281f2b0416ad24be17bad108cfc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/roasted_zucchini.json"
-hash = "a6c16d8d55d12c4027eafa260bea8c5ad74c28146db284dcdbee1b16897e61b2"
+hash = "763260a5644315c393bc89aca17f2cb2a50120a031353a23ab26285fd1e6cc57"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/shakshouka.json"
-hash = "30944c0f4f1b4ebc41442cd9d816d2ddd71f37cd1503616c819a8b08cc8e8cb4"
+hash = "2f9443bfcfcc7ff4d1dee241c7d88bbb9f23f0e98a4a4249234753e02951f2e1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/smoked_bellpepper.json"
-hash = "79c6c5cefeaf81141f42c31d95fa45d33d2b56832d064d4cab260a951181c38e"
+hash = "21e41a2622c8217c463944a2443a3ee1f18570fd028ea724e8692c72078b7b19"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/steak_and_broccoli.json"
-hash = "980fb4a8776be627c71aea1d5c789c617bc8f3b93e17e7e9f972342bca790593"
+hash = "ebbb4c424c6b7c6d73fe8b6ab2452c1eb3039aba45afcdbb89d1a951ba9c4349"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/stuffed_bellpeppers_block.json"
-hash = "ac66b8a741bd86a43d22a82945e11923e1d208b5322c7571471784bd700ad55d"
+hash = "7c1fe4a7561dabd5c5f9923771c82ce17eecc9003f934b6b3247f1442e7f80e6"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/stuffed_zucchini_boat.json"
-hash = "5a7207d937409c986398cf22233718a2a0794bdc0d31c904d62a19710c0e64a9"
+hash = "1074e5f7d3267a730005922fcd77c588d7c0ba337c145dfb9c0426b5e08336b6"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/stuffed_zucchinis.json"
-hash = "084cd0dacd79f72a52d6388a6185616e954716619eae09543bbf0ab0f7397368"
+hash = "8a4b628e6249bc58332b0522ee8e13c0fbf9c3d7383081631597494e9cf3a75f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/sweet_potato_cupcake.json"
-hash = "bd5160194e471bed8a2f15ccbf2ad8b0a595c90f9f5ec6e61ba4c3d24b305321"
+hash = "e17479a43aa8699b583faa4a70d3d43dead3e7796c3726dc810db0f0e8c263a1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/sweet_potato_pancakes.json"
-hash = "749f90c785a5c7df12e19df76bf3691019c29b0fa12d5f26d6da29ce9c09c8aa"
+hash = "170e25d3ba3df034a7527873cf2a9488803a4ce258226dcf6cb48d442c785cff"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/sweet_potato_pie.json"
-hash = "d9a08b296f2981b62818028fbafb18d982f483ebe8cda1e1e38ead191001548b"
+hash = "91e2475cd1dd1368d8ee03f7cc6119022bf74e58c7b39c345d690c3dab4d6111"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/sweet_potato_pie_slice.json"
@@ -5347,155 +5359,155 @@ hash = "1071d548b62696170221c8eec12ee27690b75b63836ad2c0d34226993d8f56ec"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/turnip_beef_stew.json"
-hash = "3aa4a89b458ae9c0f9715f658994ca42da1dccc62e5c82ec663b7d7bb598fb17"
+hash = "f5918a9310be6bd6d601a88c3eb50fdebee977746bd944a4fc91d88578ae899e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/turnip_cake.json"
-hash = "d31fc3085daa10748887c78b17d204240a575350701f61829d724ee796997e74"
+hash = "be63fd89f2fc0c4870cdb29f62ca53d877f4c952faca31910483e5917537df35"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/turnip_mutton_skewer.json"
-hash = "3f5ace68fad689c59b809e056f3f1b8cfb427c6e0ef915e3904b2859b6fedc0e"
+hash = "9cc42d2755e5397c616a7ad0a80795ebad65585fe85257975dc7c0532abe4b9b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/turnip_salad.json"
-hash = "9b87c9b90ed65c6bd3881be16474ba78582fc1f97f7aaab7e1fd65cb7aa745dd"
+hash = "2e6e49d3d81ca8fb3608b66ad59e6d8616c0b1864eebfee406ab4450f53441fd"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/turnip_water.json"
-hash = "c47ee35e54ba7e199af7a246c9d8ea835883c6dba5d732aed7f530533f0aad09"
+hash = "4946fb2547df2b769d489e1470b66581597a17c2dba22ef06c36c2de81322e70"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/vegan_pizza.json"
-hash = "64b8d066c7a23fef7a531f66a4de2f54a778015cb1a22cbb343207f1ea17edd4"
+hash = "918b3902070d4fe609bb9357024bee8a8c7e2034ab2b67f12f552881d99a68a1"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/vegan_pizza_slice.json"
-hash = "95b617867d3bd2fce08bf0913dfc64d4531693656f55e798cefbdaca80b4fa51"
+hash = "8496c3ec42f51e6b8c93eced698894cec2e1ec1a09bb7f2a559435e11785c1ca"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/vegetables_wrap.json"
-hash = "2fd13a9b3425dc93b113770c4e73daabe2d3622ad890acf8ab29038b54d4bfd6"
+hash = "7149f7f73e89ecbec74b37e9d244e305be87df8981939b232d9faabe4d4d301a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/vegetarian_burger.json"
-hash = "0aadb0da25ccd0687e8ec28ac5c9b31dc207bc066d20a0b5b2ad37d106e307fe"
+hash = "7b91c4279f42e8c58a21f2bf9ff274caed09b4f4f02092821264aa36bd3c4975"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/zucchini_quiche.json"
-hash = "bed0e501d2e9a0bd5b0e5f5af3b1f32d9f2492a7eb845814da4f4bb9c8e612d3"
+hash = "d19b864e191b3482f923ac3a6e62956de4fbd7b701928e65dea5e390c29c7406"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/zucchini_quiche_slice.json"
-hash = "96e4d245927cb137ebc6d12cadf76ca6f329dc606ef6c62d1711d6a6e633212b"
+hash = "7325e74f859d0e7ce1ac8349e5455e227c5ed62a40611ad392168b4d9047aac0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/veggiesdelight/zucchini_sandwich.json"
-hash = "93281336dce860f89cc34c653b43b34350ac885a47c73c2701019445f1328cf7"
+hash = "03e01348109002bfa5655dd5ef0f05a43d95acd7a2e28ab7b700fb66126ee1f3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/aegis_wine.json"
-hash = "6eef89081459b04fe66b165ac9c7be1d3af38a10d539f1e2e25d017ed1cc7434"
+hash = "94a3fb80aee73d5c398ec697cdff85967cb9a2c5a116886f66df9bcf317fe58d"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/apple_cider.json"
-hash = "a366c312bac3379803a9c324847c21f61f0ce7dddf2616e5350da41df9807ebe"
+hash = "61bc1428a9c5c4334524c2bee7e85d784a4af78108372c8c4d2d78c9c54547ce"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/apple_wine.json"
-hash = "59a27e5dd29f56b79ed98d6ef625b910e088de07283191abf046e947e2476c5f"
+hash = "18c8edafbd99078cf4fd3336b6c9959d26849525b4bd15850c6a460f64ec2bd2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/bolvar_wine.json"
-hash = "9968927cee39f0f8303a7cf0c18a457bc5f29bef61cb0ebcf1585b4a0949685e"
+hash = "da319bfd9a23d0594c4bb5fbafe982a490343f7ebb66b3af301d06195dbec43b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/bottle_mojang_noir.json"
-hash = "803dd149f8ae8aed1a0e8bb36116cd6e7d0f264614f0e455631dd094d426057b"
+hash = "fa8688da0e5205b8da9204b70a81b881ebee0ce5e7a679ed17fecaaf23c9245b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/chenet_wine.json"
-hash = "5940ef6b2be7f22654018ca51f816c19a554194290adb8941a82caa4f92e7b6b"
+hash = "58129f62aaa35084b50008645b2a8b14cad91b0a9282e982f4c6d3204be4cfb7"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/cherry_wine.json"
-hash = "b8a40e993e4577afeb339bd24c1b9b6947b4fd5997c7ea6e583f8782163df7aa"
+hash = "165b8f9d0b90c60b669569e63ddf50cacb581f548b0b9102ef4594573e5323e7"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/chorus_wine.json"
-hash = "40c174211def4c4b6fbb38f0ca59df4b0a3fc5c807eba2aefa1580674c194251"
+hash = "84b0d83c272ec56bbab07e0f400e7e139b37f8aae3e85d684d3a05abf64ea639"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/clark_wine.json"
-hash = "7fa7aa033546017aef6750dced9262ae5eef89ca32163dd9da2702416ce00b3d"
+hash = "b39952d075afc40440968de2a6e35a9471662d2b7648ff14c8c6c27571960849"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/creepers_crush.json"
-hash = "40372517430b6290472e0d25b7fa1bb7645c6ae0ac8e05f842fe3abf30846350"
+hash = "b729bd78adcac7846707c6315426b7f86188aad12f1660ecb4411ebfbc8a25fd"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/cristel_wine.json"
-hash = "9c88419e50fc544f080ae6421132ee620a3fdbd0c0d2e1d9a3691d9f130fee6e"
+hash = "541a0c67c2c6df83bca8ed15f2163653c0d8fb1f87ad1087cdb87a06c5309e66"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/eiswein.json"
-hash = "33e20a99aee39e0675082eed7f5c6140f4f17540b858090d3a9613cdf76bff02"
+hash = "74dbaa1fb668bc25bb12242e0174d2aa01965294624549ce32acbcf08baf0fd8"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/glowing_wine.json"
-hash = "7d1511711a83b0cb9d0bb38de253a318bd3de7d2fab547ba36c4e062471db56e"
+hash = "21b60a918f53701cfc041a98b7d2b7ad31c857a30159b720ed915a81c73c6a7c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/jellie_wine.json"
-hash = "fe15bd51bab82e33230a00f4a85793d0669482ee1932d866efedd3c758093997"
+hash = "6e5ee65679f251567dee24ef4883aa6c233c17187eff47be7bd6f60974f6eec3"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/jo_special_mixture.json"
-hash = "1968c4c8efc07344e2e21591b9f2c7256331fa22f9f6afe6546fbb697ebaee3c"
+hash = "d619d66be1e4c8b86ad53d1f15f9790ec18dcf86c8e500695c7a3501a061eb06"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/kelp_cider.json"
-hash = "dcf20dd2fa8b593366f183bf472d87a634a5b7903ca8e31da63330d71f67a39c"
+hash = "68f441fff9c5d93ba214d5adfb261a5ef719e9252ddd1969b7228ddd6d3df310"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/lilitu_wine.json"
-hash = "7abcf5536207509644ab77e4aa7fec544c7a4f6fd3d43557cfbf6399749a0aa7"
+hash = "add202c17aa9ca451047ebd135356a4dbdc17607caf4cf78e16e4585524affd2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/magnetic_wine.json"
-hash = "7375b97b01e034dfb28df84876bf6a1f6378581231805ad3c919f6a6f2b794ff"
+hash = "be2848a9a9ba9c37a1222023e066f8452cd654f404d57122f55ea42919445ffb"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/mead.json"
-hash = "24bf4cda21fd0e0bb9c6ed87698c703280b80f1f0558e681a1374ba868c90696"
+hash = "6917fdaf7ce578d7c6c220c2aa50066070ea1f5be5af4d794831a2fab267eead"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/mellohi_wine.json"
-hash = "5ebaa423aa1781467958a259145fe94ac11acc76614abfb696a16149560cdbd0"
+hash = "d2bd63013126d6a3058fdd01d8fab64d9a2f588e1893b154372b11eaac115a13"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/noir_wine.json"
-hash = "9077beabd781fca255725de041ddac3531ddc2587e4c48c66e9416358fec66fd"
+hash = "7db6d27b97494e6886a95e376cc76f8be7417133d91e7268ab8deb8561c902a2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/red_wine.json"
-hash = "8ab26469e760a37f7e1e7291e6685fa32dd2bd239587939c5a0528a158cba1e1"
+hash = "64f66169d4d426cac2c2347e87c7f1f156b7fd31d23ab1a22dc606a2c82734f0"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/solaris_wine.json"
-hash = "43d2d75d70f5abfc62a3d7396cff06763065db6ce0306c9286d597eba9f0b9ae"
+hash = "ceb455856b873fa32fdca5a0a3f1b2ae56ac22323139a2acf5ec22a80abbc407"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/stal_wine.json"
-hash = "19ec737cf9bddcf3bf3707c38b367bebcd8b84c6ea244a2b585a6843f373fdb7"
+hash = "d665722ba18258095e1644ad7e47288b078844e40ee0c0b73cd7f5ee6355ae2f"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/strad_wine.json"
-hash = "0268c78502594952ccce9e341ea224a9e52d1513fae89afaa677e65168b84ee0"
+hash = "43d0fe54508bedc3cead63806312854c5485d46b4931454e3c011b1844797675"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vinery/villagers_fright.json"
-hash = "83dec48f0600359a992849cea0c1661d5f33ccc34c0466be9158c51840c71f66"
+hash = "4c867bad340898df89b1aed0b3d264e6d251d7560af52cc9dab0c2d2c9fb52cc"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vintagedelight/century_egg.json"
@@ -5567,7 +5579,7 @@ hash = "ee0151b836270d2971531403786d8f16bffa56714b4c1e8fa9b45a1ef1c4a235"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vintagedelight/oatmeal_cookie.json"
-hash = "97d91d965acb89637550506b000f1b0a548acd697ca11a45fb6fa9acafdadd1e"
+hash = "e62076f44ac3ff41d40be6b9ae721e015fe44e3c94cbc2b6765a5d36a9eea951"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/vintagedelight/overnight_oats.json"
@@ -5638,6 +5650,18 @@ file = "kubejs/data/cozycafe/menu/whimsybarista/amber_latte.json"
 hash = "f448ced55e6e9d328c6d26dd0251f1c78a3c21789b8e160963a756fc8a614899"
 
 [[files]]
+file = "kubejs/data/cozycafe/menu/whimsybarista/angel_cream_latte.json"
+hash = "82b3d0fac28cb29d61233184fe7208af2fc2955339d91d614f92a6564c38f5fe"
+
+[[files]]
+file = "kubejs/data/cozycafe/menu/whimsybarista/arcane_latte.json"
+hash = "a5b7e3c4fef5828577d9af786027ac12887793d147a71fd62b9cc198cf66141b"
+
+[[files]]
+file = "kubejs/data/cozycafe/menu/whimsybarista/blood_moon_latte.json"
+hash = "395fe5db1ff74f945b49fe73a78c9565cbb47417cd0e56ac9fc97b30f6c3eb29"
+
+[[files]]
 file = "kubejs/data/cozycafe/menu/whimsybarista/caramel_latte.json"
 hash = "d43daa578152acdcacb7b23444a051d3f75c9c857c3fdfe1d71650a26ed225bc"
 
@@ -5656,6 +5680,22 @@ hash = "7d3a1dc72c1aa54e8e373db80fc0142e0d4cba94cf1a8ffd0ba68b9cac05754e"
 [[files]]
 file = "kubejs/data/cozycafe/menu/whimsybarista/cold_brew.json"
 hash = "e008b40ac14de5a1dc2c07c0059cb4e824dea10370a8d0c7c81977ea73c7374d"
+
+[[files]]
+file = "kubejs/data/cozycafe/menu/whimsybarista/cowboy_latte.json"
+hash = "cf6cd20022896ee28d751c42fc689ece3c47cdfd1717978a6bf4311dd8c96119"
+
+[[files]]
+file = "kubejs/data/cozycafe/menu/whimsybarista/ember_latte.json"
+hash = "0eb8a619dd8cb214fddf9593f0aa28a94263ff3e2fb901606f5f0ec99646088a"
+
+[[files]]
+file = "kubejs/data/cozycafe/menu/whimsybarista/experience_latte.json"
+hash = "824d00d255c183bfd5e7d43c257a5a1a80b8625873a0826da922801080fde2b5"
+
+[[files]]
+file = "kubejs/data/cozycafe/menu/whimsybarista/frost_latte.json"
+hash = "b88a3fe3ed5798d6b97bdcf172da7840b7d6ef6f8488979bcb8452325843706b"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/whimsybarista/gingerbread_latte.json"
@@ -5682,6 +5722,10 @@ file = "kubejs/data/cozycafe/menu/whimsybarista/lavender_latte.json"
 hash = "825383e8ed62c0201e5c6da5099ae212228e1966fc20cb1b4c155b68c47dce44"
 
 [[files]]
+file = "kubejs/data/cozycafe/menu/whimsybarista/lunar_latte.json"
+hash = "758dc2b15db4d23db141561a0acdba3989b208db26df54adf4ae1c0316c9b7c0"
+
+[[files]]
 file = "kubejs/data/cozycafe/menu/whimsybarista/maple_latte.json"
 hash = "147bcbb377028e05f235a2b333891b10bcfb713a1a4e870adc3e0008465c0259"
 
@@ -5692,6 +5736,10 @@ hash = "32a7c2c80d780dee3f146c853eb5f992e814a424791c1e22465accdda9bc68ea"
 [[files]]
 file = "kubejs/data/cozycafe/menu/whimsybarista/pumpkin_spice_latte.json"
 hash = "cd7056ff1493560034c9f7073ddc8b3bfd121a505f795651e788d728990d9a55"
+
+[[files]]
+file = "kubejs/data/cozycafe/menu/whimsybarista/recovery_latte.json"
+hash = "a36e0e9dc720d55f4dc5a9ff9149dbf7fa2b8c0a9dc7514f64fa3d39fc105ded"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/whimsybarista/salted_caramel_latte.json"
@@ -5706,12 +5754,16 @@ file = "kubejs/data/cozycafe/menu/whimsybarista/sweet_berry_latte.json"
 hash = "cb5011209b97afb7b45f7756845a9be1bb9c9ea0e1874170a08bface9ceadc10"
 
 [[files]]
+file = "kubejs/data/cozycafe/menu/whimsybarista/thunder_latte.json"
+hash = "3b24699e9e2025688e9cc4f3ffe70149162d355fac06e88228b24a80a645b776"
+
+[[files]]
 file = "kubejs/data/cozycafe/menu/whimsybarista/vanilla_latte.json"
 hash = "6402d3030337901da84f1d390dc686dcbc908082f83e992c025826071043bb6a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/whimsydelight/chorus_parfait.json"
-hash = "abddaab7b0bbe71962c4600acbeece8602d35494dcb0ad3d659c6828698122fa"
+hash = "1a1170bbf7ad1c2c8fe6ff5834d00840d87e1b7e8eca0b83645481b156bb597a"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/whimsydelight/dino_nuggets.json"
@@ -5719,31 +5771,31 @@ hash = "1e90fc9b0f5accd2b829497527e2ed664de6a8bf8d0bbb74ffc05118bd176742"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/whimsydelight/fossil_cookie.json"
-hash = "83ae549cc8f326947995994b29e3cd1147dadd24cb6a77bb6a1a46efc10e2f40"
+hash = "8e5b8eb6d7219a440ae44929cdbd696a08300b45ae28402e65066efa1b9882fd"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/whimsydelight/lush_cave_stew.json"
-hash = "ff362216928dd20ac2dbc9e67e86e70c2b976af10f16c97fad44565a35ee0f4e"
+hash = "bda8c3db461abfb16065eb26b253dd83d73c3989886353c485f6f62c2556d6e2"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/whimsydelight/mossy_melon_salad.json"
-hash = "27edba6e145e2df5b89b91e2e52f619242f722736fe6a6936df33dc15363c09c"
+hash = "4a937161c14901b394b08e4505a8c9b34ce30aac83f7596d767f1a058403d039"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/whimsydelight/plate_of_prehistoric_roast.json"
-hash = "7a63e4595d1bdde60bfac39dc977cd700c990d3c2e61f7682a49d82222244976"
+hash = "d4fa1f3b4b24df100b8fda7477805739d2239a065e798566b4a5d7e0be8f3a17"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/whimsydelight/prehistoric_roast_block.json"
-hash = "90d4e35a115c44913b7d1044ed40511183cc8afafa7f99aff4013c2ac77d59d1"
+hash = "835388d4d18907111cee5c3bccb7eef8b3a309c995283b7a459fd015c3789e3e"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/whimsydelight/reef_chowder.json"
-hash = "e7eaec74335b0ab0c501fab322acf17b53be27e1f4b2498caf7fce262182f087"
+hash = "cef9aa56fb85719c5940d734d88384e2d94b066326db47f9e161ca7a1021ea08"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/whimsydelight/volcano_chili.json"
-hash = "1799d9f5cce35babbfd8ebddd028653330aa6ddb282c8a436ca51364f758de72"
+hash = "9fce42ced01d7ac75c90fe0babea89acf58aafcb74898a1dfe01467941333a83"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/wildernature/cooked_bison_meat.json"
@@ -5803,7 +5855,7 @@ hash = "4c9f770054f3c232bf3af8d73cc1633fd4c8a8095850e2d4d17f5b8e933c09be"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/windswept/roasted_chestnuts.json"
-hash = "7b0ab30215338ae3fc1b53e2146b9b2a618f4e0418d73dcdf45c8dfef9a9cad5"
+hash = "b3ec7f1be1b451b7ca46443e3fbafd8518e9058598a0d5b8f3d28e3f9904c19c"
 
 [[files]]
 file = "kubejs/data/cozycafe/menu/windswept/spicy_snow_cone.json"
@@ -6415,7 +6467,7 @@ hash = "6d7a3d8df0019a894a63e2c6347f053f0c8892c70f6ffe178c4f6eb4007a4c7d"
 
 [[files]]
 file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
-hash = "1a6cce44cbb5ca83dcd1d3d15468ecbda4d6c43230222d9ce70f4b523d8a0c14"
+hash = "59989bebebbb526b44ddcb5d912c1ee66dcbc046befa0ed3595ae539a54dc0ff"
 
 [[files]]
 file = "kubejs/data/oritech/worldgen/placed_feature/resource_node_common.json"
@@ -6626,6 +6678,14 @@ file = "kubejs/data/vanilladelight/recipe/furniture/modular_cutting_board.json"
 hash = "ea815e09b17cf2da4bc96de86925929b9a22ea183a83f1fb659c60a0215e5f9c"
 
 [[files]]
+file = "kubejs/data/whimsy/loot_modifiers/candle_maker_dungeon_vaults.json"
+hash = "fd8e4cb05b2510d713d7c3d264588cd101fac7e09cf479d34850ab6970da6c98"
+
+[[files]]
+file = "kubejs/data/whimsy/loot_modifiers/candle_maker_dungeons.json"
+hash = "3933d6ca392141d5a9b5d407b7044551ab036a323ae83e6fc14b6d17d1ad3598"
+
+[[files]]
 file = "kubejs/data/whimsy/loot_modifiers/irons_yungs_generic.json"
 hash = "d03e46db857534208d9fadb02d95baff0e2a3751aaf7bd8c664716fcf14174e0"
 
@@ -6680,6 +6740,10 @@ hash = "2e4b4d2ac0d766f3c470cff73cc6395ce475b226b78590e2bf1406ea347e4bbf"
 [[files]]
 file = "kubejs/data/whimsy/loot_table/boss_eyes/wither_eye.json"
 hash = "16f0182ac85f93bfea02a2cf46cb7c33cc058d94ab5ae5b798e45157d5a792ac"
+
+[[files]]
+file = "kubejs/data/whimsy/loot_table/chests/candle_maker_gear.json"
+hash = "8768234b237870c7f4e343f6a2521e40654aa36b17700b35b46327cc27a4a515"
 
 [[files]]
 file = "kubejs/notes/antarchy_apple_cows.txt"
@@ -7049,6 +7113,11 @@ hash = "41b788a45271b2803fc597ef76cf82600fe64f477ad94597b71a14567d377e55"
 metafile = true
 
 [[files]]
+file = "mods/colorwheel.pw.toml"
+hash = "8c41ec59a14ea99db89ea187dd3b93d71007a092c446080b1b2c35bf01a1dc0a"
+metafile = true
+
+[[files]]
 file = "mods/common-storage-lib.pw.toml"
 hash = "973d189eb0bb8a514bebc50e78bdbcc5f9e7b3d4869b3a9718ca63ca3afff215"
 metafile = true
@@ -7111,6 +7180,11 @@ metafile = true
 [[files]]
 file = "mods/curios.pw.toml"
 hash = "36debf7653e95a855b4fedacc19027cf2e01960fc0b6d55ef2ffbffbcb455690"
+metafile = true
+
+[[files]]
+file = "mods/default-options.pw.toml"
+hash = "a6967d761dde867ccc1af53dc9f4e530eb9917a9cb21d0fc15708e8cd2c0f2ba"
 metafile = true
 
 [[files]]
@@ -7754,6 +7828,11 @@ hash = "b66eafdfececfbf620287485b229d72ae613dc4766e23879e590bb8508acfc4a"
 metafile = true
 
 [[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "0072e26c15b5e885df169cfe7ae8268cf73d47da68b59de05c55fb1e1062e51a"
+metafile = true
+
+[[files]]
 file = "mods/sizeable-foliage.pw.toml"
 hash = "4e49b2d2107e2c6462d90e094c8a655eb4e6b4533a617ac1e233b6414092435f"
 metafile = true
@@ -7870,12 +7949,12 @@ metafile = true
 
 [[files]]
 file = "mods/whimsybarista.pw.toml"
-hash = "6244cea95da64cca46e23283658c7fa4429a2fd932ec675fe7ee4e703dd55f57"
+hash = "e5a70098cad524bb52b314b55bfa9a3c85ecc5546d202c8958ad5ab8fa60ee87"
 metafile = true
 
 [[files]]
 file = "mods/whimsybuckaroo.pw.toml"
-hash = "35e81c617148e8cd95c500f2735155f994b8e8959ebc378c348b98eb037474cf"
+hash = "f4929dc6a62cdd5210e9fa2fac90f5a0b332feea72ce8036849034ae0ebfb544"
 metafile = true
 
 [[files]]
@@ -7890,7 +7969,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "aabd52ce15b367c86bc227262e70322b2fd5a06ca1116d1ec54322da51da36d7"
+hash = "b9f2ab3fcb6bc45634269b9e10a927094a7d8c9d237234ad32f6179ae9a182bc"
 metafile = true
 
 [[files]]
@@ -7900,7 +7979,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsymuseum.pw.toml"
-hash = "226b5629ef2b6b2d4e3ded5d4e4c9e864141823a1ec646a98eec3b0e71244fec"
+hash = "14f145ea0f0d78b69de17ffe8141c03ce908ab009ee188498910f65833d6f72d"
 metafile = true
 
 [[files]]
@@ -7915,7 +7994,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsypost.pw.toml"
-hash = "0b89ec52160cf06f07cd7b9174296c3bd793643448ee9b3f620bedc2076dfb2a"
+hash = "5fe1ddfa51670c4ed731beb5e24aadf4cc73bd7515b773ea1e590d2d03995b9b"
 metafile = true
 
 [[files]]
@@ -8016,4 +8095,14 @@ metafile = true
 [[files]]
 file = "mods/zerocore.pw.toml"
 hash = "b51c9c50edbb8a8ef8823160e2cb5d6b1d20c06c5b86dc2d3541c456b8962ab3"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "49a78441f92ca290d17cbbb288c96e058f5cf34950b459eef79f92d002d7b80a"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+hash = "dd2b23fc7c9523117c44e01d6b4ad918bb9a2d63e32d886e39bfc480dad84956"
 metafile = true
