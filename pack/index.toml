@@ -7944,17 +7944,17 @@ metafile = true
 
 [[files]]
 file = "mods/whimsy4h.pw.toml"
-hash = "3bdd40ad456ce8eb7a2214212efb0f8769aebad19e65783669e69e3cbdb21553"
+hash = "e91cdada88e0654160877a97c551cd185fdd02dc2c812f74645adcabf13d8d2e"
 metafile = true
 
 [[files]]
 file = "mods/whimsybarista.pw.toml"
-hash = "e5a70098cad524bb52b314b55bfa9a3c85ecc5546d202c8958ad5ab8fa60ee87"
+hash = "8eee560836bfdcb674b3e6aaf31fab962e4e1eec14194be971ba600b688852e2"
 metafile = true
 
 [[files]]
 file = "mods/whimsybuckaroo.pw.toml"
-hash = "f4929dc6a62cdd5210e9fa2fac90f5a0b332feea72ce8036849034ae0ebfb544"
+hash = "527cae96eb7ced668d064f194826c04bae6712a7d63905700fba55878137906c"
 metafile = true
 
 [[files]]
@@ -7969,7 +7969,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "b9f2ab3fcb6bc45634269b9e10a927094a7d8c9d237234ad32f6179ae9a182bc"
+hash = "876ac5811107cad8285208bf499b03f114513804cd4929a625722bff849ddcf0"
 metafile = true
 
 [[files]]
@@ -7984,7 +7984,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsynature.pw.toml"
-hash = "47124798610fb32a778e3c431cb0fa6770c51010cf93d2b32a44d3cd19e22e5d"
+hash = "4ca0123c0481bdc3d955b70ac247cd9de31df9fd942d1a81ee6409533c8f27e5"
 metafile = true
 
 [[files]]
@@ -7994,7 +7994,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsypost.pw.toml"
-hash = "5fe1ddfa51670c4ed731beb5e24aadf4cc73bd7515b773ea1e590d2d03995b9b"
+hash = "37a9a716694c9bcd4b01b4ea6bd4bf938f88d6472337b0caf91725630529e26e"
 metafile = true
 
 [[files]]

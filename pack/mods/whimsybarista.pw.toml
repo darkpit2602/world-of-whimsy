@@ -1,8 +1,8 @@
 name = "Whimsy Barista"
-filename = "whimsybarista-1.1.0.jar"
+filename = "whimsybarista-1.2.0.jar"
 side = "both"
 
 [download]
-url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsybarista-v1.1.0/whimsybarista-1.1.0.jar"
+url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsybarista-v1.2.0/whimsybarista-1.2.0.jar"
 hash-format = "sha256"
-hash = "6dc7cf303c1070b2a0d568460099be981fae74a69f54b4a0dfb6a25dbffa9382"
+hash = "5962def5af4924948173e7d0cf0b66d0ebb160c3272d3bcd1d418800f09bad51"
