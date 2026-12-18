@@ -51,7 +51,7 @@ abilitiesData:
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 2.5
                     # Maximum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
-                    maxThresholdValue: 1.7976931348623157E308
+                    maxThresholdValue: 5.0
                     # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
                     minInitialValue: 1.0
                     # Minimum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
@@ -59,7 +59,8 @@ abilitiesData:
                     # Type of mathematical operation used to calculate the stat's value based on the ability level.
                     scalingModel: relics:multiplicative_base
                     # Value the stat reaches when both the stat quality and ability level are at their maximum.
-                    targetValue: 9.99875
+                    # 2026-12-18 relic cap: was 9.99875, now 5.0 (cap at twice the best start (2.5)). Hard limit set too. See docs/balance/relic-caps-2026-12.md
+                    targetValue: 5.0
                 ignite:
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 2.0

@@ -51,7 +51,7 @@ abilitiesData:
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 5.0
                     # Maximum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
-                    maxThresholdValue: 1.7976931348623157E308
+                    maxThresholdValue: 10.0
                     # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
                     minInitialValue: 2.5
                     # Minimum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
@@ -59,7 +59,8 @@ abilitiesData:
                     # Type of mathematical operation used to calculate the stat's value based on the ability level.
                     scalingModel: relics:multiplicative_base
                     # Value the stat reaches when both the stat quality and ability level are at their maximum.
-                    targetValue: 30.0075
+                    # 2026-12-18 relic cap: was 30.0075, now 10.0 (cap at twice the best start (5.0)). Hard limit set too. See docs/balance/relic-caps-2026-12.md
+                    targetValue: 10.0
                 stun:
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 0.5

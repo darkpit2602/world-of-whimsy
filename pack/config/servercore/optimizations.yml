@@ -1,0 +1,22 @@
+# ServerCore 1.5.19 optimizations for World of Whimsy (server only).
+#
+# ServerCore calls these "optimizations that don't have full vanilla parity", so every one is OFF:
+# we only use ServerCore for its dynamic distances (see config.yml). Read once at start-up (restart to change).
+# Keys and defaults from ServerCore's OptimizationConfig (1.5.19).
+
+# Off (ServerCore's default is on). Would make maps only update loaded chunks, and skip some chunk loads
+# for bees, villagers, path finding and sculk: small behaviour changes.
+reduce-sync-loads: false
+
+# Off (ServerCore's default is on). Would refresh the list of ticking chunks once a second instead of every
+# tick, so a newly loaded chunk can start ticking up to a second late (Create, farms, chunk loaders).
+cache-ticking-chunks: false
+
+# Off (default). Caches command block commands. Not needed.
+optimize-command-blocks: false
+
+# Off (default). Mobs from one biome could spawn a few blocks into the next.
+fast-biome-lookups: false
+
+# Off (default). Would skip vanilla's second fluid random tick (lava lighting fires etc.).
+cancel-duplicate-fluid-ticks: false

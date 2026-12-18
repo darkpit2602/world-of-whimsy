@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "UTU",
+    "TPT",
+    "U U"
+  ],
+  "key": {
+    "U": {
+      "item": "antarchy:uranium_ingot"
+    },
+    "T": {
+      "item": "antarchy:titanium_ingot"
+    },
+    "P": [
+      {
+        "item": "antarchy:emperor_scorpion_stinger"
+      },
+      {
+        "item": "antarchy:hercules_horn"
+      }
+    ]
+  },
+  "result": {
+    "id": "antarchy:ultimate_leggings",
+    "count": 1
+  }
+}

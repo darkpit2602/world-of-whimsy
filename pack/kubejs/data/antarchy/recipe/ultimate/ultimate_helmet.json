@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "TUT",
+    "TPT"
+  ],
+  "key": {
+    "U": {
+      "item": "antarchy:uranium_ingot"
+    },
+    "T": {
+      "item": "antarchy:titanium_ingot"
+    },
+    "P": [
+      {
+        "item": "antarchy:emperor_scorpion_stinger"
+      },
+      {
+        "item": "antarchy:hercules_horn"
+      }
+    ]
+  },
+  "result": {
+    "id": "antarchy:ultimate_helmet",
+    "count": 1
+  }
+}

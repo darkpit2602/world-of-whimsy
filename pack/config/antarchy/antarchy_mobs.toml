@@ -1,0 +1,15 @@
+# World of Whimsy boss health (2026-12-18, Juan): "lets only change health for now", so short fights last a little longer.
+# Only the health of these three is changed. Antarchy fills in every other key with its default on first launch.
+# Measured fights: docs/balance/boss-health-2026-12.md (repo).
+
+[nightmare]
+	# 2026-12-18, netherite: 180 -> 230
+	health = 230.0
+
+[brutalfly]
+	# 2026-12-18, netherite: 200 -> 300
+	health = 300.0
+
+[basilisk]
+	# 2026-12-18, netherite: 150 -> 300
+	health = 300.0

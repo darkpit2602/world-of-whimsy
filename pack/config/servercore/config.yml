@@ -1,0 +1,125 @@
+# ServerCore 1.5.19 for World of Whimsy (server only).
+#
+# We use ServerCore for ONE thing: its dynamic distances. When the server lags it trims the simulation
+# distance, then the view distance, and puts them back when it's quiet, so players see a nearer fog line
+# and far farms pause instead of everyone rubber-banding. Everything else is off or at vanilla values.
+# Plan: workspace/server-performance/PLAN.md, option S5. Start-up notes: docs/server/STARTUP.md.
+#
+# Keys and defaults were read from ServerCore's source for 1.5.19 (branch ver/1.21.1, MainConfig and the
+# config/data interfaces). Most of this file reloads with /servercore reload; optimizations.yml needs a restart.
+# ServerCore may rewrite this file on the server with its own comments; the values stay the same.
+
+features:
+  # Off (default). Would stop players walking into chunks that aren't loaded yet. Vanilla lets them.
+  prevent-moving-into-unloaded-chunks: false
+  # 300 s = vanilla's 6000-tick autosave.
+  autosave-interval-seconds: 300
+  # 40 and 0.5 are vanilla's own experience-orb merge values.
+  xp-merge-fraction: 40
+  xp-merge-radius: 0.5
+  # 0.5 is vanilla's item merge radius.
+  item-merge-radius: 0.5
+  lobotomize-villagers:
+    # Off (default). Would make villagers stuck in 1x1 cells tick less: changes trading halls.
+    enabled: false
+    tick-interval: 20
+
+dynamic:
+  # ON: this is the reason ServerCore is in the pack.
+  enabled: true
+  # It checks once a second. Over 50 ms per tick (target + 5) it trims a setting; under 40 ms (target - 5)
+  # it puts one back. 50 ms is where TPS starts dropping below 20.
+  target-mspt: 45
+  # Starting values for the settings below that we don't let ServerCore move.
+  # CHUNK_TICK_DISTANCE 10 is wider than vanilla's own 8-chunk spawning and random-tick range, so it changes
+  # nothing. MOBCAP_PERCENTAGE 100 = vanilla mob caps.
+  # View and simulation distance are left out on purpose: listing them here would override server.properties.
+  default-values:
+    CHUNK_TICK_DISTANCE: 10
+    MOBCAP_PERCENTAGE: 100
+  # What gets trimmed when it lags, in this order (and put back in reverse order).
+  # We took out ServerCore's default chunk-tick-distance and mob-cap steps: mob caps stay vanilla.
+  #
+  # IMPORTANT: each "max" must be the same number as the server's own setting (server.properties, or
+  # SIMULATION_DISTANCE / VIEW_DISTANCE in jarvis's compose.yaml). ServerCore starts counting from "max",
+  # not from the server's value, so a mismatch makes the first step jump. If you change the server's
+  # distances (PLAN.md S4: view 10 -> 8), change the max here too.
+  dynamic-settings:
+    # Simulation distance 6 -> 4, one chunk every 15 s. Farms and mobs more than 4 chunks from a player
+    # pause while it lags.
+    - setting: SIMULATION_DISTANCE
+      max: 6
+      min: 4
+      increment: 1
+      interval: 15
+    # Then view distance 10 -> 6, one chunk every 60 s (each change resends chunks to every player, which
+    # costs upload bandwidth, so it moves slowly).
+    - setting: VIEW_DISTANCE
+      max: 10
+      min: 6
+      increment: 1
+      interval: 60
+
+breeding-cap:
+  # Off (default): no limit on breeding. Animal raising (Whimsy 4H, Buckaroo) needs normal breeding.
+  enabled: false
+  villagers:
+    limit: 32
+    range: 64
+    unlimited-height: false
+  animals:
+    limit: 32
+    range: 64
+    unlimited-height: false
+
+mob-spawning:
+  # All four "enforce-mobcap: false" = vanilla: zombie reinforcements, portal piglins, spawners and the
+  # Infested effect spawn as they always do.
+  zombie-reinforcements:
+    enforce-mobcap: false
+    additional-capacity: 32
+  nether-portal-randomticks:
+    enforce-mobcap: false
+    additional-capacity: 32
+  monster-spawners:
+    enforce-mobcap: false
+    additional-capacity: 32
+  infested:
+    enforce-mobcap: false
+    additional-capacity: 32
+  # Empty on purpose. Any category listed here has its mob cap, spawn interval and despawn distance
+  # overwritten by ServerCore. With none listed, the vanilla values (and any other mod's changes) stay.
+  categories: []
+
+commands:
+  # Admin commands (ops only): /servercore status shows the current distances, /mobcaps the mob caps.
+  # They don't change anything by themselves, and they're handy when checking lag.
+  status-enabled: true
+  mobcaps-enabled: true
+  colors:
+    primary: dark_aqua
+    secondary: green
+    tertiary: aqua
+
+activation-range:
+  # OFF. Activation range skips ticks for entities far from players. It can freeze Create contraptions,
+  # Sable airships and mod animals (Whimsy Nature, 4H, Buckaroo), so it stays off. Don't turn it on.
+  enabled: false
+  # The rest only matters when it's on. The custom types are emptied so nothing here can apply.
+  tick-new-entities: true
+  use-vertical-range: false
+  skip-non-immune: false
+  villager-tick-panic: true
+  villager-work-immunity-after: 20
+  villager-work-immunity-for: 20
+  excluded-entity-types:
+    - minecraft:hopper_minecart
+    - minecraft:warden
+    - minecraft:ghast
+  default-activation-type:
+    activation-range: 16
+    tick-interval: 20
+    wakeup-interval: -1
+    extra-height-up: false
+    extra-height-down: false
+  custom-activation-types: []

@@ -1,0 +1,61 @@
+# World of Whimsy boss health (2026-12-18, Juan): "lets only change health for now", so short fights last a little longer.
+# Only health_multiplier is changed, for these nine bosses. Damage, armour, damage limits and range stay the mod's own.
+# Cataclysm fills in every other key with its default on first launch. Coralssus has no settings here: its health is in
+# kubejs/startup_scripts/boss_health.js. Measured fights: docs/balance/boss-health-2026-12.md (repo).
+# The multiplier is new health / the mod's own health, 1.0 being the mod's own boss.
+
+[mobs]
+
+	[mobs.amethyst_crab]
+
+		[mobs.amethyst_crab.combat_config]
+			# 2026-12-18, diamond: health 200 -> 280
+			health_multiplier = 1.4
+
+	[mobs.ender_golem]
+
+		[mobs.ender_golem.combat_config]
+			# 2026-12-18, diamond: health 150 -> 220
+			health_multiplier = 1.4666666667
+
+	[mobs.kobolediator]
+
+		[mobs.kobolediator.combat_config]
+			# 2026-12-18, diamond: health 180 -> 280
+			health_multiplier = 1.5555555556
+
+	[mobs.aptrgangr]
+
+		[mobs.aptrgangr.combat_config]
+			# 2026-12-18, diamond: health 160 -> 250
+			health_multiplier = 1.5625
+
+	[mobs.prowler]
+
+		[mobs.prowler.combat_config]
+			# 2026-12-18, diamond: health 160 -> 250
+			health_multiplier = 1.5625
+
+	[mobs.leviathan]
+
+		[mobs.leviathan.combat_config]
+			# 2026-12-18, boss tier: health 400 -> 550
+			health_multiplier = 1.375
+
+	[mobs.ignis]
+
+		[mobs.ignis.combat_config]
+			# 2026-12-18, boss tier: health 450 -> 600
+			health_multiplier = 1.3333333333
+
+	[mobs.maledictus]
+
+		[mobs.maledictus.combat_config]
+			# 2026-12-18, boss tier: health 420 -> 500
+			health_multiplier = 1.1904761905
+
+	[mobs.scylla]
+
+		[mobs.scylla.combat_config]
+			# 2026-12-18, boss tier: health 390 -> 460
+			health_multiplier = 1.1794871795

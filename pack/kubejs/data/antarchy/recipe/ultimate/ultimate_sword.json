@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " U ",
+    "PT ",
+    " N "
+  ],
+  "key": {
+    "U": {
+      "item": "antarchy:uranium_ingot"
+    },
+    "T": {
+      "item": "antarchy:titanium_ingot"
+    },
+    "P": [
+      {
+        "item": "antarchy:emperor_scorpion_stinger"
+      },
+      {
+        "item": "antarchy:hercules_horn"
+      }
+    ],
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "id": "antarchy:ultimate_sword",
+    "count": 1
+  }
+}

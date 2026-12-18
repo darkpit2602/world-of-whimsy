@@ -15,8 +15,9 @@ Juliet's picks:
      Ultimate armour 6/11/9/6 (32), toughness 18, KB 0.6, free Prot/Fire/Proj/Blast Prot V
                  -> 4/9/7/4 (24), toughness 16, KB 0.4, no free enchantments
      Battle Axe 55 -> 18
-     Big Bertha 62, Kraken's Grasp 40, Royal Guardian sword 111, Royal battleaxe 151, Royal armour: unchanged
+     Big Bertha 62, Kraken's Grasp 40, Royal battleaxe 151, Royal armour: unchanged
      (they need Antarchy bosses; the King has 3,400 hp and 30 armour)
+     Royal Guardian sword 112 -> 77 (2026-12-18, Juan: melee at about 150 a second, ranged at 126 to 130)
 5. Missile squid and Dorrie: kept.
 6. Guns: Anvil Cannon 30 -> 20 per shot (each shot uses up an anvil, so it out-hits a Boss sword per shot).
    R.P.O. Launcher, Squidzooka, rays and gravity gun unchanged (they need Elythia titanium/uranium now).

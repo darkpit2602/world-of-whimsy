@@ -39,3 +39,8 @@
 [anvilCannon]
 	# 30 -> 20. Every shot uses up an anvil (31 iron), so it hits harder per shot than any Boss sword
 	impactDamage = 20.0
+
+[royalGear]
+	# 112 -> 77 tooltip (2026-12-18, Juan: melee at about 150 a second at tier 6, full-set ranged at 126 to 130; it was 207).
+	# Waited for the Royal ranged gear: docs/balance/ranged-trinkets-and-set-bonuses.md
+	guardianSwordAttackDamage = 76.0

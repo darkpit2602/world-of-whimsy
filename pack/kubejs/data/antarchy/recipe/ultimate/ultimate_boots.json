@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "UPU",
+    "T T"
+  ],
+  "key": {
+    "U": {
+      "item": "antarchy:uranium_ingot"
+    },
+    "T": {
+      "item": "antarchy:titanium_ingot"
+    },
+    "P": [
+      {
+        "item": "antarchy:emperor_scorpion_stinger"
+      },
+      {
+        "item": "antarchy:hercules_horn"
+      }
+    ]
+  },
+  "result": {
+    "id": "antarchy:ultimate_boots",
+    "count": 1
+  }
+}

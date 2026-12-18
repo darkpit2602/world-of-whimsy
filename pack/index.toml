@@ -201,8 +201,12 @@ file = "config/antarchy/antarchy_misc.toml"
 hash = "640f2fb771696d20ae357f4349e4bc0e323d44b1c0c4330d6c18facae4e3d8ce"
 
 [[files]]
+file = "config/antarchy/antarchy_mobs.toml"
+hash = "1e5b586a6d9c5211b7d3820d498c6223eb4e9660aea609537d2dc0213df69213"
+
+[[files]]
 file = "config/antarchy/antarchy_tools.toml"
-hash = "915095e71146ffbd6837a28839a47da4cc762f17b394f6fd239fd9e75918eb9f"
+hash = "9883a259a9005f22d8f1fdfe9369a3768b5f629cfcbf99430a6c87f478533bcb"
 
 [[files]]
 file = "config/apotheosis/apothic_attributes.cfg"
@@ -851,6 +855,10 @@ hash = "865a366143df5f4d92941058c823ea48deb8445f6444b45e870331b16a444f0f"
 [[files]]
 file = "config/carryon-common.toml"
 hash = "2ff3600c0e0b6e38c1d90888a83e0ebf28b87e141d83f03af6edf1e9b04537ef"
+
+[[files]]
+file = "config/cataclysm-common.toml"
+hash = "f708f74ccb5faff70b32d9085adcd170084b25b3e2dd6bd6a16f58bd13c6e288"
 
 [[files]]
 file = "config/chefsdelight-common.toml"
@@ -1675,19 +1683,19 @@ hash = "23c7d303531d3400737f2c5f7c37a19628fd80627c4d3ffaa5d1a16d795dfe2d"
 
 [[files]]
 file = "config/relics/relics/ghostly_mantle.yaml"
-hash = "0a4a632cd9e316e6c2ae6bdfcff53531cb5abe686ff73436e6932f2eeeef2d2a"
+hash = "c74182357de4bbaecb7d9f8dec29570446708a6af41512cc74cff2cfc2644c4f"
 
 [[files]]
 file = "config/relics/relics/glitchy_mantle.yaml"
-hash = "fa918bc1bd34f2cf3301eb2b6cda5551e864282869c51562332da80a64d14dba"
+hash = "8d1a3c25f5ea4853df11b7d3f0b6339b08856d7915e665020a3b349b503cefc3"
 
 [[files]]
 file = "config/relics/relics/hunting_belt.yaml"
-hash = "145810047a6b88dceb0ce6c8646ac5c5f88d3ef707bff9e185d145e03b790e81"
+hash = "f86928e453c45728759ceeff4937080dfc6ed606ed9cd1f14cc2d556757cb704"
 
 [[files]]
 file = "config/relics/relics/jellyfish_necklace.yaml"
-hash = "90137355799d3266c8bb1c559295b6dc050071b9984f0f65602bd55ebbfa349b"
+hash = "88b2759c736edb91b56e904745b27a040f3cddf515e4d8dece183da1fbc7abd0"
 
 [[files]]
 file = "config/relics/relics/kinetic_belt.yaml"
@@ -1695,43 +1703,43 @@ hash = "f8698432a2e761b3d5a00c571c728379f323e073173d46c8be32aad3785d9de0"
 
 [[files]]
 file = "config/relics/relics/leafy_mantle.yaml"
-hash = "3613eaba66e5a6a1e5051df82859bb59a0f2d137b04ae9702b6999ff69070c0d"
+hash = "b116c94a4fbc08b440dda7a22c6064e2d1753898e5787d734536d9ae33e54912"
 
 [[files]]
 file = "config/relics/relics/midnight_mantle.yaml"
-hash = "d1c21118f1e847446b1591add02214b57b6916cdb5aa7ac51c9e8c069da6e1ab"
+hash = "80a0a2d79850f674c8d79cdf52411b5d00ba07793ef87c094c38d65dc6742f1c"
 
 [[files]]
 file = "config/relics/relics/piglin_mask.yaml"
-hash = "2afb453aa11f56c5bbf7c87418a99c8ec5e44bfc6cd568232a4aed026763480e"
+hash = "1504c606012ecbdabc4bd9c9eadc575ec54f2a0aa0488c9da25fe02de2300983"
 
 [[files]]
 file = "config/relics/relics/reflective_necklace.yaml"
-hash = "63833ed9712e78da7c0e50eaad30817953d6a707965dfed1cd61cda8189b7b59"
+hash = "3aab55f0aa93ace33c46351326eceb967cbd1ecca70af22a9f1ada9f4a56d003"
 
 [[files]]
 file = "config/relics/relics/rider_flute.yaml"
-hash = "a6cda82ae20f018127583cdddd28a60fc53098bb283d711e40f5b564321d2b8b"
+hash = "f0eabcf96a26749180567da580914e868a6faaf7e6059506a66becc5f9ec781e"
 
 [[files]]
 file = "config/relics/relics/ring_of_the_seven_deadly_sins.yaml"
-hash = "1ee5ab0be0649e7629a849830d0951146de2e9760a15ecb62350fd7971a72faa"
+hash = "201221fbf08fdeefc426ae152ac7d62d788e922f279d715c041c019dd27ab5ed"
 
 [[files]]
 file = "config/relics/relics/roller_skate.yaml"
-hash = "a22ef162c967758a48a3b5ebfbb6f6c94ce3c20e8d7cf9750ce5e3a7399d607a"
+hash = "0c9a0d622a2520ff7d3c63333a88f6f46023d1498557f8483d1a66e0af6fd5d1"
 
 [[files]]
 file = "config/relics/relics/shield_of_retaliation.yaml"
-hash = "d18144f65446bcdeccfa962a4c8691030e3bc5d7a7eb967ed10b5ffcd113d749"
+hash = "f3d76cbacc4c305f3050053b4d13376fe4aaea3a3652f7672a5f3cbfce1794b5"
 
 [[files]]
 file = "config/relics/relics/sphere_of_self_sacrifice.yaml"
-hash = "ea03215cec2e6f109a0cda1a41a4152f880e67cdc86bf591b90665061836a674"
+hash = "35fffb380f5963ef6ae5e97b2d578edf199959986e0fca7e9feaaa0b6cb17ebd"
 
 [[files]]
 file = "config/relics/relics/springy_boot.yaml"
-hash = "4b52c00c53bdef848fd1fbe083335ca54d5759dcb54cbf3e4bddc01b78c38b7f"
+hash = "832792ec79f6a6adbc6aa20444db5a1b180d7fbe67dd44916676f2e8c01b11fa"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/glyph_multicast.toml"
@@ -1739,63 +1747,63 @@ hash = "1fbef113921700cb95768f8c25cd28c03ef3814c146592cac08567319169cc4c"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/architects_staff.yaml"
-hash = "1f5583c658895b84b4f3345ab7e1c76fc1162ed2884833522f27db2582d259b7"
+hash = "3c858989f1eaf4721704820a750f78f7be5cc2d37cc85b4ffd22848b1cf92431"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/archmage_glove.yaml"
-hash = "1c85e09b783d328f040d5873119d61fbb128edaa4a2922b33d8a2998018cbe4a"
+hash = "bae5c4be2fc056287070b182e0584e46a5a4a258b2c9fd7dd2425300499d6034"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/ballistarian_bracer.yaml"
-hash = "81f763d38ee07230a0d108e1357bd9d979657da8b69ce349b627ad836ddf306e"
+hash = "b4d7ec4a4d5ef87b0365e519fcbbc17e6a17c71dc983d88fca361c310733fc6c"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/cloak_of_concealment.yaml"
-hash = "704d7390bf27fc2bd716deab5b02cc8c469632e0989e77c4066812dbbf6aa56c"
+hash = "b139786450b7844382fc60de9ad816f5fd7e7b5fdaeadf7f49875dd1609e06c0"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/emblem_of_assault.yaml"
-hash = "332270c19d9ab762f677ecb4e37093859ef30b1befe68b9f934653d18c91d2b9"
+hash = "57d13a91951a70e0ca32ac02bf07bbbe28185f07b9d057703d080a33e0d632e1"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/emblem_of_defense.yaml"
-hash = "aef774dab64929953fe228ba60cbe0c85d28fbbd48cf02a2a3873c023526f5fe"
+hash = "5e1b56bcadb96470c554705e7363588c68f5b1089c4cb70f1865dec59040ccd7"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/emblem_of_devotion.yaml"
-hash = "0918c8a11904c142a76b56f28e0fa5cf37ac5be8db09a5b059fc71a613f3991e"
+hash = "74629d969ae0e7938afd8d7d366c7970a887d901cc07498ba63b1bd96de09cd8"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/flaming_bracer.yaml"
-hash = "fd77f96793410f020ba0a58ef384f1731362b0e9c018f856328395429501fedb"
+hash = "1a9b69db67ef4d2da1b8833916aec7899e671c989e4ca4b88b192aa4b4bacf83"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/horn_of_the_wild_hunter.yaml"
-hash = "b48a5b1f2d37a6b0d21a06d521eb780b7bfda1b444ae9723307c819fd96f0300"
+hash = "ca6b3842fe9023bfcd04906f93835c6b7bf1e66e2ae4d6ef03e591192a1dbdef"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/illusionists_mantle.yaml"
-hash = "7516563442d0d97d85cfb834b6c8b717ec5f45ae58465dc1c3414335415b3e84"
+hash = "0475e997059b011e9636db3b1d3dade40ff99afdfe191d57773d47a2166e36be"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/mana_ring.yaml"
-hash = "f3e0fa18e3a5e09825c44c3575f3e5e2e6a1ba80cedef2dd1d864a2c2bd6bc3c"
+hash = "670775434d49b45ef7e4a10f33b44a2193b274df604072013518aa2ab630192f"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/quantum_bubble.yaml"
-hash = "a2582ea51cc9c3a76adb132b8a254232505029e283b34d69370b7ad81f1fe2d3"
+hash = "c5f9700c5299758c87f461fd6639967aff74b12b399f434b7030537504db0fe4"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/ring_of_last_will.yaml"
-hash = "507ea849a024fd186516b077b5dbd6f2236f8611170783cf23c09e0c3f159873"
+hash = "5991dcfb637583e28d9a502de8075889438a326ea27e75896453eada256741df"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/ring_of_thrift.yaml"
-hash = "c11fbc910926031efb7f13243c3677e02623e83bd6f6b9aa07af84496218df15"
+hash = "419c8abf25adb243dceddb3f893a2752806b871a52cf21701ef09519752cfc30"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/spiked_cloak.yaml"
-hash = "cf380cfd7a84967089d64eafbf8f086ccfa154cbeb046197560fbfc01cd1975b"
+hash = "a9acab4d8fd95c892385c09eb7e91b07f6cdcd7d7b6b7630f09d14ed582c4f01"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/staff_of_the_spectral_walker.yaml"
@@ -1803,15 +1811,15 @@ hash = "055d1dffae9508e81c9ab41fc906a9a7766524cad9960f09363b3e956b81a50d"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/whirling_broom.yaml"
-hash = "1deb5d0f1bca97afa6df9d3c76a61743434fbc1f4ec950bacf9b80c98dea9c8b"
+hash = "5aebf3fab3bf98c8b65fc79c1f8ae043472112b6cd9d9e98e32bc4e35a0d98ad"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/whirlisprig_petals.yaml"
-hash = "186388612eea8267871037e8f62672ee4cae076d44596b970f2db535b2454179"
+hash = "4b3fb4e6e63aa12e424525c7d7abc90b254cdd851dd45db0a35aecc096cfbf66"
 
 [[files]]
 file = "config/reliquified_ars_nouveau/relics/wing_of_the_wild_stalker.yaml"
-hash = "43d0e5684643fd067954772bc1c8d64d4d77f9cf944da3ac30db9a7e49aa6c8c"
+hash = "42316c5829b8b449eeec0aef7c38217d56324c9aa736114fee35c777c2cb36e6"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -1854,12 +1862,20 @@ file = "config/serilum/doubledoors.json"
 hash = "ae85d0e91ab0306f2d536cfb1bb6d114f94c385aa466d62de7ba20d2c4bdb8ea"
 
 [[files]]
+file = "config/servercore/config.yml"
+hash = "e81d0dfbfb510e175e14a916a619bdf1261365d03b4167e73122bbb13aabf41d"
+
+[[files]]
+file = "config/servercore/optimizations.yml"
+hash = "8fe759d856feec239a37b9e255c42278ed72556f860ca3f1ee0672335908d702"
+
+[[files]]
 file = "config/simplebackups-common-experimental.toml"
 hash = "4e7ff94966f5694fc27eefa40b9ac44da666b7c335b465a2255b4b9ecdd0e15b"
 
 [[files]]
 file = "config/simplebackups-common.toml"
-hash = "2cd9729d16d07b871484f85576778c02d48827726139882b76d2cb3d25c00d49"
+hash = "5f37315b2396e7c2d2ff6e4064de6343b957ed459731b1fe757d97b7bf5a6a72"
 
 [[files]]
 file = "config/simplebackups-server.toml"
@@ -2075,7 +2091,7 @@ hash = "3dd8f5f824505761dc0596d9195950a1f568200c9835fd37344f2e20518d3f37"
 
 [[files]]
 file = "defaultconfigs/irons_artifice-server.toml"
-hash = "d84520befc70c2f6f61b259e712554f42b805022bfaa0a8c1d1cf94edf9cb9a7"
+hash = "dbaceab764154bc505f96521b9378f1aed691b3437831ec9c1a0682563d10c9b"
 
 [[files]]
 file = "defaultconfigs/naturalist-server.toml"
@@ -2376,6 +2392,26 @@ hash = "e669f5f71ffcd476e570cf7b20fd6800aa5c975d43ccafbc07c498bec516125a"
 [[files]]
 file = "kubejs/data/antarchy/neoforge/biome_modifier/ores_in_overworld.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/antarchy/recipe/ultimate/ultimate_boots.json"
+hash = "d6494b640d4db01ad02e0f0be5190563efffb63ce2965216f8a26bb4e4b46420"
+
+[[files]]
+file = "kubejs/data/antarchy/recipe/ultimate/ultimate_chestplate.json"
+hash = "c1fd610208535de16904400f969ea0f633aa44e5fa29e94afec48862b892d9a8"
+
+[[files]]
+file = "kubejs/data/antarchy/recipe/ultimate/ultimate_helmet.json"
+hash = "a02fb4b147bdfa503ae870f551b53f819c7103aef1f9fdf4e7dc3631fbca2a2e"
+
+[[files]]
+file = "kubejs/data/antarchy/recipe/ultimate/ultimate_leggings.json"
+hash = "362b1ae45dc15c3fc945f84033ae8da5b119631cdaba3f7f8cf48ff3280442ec"
+
+[[files]]
+file = "kubejs/data/antarchy/recipe/ultimate/ultimate_sword.json"
+hash = "59216d13121ef4dd848a6bb91b3fc71143065a9fdcb7b997d2454746929237ff"
 
 [[files]]
 file = "kubejs/data/antarchy/tags/block/duplicator_tree_blacklist.json"
@@ -6751,7 +6787,7 @@ hash = "7f930b022d24b1c26620757498baa4ce0ebc68025916d643f552f44bdd042620"
 
 [[files]]
 file = "kubejs/notes/antarchy_balance.txt"
-hash = "6cbb242cc28c24a30a36c46e89f239d1e4e6166655b67004104ce95f7862b6e7"
+hash = "553f1f40f88c873a97ee1117a0e186ce3c8f1a97ab159995a3b3f15adebadf18"
 
 [[files]]
 file = "kubejs/notes/irons_artifice.txt"
@@ -6848,6 +6884,10 @@ hash = "6e7cc92d678538774b4140a05a793785213bcf91d8efdec3ff8ff44e297ca840"
 [[files]]
 file = "kubejs/startup_scripts/boss_eyes.js"
 hash = "0a7e93dda89b0975d9dbc820383c4621a40cc94055e1dd6c277d7e020f307494"
+
+[[files]]
+file = "kubejs/startup_scripts/boss_health.js"
+hash = "1454c53d63f3636b2f15e149d65037e8c5d4cbd5f350e60c3e0942c89301e9d5"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
@@ -7024,7 +7064,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
-hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
+hash = "d9f912d43efb74c5ed07a3a9ef1cb078cec2bcdf369e05637d698e84f1fb67d6"
 metafile = true
 
 [[files]]
@@ -7663,11 +7703,6 @@ hash = "607da40a1b301721af35c07c3ee5eb06f82c2a13722037d0cd7d2584ab2dbe57"
 metafile = true
 
 [[files]]
-file = "mods/no-more-axolotl-despawns.pw.toml"
-hash = "3e6c5046d199fae9a9075428d883e24c66742582aa485255f79753a6a541e1bd"
-metafile = true
-
-[[files]]
 file = "mods/notenoughrecipebook.pw.toml"
 hash = "6df80014ec12832c5627e60f7c916e0cb8a9d8dbb3f7c4ff863de3a6e39957aa"
 metafile = true
@@ -7813,6 +7848,11 @@ hash = "c2b5169956a1dae62fc42a8fe2f5194bad2f9493fe0171a8399c23f2b23adf0c"
 metafile = true
 
 [[files]]
+file = "mods/servercore.pw.toml"
+hash = "33454564d216f62d011ac78fc0aa2a49977ac1161f10f4accb1d33a9934969df"
+metafile = true
+
+[[files]]
 file = "mods/shatterbyte-lib.pw.toml"
 hash = "3f552bbdc42f07fd7d5695ced1d27d774af63cff5460be45817939e5f8e4f9de"
 metafile = true
@@ -7949,7 +7989,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsy4h.pw.toml"
-hash = "8e34b4ee7cb9e2756a6568f73c6d00a8fbbf684ca1e3f5f56f88d8e467156f58"
+hash = "e16c91261df5704006f3c1e5c16c03eadbf9db4044008d93f158900fe1980d40"
 metafile = true
 
 [[files]]
@@ -7964,7 +8004,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsychristmas.pw.toml"
-hash = "754a766b3b791b259d0c9cd7ea9375cefd4dbacd3aa6e5cbd8b6b115a7b65f10"
+hash = "23d58541351b9617287c8330cae5ee074d9da1a5e1058ecec7a6850625eade16"
 metafile = true
 
 [[files]]
@@ -7974,12 +8014,12 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "458b7fc08ef79ac1314d4a6e567805c25bc22ae1f69b45a8fbcf503e98f976c2"
+hash = "8644253daa15bf310eecc4aebffeb82103fe028dc7500987de7890daea859d0f"
 metafile = true
 
 [[files]]
 file = "mods/whimsymobs.pw.toml"
-hash = "6179f93ca5349713191837703e189b20e9471fb7b3034fea8255cc271dd45875"
+hash = "42083357e5b4f489e181330daeee8719471db0bd19ab7db8380bc0673630494d"
 metafile = true
 
 [[files]]
