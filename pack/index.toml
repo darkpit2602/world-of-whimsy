@@ -2010,6 +2010,11 @@ file = "config/vista-common.toml"
 hash = "660ef992dfb2921bfb78443ffcd6d2d578f6f0572b8d4619697ebcf5a6ed99e6"
 
 [[files]]
+file = "config/voicechat/voicechat-client.properties"
+hash = "90f665030ae03ab4f743a40dfc0c5a53d08a1bb9add2e42785bc50d996e44047"
+preserve = true
+
+[[files]]
 file = "config/wavify-client.toml"
 hash = "129b1e71f23e748dfca017121d00c4f97f7e049bdfcd105558746097bf304991"
 
