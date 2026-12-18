@@ -31,8 +31,9 @@
 			size: 2.0d
 			tasks: [
 				{
+					dimension: "minecraft:overworld"
 					id: "174DFE92A2A6C13B"
-					type: "checkmark"
+					type: "dimension"
 				}
 			]
 			x: 0.0d

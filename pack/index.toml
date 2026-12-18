@@ -1278,7 +1278,7 @@ hash = "b1be9e12ea49837aea73522cce5de2d290a8105ff8ce1095d80f8f159e634787"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/whimsy_museum.snbt"
-hash = "09ebcb953714b5b12fe8e2cd179ee77640270247c3738aae66b5efbb77d6c2d5"
+hash = "7a6c53eb1f1a4ff290933ca953f02ecb53a7dc5ae223ff57e92dd2cf5c4d97ba"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1868,18 +1868,6 @@ hash = "e81d0dfbfb510e175e14a916a619bdf1261365d03b4167e73122bbb13aabf41d"
 [[files]]
 file = "config/servercore/optimizations.yml"
 hash = "8fe759d856feec239a37b9e255c42278ed72556f860ca3f1ee0672335908d702"
-
-[[files]]
-file = "config/simplebackups-common-experimental.toml"
-hash = "4e7ff94966f5694fc27eefa40b9ac44da666b7c335b465a2255b4b9ecdd0e15b"
-
-[[files]]
-file = "config/simplebackups-common.toml"
-hash = "5f37315b2396e7c2d2ff6e4064de6343b957ed459731b1fe757d97b7bf5a6a72"
-
-[[files]]
-file = "config/simplebackups-server.toml"
-hash = "fb5ea0772bce767c93b7024027f87ad4461c46422f323cf8530fb09e4d32b174"
 
 [[files]]
 file = "config/simplehats.json"
@@ -7443,6 +7431,11 @@ hash = "7e1463746a1d3e03699c4cbe7c772340fdc7e612acb2803aef000bdefb90fece"
 metafile = true
 
 [[files]]
+file = "mods/inventory-essentials.pw.toml"
+hash = "904d4d9bdabf6a6cbedab254debd43ccecc2986304fddfc26ff9031752ce1a39"
+metafile = true
+
+[[files]]
 file = "mods/iris.pw.toml"
 hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
@@ -7510,6 +7503,11 @@ metafile = true
 [[files]]
 file = "mods/l_enders-cataclysm.pw.toml"
 hash = "f262b49b1038ef9f67704e0629da6aafa84cf4f760273589f5d73530ca5d74b5"
+metafile = true
+
+[[files]]
+file = "mods/leaves-be-gone.pw.toml"
+hash = "583a335211bc3a21bb379394344b67d64bffea421e7f7942c254903e1d607814"
 metafile = true
 
 [[files]]
@@ -7808,6 +7806,11 @@ hash = "908e16f95a74ef48a61dbb9269ee04b1617f5947d3908251872465aeef4e2f62"
 metafile = true
 
 [[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
+metafile = true
+
+[[files]]
 file = "mods/relics-mod.pw.toml"
 hash = "435c93ae34e1d4b06fd54d47f5f33791a3d26fce204786213f398fbff674e8f7"
 metafile = true
@@ -7860,11 +7863,6 @@ metafile = true
 [[files]]
 file = "mods/shatterbyte-lib.pw.toml"
 hash = "3f552bbdc42f07fd7d5695ced1d27d774af63cff5460be45817939e5f8e4f9de"
-metafile = true
-
-[[files]]
-file = "mods/simple-backups.pw.toml"
-hash = "b3b444ca79a5786d5c7589a7119fcf4c3e4cf73c70860c17acb63c88fc06749a"
 metafile = true
 
 [[files]]
@@ -7958,6 +7956,11 @@ hash = "fa20fcc5ccc407316719932b62a59b7caa6829c28c28b7fd149ea82aa838b68f"
 metafile = true
 
 [[files]]
+file = "mods/trashslot.pw.toml"
+hash = "c1e0c805d5ccd49535a6820aa8a2461a516437f90312fcadd393f928e3ce7bf2"
+metafile = true
+
+[[files]]
 file = "mods/twigs.pw.toml"
 hash = "98ef5714a273c9153fbfaca195806d36f568556819dde7b90ec6561646bede98"
 metafile = true
@@ -7994,7 +7997,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsy4h.pw.toml"
-hash = "e16c91261df5704006f3c1e5c16c03eadbf9db4044008d93f158900fe1980d40"
+hash = "4411d9634ded6b9ac57276fb1c12e5a5ec2eaf4b93d1d5824297d3d9d78aa3ea"
 metafile = true
 
 [[files]]
@@ -8004,12 +8007,12 @@ metafile = true
 
 [[files]]
 file = "mods/whimsybuckaroo.pw.toml"
-hash = "f1245fd139d3054161d29385e47db20b254b52da9c8bf29a088ec970a58ddf1d"
+hash = "f510506400c0d4944f31d0ec0823322129e5e41b208c27d05033d939fa5a96d3"
 metafile = true
 
 [[files]]
 file = "mods/whimsychristmas.pw.toml"
-hash = "23d58541351b9617287c8330cae5ee074d9da1a5e1058ecec7a6850625eade16"
+hash = "a723fbe94bbb9f48a2c2a796b80ccd0481b0646659dd6c02d63af5aeb00b2b12"
 metafile = true
 
 [[files]]
@@ -8019,7 +8022,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "8644253daa15bf310eecc4aebffeb82103fe028dc7500987de7890daea859d0f"
+hash = "71389aa6d0434af170a7645c567be643a54f6fba35750112348bcf488e5fe234"
 metafile = true
 
 [[files]]
@@ -8034,7 +8037,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsynature.pw.toml"
-hash = "22632798a4eb280a9856df5aa64b0de04df044434fdaba3922869223b6d18f86"
+hash = "e1c7c55bd887cd4e3f233016711b895bea2f89a78c67829a6c55be8af6172180"
 metafile = true
 
 [[files]]
@@ -8044,17 +8047,17 @@ metafile = true
 
 [[files]]
 file = "mods/whimsypost.pw.toml"
-hash = "37a9a716694c9bcd4b01b4ea6bd4bf938f88d6472337b0caf91725630529e26e"
+hash = "b749e709d81d01da31e3171a5b2cc52ab20ead84433a54da3abb12de0638d2b4"
 metafile = true
 
 [[files]]
 file = "mods/whimsytcg.pw.toml"
-hash = "37ae6c3d9b4aac1ff9093c8aa95a9dbb48a70281775ceec3aa5751e0feb27ab1"
+hash = "fc29b8c73bb1526fa02b4e339d3076f260c3a3f7e56ffeba2af195a3a9733798"
 metafile = true
 
 [[files]]
 file = "mods/whimsytitles.pw.toml"
-hash = "4de188023b78f9b5a5b42db070f06a0d2cd76f1754e75a642e3f0b0c33ca6be8"
+hash = "ad725f3b294bf44d27f550ec3941f0d71d39ff4a5ddeb9c311c285d753737764"
 metafile = true
 
 [[files]]

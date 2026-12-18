@@ -1,8 +1,8 @@
 name = "Whimsy TCG"
-filename = "whimsytcg-1.0.0.jar"
+filename = "whimsytcg-1.0.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsytcg-v1.0.0/whimsytcg-1.0.0.jar"
+url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsytcg-v1.0.1/whimsytcg-1.0.1.jar"
 hash-format = "sha256"
-hash = "12135471ce184298f76af05ef6c351a7bb2c73e9b0dd5d69693a2935fe4f52de"
+hash = "66079eb86b27871c5cbb991599a4a3f288f1de30cd3a8a663bcc4e4f788dde90"
