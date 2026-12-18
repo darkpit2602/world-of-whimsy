@@ -1,7 +1,7 @@
 # Don't change this! Version used to track needed updates.
 version = 0
 # Master switch. Turn this off if you hate fun. Disables all crowns, even those worn by others.
-enableSupporterCrown = true
+enableSupporterCrown = false
 # Turns off the sparkling sound effects the emanate from the crown. Affects all crowns, even those worn by others.
 enableCrownAudio = true
 # How loud the crown sparkles are. Crank it up if your 50 sound physics mods made it inaudible, or turn it down if the majestic twinkling is eroding your sanity.

@@ -50,6 +50,14 @@
 					}
 					type: "item"
 				}
+				{
+					id: "295FF077140AE95B"
+					item: {
+						count: 1
+						id: "whimsy4h:show_carrier"
+					}
+					type: "item"
+				}
 			]
 			shape: "square"
 			size: 1.5d

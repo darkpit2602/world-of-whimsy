@@ -146,7 +146,7 @@ hash = "5b99fddfbf7bc18bcbf36515d2348d02f925300df0da4f07301cd6ec45233d7e"
 
 [[files]]
 file = "config/adorablehamsterpets/supporter_perks.toml"
-hash = "fd62cd8e457626effcd6029290667201e182b317b67dd12d9d58bfb902f25539"
+hash = "419ceceda72a1157dbc1d2b2f1d070210645737e1ce74b809905eb9ecc32215f"
 
 [[files]]
 file = "config/adorablehamsterpets/ui.toml"
@@ -1262,7 +1262,7 @@ hash = "e4f1fa4d747e069d94034cba8c78aaf02a87ff907b6d752806c7a886349aa2e5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/whimsy_4h.snbt"
-hash = "395f798babed0ecb2e798517cc4a84952a3b4a7a9c5695b6748208433e7f09c2"
+hash = "100735aaaa310580d6e7018641e92712b226229fc696a54daeee9d6049536705"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/whimsy_christmas.snbt"
@@ -7944,7 +7944,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsy4h.pw.toml"
-hash = "e91cdada88e0654160877a97c551cd185fdd02dc2c812f74645adcabf13d8d2e"
+hash = "8e34b4ee7cb9e2756a6568f73c6d00a8fbbf684ca1e3f5f56f88d8e467156f58"
 metafile = true
 
 [[files]]
@@ -7954,12 +7954,12 @@ metafile = true
 
 [[files]]
 file = "mods/whimsybuckaroo.pw.toml"
-hash = "527cae96eb7ced668d064f194826c04bae6712a7d63905700fba55878137906c"
+hash = "f1245fd139d3054161d29385e47db20b254b52da9c8bf29a088ec970a58ddf1d"
 metafile = true
 
 [[files]]
 file = "mods/whimsychristmas.pw.toml"
-hash = "be04aa297610260187ea73d7b11c2b128bf9e9a5bf5fbea530a73f97affbe27c"
+hash = "754a766b3b791b259d0c9cd7ea9375cefd4dbacd3aa6e5cbd8b6b115a7b65f10"
 metafile = true
 
 [[files]]
@@ -7969,7 +7969,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "876ac5811107cad8285208bf499b03f114513804cd4929a625722bff849ddcf0"
+hash = "458b7fc08ef79ac1314d4a6e567805c25bc22ae1f69b45a8fbcf503e98f976c2"
 metafile = true
 
 [[files]]
@@ -7979,12 +7979,12 @@ metafile = true
 
 [[files]]
 file = "mods/whimsymuseum.pw.toml"
-hash = "14f145ea0f0d78b69de17ffe8141c03ce908ab009ee188498910f65833d6f72d"
+hash = "d0a2e09856e10dde9d5c6012929a65d31c80489d639f4ca575d35914c4292b13"
 metafile = true
 
 [[files]]
 file = "mods/whimsynature.pw.toml"
-hash = "4ca0123c0481bdc3d955b70ac247cd9de31df9fd942d1a81ee6409533c8f27e5"
+hash = "22632798a4eb280a9856df5aa64b0de04df044434fdaba3922869223b6d18f86"
 metafile = true
 
 [[files]]
