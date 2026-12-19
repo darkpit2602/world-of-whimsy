@@ -1,0 +1,6 @@
+{
+  "feature": "productivebees:glowstone_nest",
+  "placement": [
+    { "type": "minecraft:count", "count": 10 }
+  ]
+}

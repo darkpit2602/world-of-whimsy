@@ -48,3 +48,6 @@ key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_key.kubejs.kubedex:key.keyboard.unknown
 key_key.veil.editor:key.keyboard.unknown
 key_key.toastcontrol.clear:key.keyboard.unknown
+key_key.trashslot.toggle:key.keyboard.unknown
+key_key.clientsort.op.sort:key.keyboard.unknown
+key_key.ftbultimine:key.keyboard.caps.lock

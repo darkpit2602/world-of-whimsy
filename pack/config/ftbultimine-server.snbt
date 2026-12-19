@@ -1,0 +1,24 @@
+# Vein mining for trees and ores only (the block list is kubejs/data/ftbultimine/tags/block/block_whitelist.json).
+# A server can override this in <world>/serverconfig/ftbultimine-server.snbt
+
+{
+	costs_limits: {
+		max_blocks: 64
+		require_tool: true
+		require_valid_tool_for_block: true
+	}
+	features: {
+		right_click_axe: false
+		right_click_crystals: false
+		right_click_harvesting: false
+		right_click_hoe: false
+		right_click_shovel: false
+		single_crop_harvesting: false
+	}
+	misc: {
+		merge_tags: [
+			"c:ores/*"
+		]
+		prevent_tool_break: 5
+	}
+}

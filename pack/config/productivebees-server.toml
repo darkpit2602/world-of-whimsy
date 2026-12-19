@@ -157,10 +157,10 @@
 	glowstone_nest = 0.9
 	# Default: 0.1
 	# Range: 0.0 ~ 1.0
-	soul_sand_nest = 0.1
+	soul_sand_nest = 0.3
 	# Default: 0.2
 	# Range: 0.0 ~ 1.0
-	nether_quartz_nest = 0.2
+	nether_quartz_nest = 0.8
 	# Default: 0.9
 	# Range: 0.0 ~ 1.0
 	nether_brick_nest = 0.9
