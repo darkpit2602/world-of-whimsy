@@ -934,7 +934,7 @@ hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "4da8412c4bae1815bcf63c7457caf95e4e4fcebded1138a88d8250151bc4d54a"
+hash = "002ee516797056bbb0b0c6722a741c08fb92fecd3c6feb99a944fb319050ee63"
 
 [[files]]
 file = "config/displaydelight-common.toml"
@@ -2067,6 +2067,22 @@ file = "config/xaero/minimap/server_profiles/default.cfg"
 hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
 
 [[files]]
+file = "config/xaero/world-map/client.cfg"
+hash = "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d"
+
+[[files]]
+file = "config/xaero/world-map/common.cfg"
+hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
+
+[[files]]
+file = "config/xaero/world-map/profiles/default.cfg"
+hash = "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf"
+
+[[files]]
+file = "config/xaero/world-map/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
 file = "config/xaerohud.txt"
 hash = "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c"
 
@@ -2328,7 +2344,7 @@ hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
 file = "kubejs/client_scripts/map_key.js"
-hash = "80b07f1382e8fa09088d9a8094ba76bf6ea8eeabae70148ef09c6a2e73e0a8ef"
+hash = "bc108280aa69bb289269196d99dafc32b622c61ec288cd8dbe5817f25ec4bc10"
 
 [[files]]
 file = "kubejs/client_scripts/mystical_balance.js"
@@ -6391,6 +6407,14 @@ file = "kubejs/data/meadow/tags/worldgen/biome/spawns_warped_cow.json"
 hash = "59e05d62b16c8169c3127f9625b5d3ad7503b456968d949115553402218bbe89"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/block/sand.json"
+hash = "4bca77f42618336b22c3cacb3b9859e9367fdfce9b24227d9f106519c2287b21"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/sand.json"
+hash = "4bca77f42618336b22c3cacb3b9859e9367fdfce9b24227d9f106519c2287b21"
+
+[[files]]
 file = "kubejs/data/mysticalagriculture/recipe/augment/flight.json"
 hash = "5fd60eef8a56b3e27b82be8439cb1c43c950b5c3e5bbed53387a3a359648f76f"
 
@@ -8061,7 +8085,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "35aa1c3fece45a4a49a1f7efb30fae63b96b35177d927c7cbdbf0c8079bed0b9"
+hash = "a8cf96fa3206fe7d2984ab9ceaf9f058c2ce98c63453e9ca652833dfb0fccb82"
 metafile = true
 
 [[files]]
@@ -8086,7 +8110,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsypost.pw.toml"
-hash = "b749e709d81d01da31e3171a5b2cc52ab20ead84433a54da3abb12de0638d2b4"
+hash = "8858d3b5ca594b2cb946299002983e57db10d12eed55690f655d7fe774dad83b"
 metafile = true
 
 [[files]]
@@ -8117,6 +8141,11 @@ metafile = true
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "e97cb865d7a8c8310905d9140899fa55ea23c3fff2e23a17255ce2c162322ad7"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "3a8e91aecdb602039ba1f7445bbf6b64cc5a46344339a3ffaf3b2e3eb2f5bcbc"
 metafile = true
 
 [[files]]
