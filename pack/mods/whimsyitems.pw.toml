@@ -1,8 +1,8 @@
 name = "Whimsy Items"
-filename = "whimsyitems-1.3.4.jar"
+filename = "whimsyitems-1.3.6.jar"
 side = "both"
 
 [download]
-url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsyitems-v1.3.4/whimsyitems-1.3.4.jar"
+url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsyitems-v1.3.6/whimsyitems-1.3.6.jar"
 hash-format = "sha256"
-hash = "2bdd22b404605a5079ae6ad8148a48b811a5dc03f9431b62214099bde42beec9"
+hash = "892ee113d9a0227862e47d5103341efc80211c27a664f81c509a032eb6202663"

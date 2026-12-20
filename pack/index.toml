@@ -6895,6 +6895,10 @@ file = "kubejs/server_scripts/magic_vibe_decorations.js"
 hash = "9b508d1756c9456c34741fdd4eb8a59c6f541418ab42b373e88c6cc53f48b328"
 
 [[files]]
+file = "kubejs/server_scripts/mail_chat.js"
+hash = "577cd38076d2575f6859cff11546e1c599050c7fc8eb0fe6a8f2ffb35cacd0d5"
+
+[[files]]
 file = "kubejs/server_scripts/main.js"
 hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
@@ -7145,7 +7149,7 @@ metafile = true
 
 [[files]]
 file = "mods/carry-on.pw.toml"
-hash = "838dbcb90c93bab58691e82c95045bd97c3e096e3a2680a00cf063e56ce35ce3"
+hash = "dfbbf8063fa60f0dc88f1665d38f50f8ceef21c5972497c55869e9e0f1c64b9b"
 metafile = true
 
 [[files]]
@@ -7410,7 +7414,7 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-chunks-forge.pw.toml"
-hash = "670df7985eec05c6a339d90ebbcfda0e5f1f5c63846ac65a441412f123471e14"
+hash = "fb08c651a13d41fc8512e6cddff76ff5acc06aa8bf453930c769cdfabadf1242"
 metafile = true
 
 [[files]]
@@ -8070,7 +8074,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsybuckaroo.pw.toml"
-hash = "f510506400c0d4944f31d0ec0823322129e5e41b208c27d05033d939fa5a96d3"
+hash = "74122210b444fa419aa6507026674a0c03999e8d0041b5cca4badc2ba6b39ca1"
 metafile = true
 
 [[files]]
@@ -8085,7 +8089,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "a8cf96fa3206fe7d2984ab9ceaf9f058c2ce98c63453e9ca652833dfb0fccb82"
+hash = "342f9446b97eaff5b6a67d3931192deec2dd1b104e04d8f62364a90a9c7b6a35"
 metafile = true
 
 [[files]]
