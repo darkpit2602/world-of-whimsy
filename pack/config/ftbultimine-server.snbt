@@ -1,4 +1,4 @@
-# Vein mining for trees and ores only (the block list is kubejs/data/ftbultimine/tags/block/block_whitelist.json).
+# Vein mining for trees and ores only, and right-clicking a ripe crop harvests and replants it (the block list is kubejs/data/ftbultimine/tags/block/block_whitelist.json).
 # A server can override this in <world>/serverconfig/ftbultimine-server.snbt
 
 {
@@ -13,7 +13,7 @@
 		right_click_harvesting: false
 		right_click_hoe: false
 		right_click_shovel: false
-		single_crop_harvesting: false
+		single_crop_harvesting: true
 	}
 	misc: {
 		merge_tags: [

@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#d9e021",
+  "secondaryColor": "#4a4a1c",
+  "particleColor": "#e8f04a",
+  "flowerTag": "c:storage_blocks/yellorium",
+  "size": 0.8,
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bigreactors"
+    }
+  ]
+}

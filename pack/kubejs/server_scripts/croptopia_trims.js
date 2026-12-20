@@ -15,6 +15,39 @@ var CROPTOPIA_REMOVED_RECIPES = ["croptopia:tomato_seed", "croptopia:onion_seed"
 // cooking recipes that ask for a switched-off item by id: take the tag instead
 var CROPTOPIA_REPLACED_INPUTS = [["croptopia:popcorn_from_corn", "croptopia:corn", "#c:corn"], ["croptopia:popcorn_from_smoking_corn", "croptopia:corn", "#c:corn"], ["croptopia:raisins_from_grape", "croptopia:grape", "#c:grapes"], ["croptopia:raisins_from_smoking_grape", "croptopia:grape", "#c:grapes"], ["croptopia:baked_sweet_potato_from_sweetpotato", "croptopia:sweetpotato", "#c:sweetpotatos"], ["croptopia:baked_sweet_potato_from_smoking_sweetpotato", "croptopia:sweetpotato", "#c:sweetpotatos"], ["croptopia:cooked_tuna_from_tuna", "croptopia:tuna", "#c:tuna"], ["croptopia:cooked_tuna_from_smoking_tuna", "croptopia:tuna", "#c:tuna"], ["croptopia:cooked_shrimp_from_shrimp", "croptopia:shrimp", "#c:shrimp"], ["croptopia:cooked_shrimp_from_smoking_shrimp", "croptopia:shrimp", "#c:shrimp"], ["croptopia:cooked_calamari_from_calamari", "croptopia:calamari", "#c:calamari"], ["croptopia:cooked_calamari_from_smoking_calamari", "croptopia:calamari", "#c:calamari"]]
 
+// Village farms (CTOV) still grow the switched-off Croptopia crops, and those had no seeds at all (Juliet, 2026-12-20:
+// "i cant get bell papper seeds from the croptopia bell pepper"). One of them now crafts into what the pack plants for
+// that crop. Olives and elderberries stay out: here they grow on Productive Trees' trees, whose saplings are bred.
+var CROPTOPIA_SEED_SWAPS = {
+  'croptopia:tomato': 'farmersdelight:tomato_seeds',
+  'croptopia:onion': 'farmersdelight:onion',
+  'croptopia:cabbage': 'farmersdelight:cabbage_seeds',
+  'croptopia:rice': 'farmersdelight:rice',
+  'croptopia:corn': 'farm_and_charm:kernels',
+  'croptopia:lettuce': 'farm_and_charm:lettuce_seeds',
+  'croptopia:barley': 'farm_and_charm:barley_seeds',
+  'croptopia:oat': 'farm_and_charm:oat_seeds',
+  'croptopia:strawberry': 'farm_and_charm:strawberry_seeds',
+  'croptopia:grape': 'vinery:red_grape_seeds',
+  'croptopia:hops': 'brewery:hops',
+  'croptopia:garlic': 'veggiesdelight:garlic_clove',
+  'croptopia:bellpepper': 'veggiesdelight:bellpepper_seeds',
+  'croptopia:broccoli': 'veggiesdelight:broccoli_seeds',
+  'croptopia:cauliflower': 'veggiesdelight:cauliflower_seeds',
+  'croptopia:turnip': 'veggiesdelight:turnip_seeds',
+  'croptopia:zucchini': 'veggiesdelight:zucchini_seeds',
+  'croptopia:sweetpotato': 'veggiesdelight:sweet_potato',
+  'croptopia:asparagus': 'expandeddelight:asparagus_seeds',
+  'croptopia:peanut': 'expandeddelight:peanut',
+  'croptopia:chile_pepper': 'expandeddelight:chili_pepper_seeds',
+  'croptopia:cranberry': 'expandeddelight:cranberry_plant',
+  'croptopia:cucumber': 'adorablehamsterpets:cucumber_seeds',
+  'croptopia:greenbean': 'adorablehamsterpets:green_bean_seeds',
+  'croptopia:blueberry': 'biomeswevegone:blueberries',
+  'croptopia:coffee_beans': 'herbalbrews:coffee_beans',
+  'croptopia:tea_leaves': 'herbalbrews:tea_blossom'
+}
+
 ServerEvents.tags('item', event => {
   Object.keys(CROPTOPIA_BRIDGES).forEach(tag => {
     CROPTOPIA_BRIDGES[tag].forEach(entry => { try { event.add(tag, entry) } catch (err) { console.warn('croptopia trims: ' + tag + ' <- ' + entry + ': ' + err) } })
@@ -24,4 +57,7 @@ ServerEvents.tags('item', event => {
 ServerEvents.recipes(event => {
   CROPTOPIA_REMOVED_RECIPES.forEach(id => event.remove({ id: id }))
   CROPTOPIA_REPLACED_INPUTS.forEach(r => event.replaceInput({ id: r[0] }, r[1], r[2]))
+  Object.keys(CROPTOPIA_SEED_SWAPS).forEach(id => {
+    event.shapeless(CROPTOPIA_SEED_SWAPS[id], [id]).id('kubejs:croptopia_seeds/' + id.split(':')[1])
+  })
 })

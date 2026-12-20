@@ -934,7 +934,7 @@ hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "bf4dd103b8fb7366d6fe9c5d3c128450bb3afb0986c1bfd63ee5cb2140b791d5"
+hash = "4da8412c4bae1815bcf63c7457caf95e4e4fcebded1138a88d8250151bc4d54a"
 
 [[files]]
 file = "config/displaydelight-common.toml"
@@ -1098,7 +1098,7 @@ hash = "dedece9dde376539875056acbbf1274e1fadc847a07b7c388884e5091b31572b"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
-hash = "045ced909c197435a8dc25e09ef89d651d612ff49348ae5d15f32d1f1e852ee8"
+hash = "faa4385285e65b3bb1423bd57cc26e31b1810aacdcb018f835662463acdd70a4"
 
 [[files]]
 file = "config/ftblibrary-client.snbt"
@@ -1294,7 +1294,7 @@ hash = "61b37c30c24d841f4d993e933df0d60f198fbcf06671a87a73b9a23f8434858d"
 
 [[files]]
 file = "config/ftbultimine-server.snbt"
-hash = "24a2264e4c94073d594fb10a1309f8bee8b976dd9a554c6f9bf86ffec858f880"
+hash = "0f6126e45cc0f68f2edcb64398c6285a460d7dfb3dfc3827bbae2b73b3aa3395"
 
 [[files]]
 file = "config/furniture-common.toml"
@@ -2028,7 +2028,7 @@ hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
 
 [[files]]
 file = "config/xaero/lib/common.cfg"
-hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+hash = "d46dfe4bfd416bfcdd2b757d33744b4e4595f489b6507eae3c62f5389b11a7c1"
 
 [[files]]
 file = "config/xaero/lib/profiles/default.cfg"
@@ -2064,22 +2064,6 @@ hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
 
 [[files]]
 file = "config/xaero/minimap/server_profiles/default.cfg"
-hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
-
-[[files]]
-file = "config/xaero/world-map/client.cfg"
-hash = "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d"
-
-[[files]]
-file = "config/xaero/world-map/common.cfg"
-hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
-
-[[files]]
-file = "config/xaero/world-map/profiles/default.cfg"
-hash = "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf"
-
-[[files]]
-file = "config/xaero/world-map/server_profiles/default.cfg"
 hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
 
 [[files]]
@@ -2268,7 +2252,7 @@ hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
 
 [[files]]
 file = "kubejs/assets/productivebees/lang/en_us.json"
-hash = "27464f2c82c715c495691e2231a0641fa9b3cc6f0993690582c2ee3f1118d9a1"
+hash = "1da0cf13556dd108482d0f870e5729908c57f77157c451298d0299b0b8278a66"
 
 [[files]]
 file = "kubejs/assets/productivebees/textures/entity/bee/candy_cane/bee.png"
@@ -2341,6 +2325,10 @@ hash = "0b7fb163c71733e177281306c567699c17461bbcef393eba345e00b55595dda0"
 [[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
+
+[[files]]
+file = "kubejs/client_scripts/map_key.js"
+hash = "80b07f1382e8fa09088d9a8094ba76bf6ea8eeabae70148ef09c6a2e73e0a8ef"
 
 [[files]]
 file = "kubejs/client_scripts/mystical_balance.js"
@@ -6543,6 +6531,10 @@ file = "kubejs/data/productivebees/productivebees/ars_nouveau/water_essence.json
 hash = "564b0b96d9d99d979ab86d68629355249b5064211e9313f838c2890a5c444f47"
 
 [[files]]
+file = "kubejs/data/productivebees/productivebees/bigreactors/yellorium.json"
+hash = "8b39509c194a3d1c22a2c5bfcef50012e21ce4c7048df47fb2639abbda3ae462"
+
+[[files]]
 file = "kubejs/data/productivebees/productivebees/mysticalagriculture/awakened_supremium.json"
 hash = "4e2da88aab14dbcdb3292b00becb9b9de73af8603bfccb33e798528720a38ab8"
 
@@ -6599,6 +6591,10 @@ file = "kubejs/data/productivebees/recipe/bee_breeding/raw_materials/titanium_be
 hash = "80b96fadd5f75b1106018e82ee54ea01ee503f64b5372704767cd253b0390655"
 
 [[files]]
+file = "kubejs/data/productivebees/recipe/bee_conversion/bigreactors/yellorium_bee.json"
+hash = "80ef326476ce78d38df0f2ffeb75c42dd0a3b26e0154b4dcccd66e86312fbef5"
+
+[[files]]
 file = "kubejs/data/productivebees/recipe/bee_conversion/oritech/fluxite_bee.json"
 hash = "0cee6bc7083f7d07486871d62ddcea10eed7a419e047687809db9668360c90b6"
 
@@ -6625,6 +6621,10 @@ hash = "d8e372ba927316eded9ec98aa1bf74127bc9c05ed8dbd056bd62ec8f74f54b33"
 [[files]]
 file = "kubejs/data/productivebees/recipe/bee_produce/ars_nouveau/water_essence_bee.json"
 hash = "aedfa3ff5ca48eb0c4b3178cb4ba723be92ebe53132a054c5ce7b4fbace38462"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/bee_produce/bigreactors/yellorium_bee.json"
+hash = "39eb0d1eb467d2a25ad20c53944e393d84c26ebb5151410077f0ac4038800635"
 
 [[files]]
 file = "kubejs/data/productivebees/recipe/bee_produce/oritech/adamant_bee.json"
@@ -6661,6 +6661,10 @@ hash = "2f32baf70dc07351a6c5d768a04770adf2d84d21aee450933708f46176e9a744"
 [[files]]
 file = "kubejs/data/productivebees/recipe/centrifuge/ars_nouveau/honeycomb_water_essence.json"
 hash = "42297eff89ccb918370990a68b3a7fb0b78a5da27cd69981290651839be28f9b"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/centrifuge/bigreactors/honeycomb_yellorium.json"
+hash = "ecfb5620f65af7a7d76146cf9455d9d94ef9c7a8984bdc9e6b7b60da94132de4"
 
 [[files]]
 file = "kubejs/data/productivebees/recipe/centrifuge/oritech/honeycomb_adamant.json"
@@ -6840,7 +6844,7 @@ hash = "1b2818878e62bdad3b2fa4d5a206a82e2c5c414aa490d6a798d507be48fb41a9"
 
 [[files]]
 file = "kubejs/server_scripts/croptopia_trims.js"
-hash = "71d2c5e0d44791353f88168395e380093699480437d409ae57d154b873ac7c62"
+hash = "c27aa999d7dadece67af02d66fd4da9c5cf09d1847569b173c9877e25b03c852"
 
 [[files]]
 file = "kubejs/server_scripts/farm_and_charm_troughs.js"
@@ -8032,7 +8036,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsy4h.pw.toml"
-hash = "4411d9634ded6b9ac57276fb1c12e5a5ec2eaf4b93d1d5824297d3d9d78aa3ea"
+hash = "5e5ccf60d5161abe48cc551c6d9f05ca71b49e608b54aa164b1283af0cc8ee13"
 metafile = true
 
 [[files]]
@@ -8047,7 +8051,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsychristmas.pw.toml"
-hash = "4605ed2ac631ea77f5760cf756dc0b22a229b0eb7c57ec87b4d55f191325a7fb"
+hash = "0537a35c76c682a4396b35787847bae06f4e4b88d7ef64d405929b8820f45507"
 metafile = true
 
 [[files]]
@@ -8057,7 +8061,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "44286017dd17d4eafbfaa35645507e97d1f84ac03843848dd03877c2fb9ff556"
+hash = "35aa1c3fece45a4a49a1f7efb30fae63b96b35177d927c7cbdbf0c8079bed0b9"
 metafile = true
 
 [[files]]
@@ -8072,7 +8076,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsynature.pw.toml"
-hash = "3cd47dd6257d069d4e399928fca1effd0d4aa0ebbad6187ee9a6d14cf48907f6"
+hash = "ab95f41504307cff26b9655d1a7fe8a1e030d014a162f7442715b5945fbe8de6"
 metafile = true
 
 [[files]]
@@ -8113,11 +8117,6 @@ metafile = true
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "e97cb865d7a8c8310905d9140899fa55ea23c3fff2e23a17255ce2c162322ad7"
-metafile = true
-
-[[files]]
-file = "mods/xaeros-world-map.pw.toml"
-hash = "3a8e91aecdb602039ba1f7445bbf6b64cc5a46344339a3ffaf3b2e3eb2f5bcbc"
 metafile = true
 
 [[files]]
