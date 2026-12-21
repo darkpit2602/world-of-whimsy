@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "croptopia:pineapple_crop",
+  "input": {
+    "item": "croptopia:pineapple_seed"
+  }
+}

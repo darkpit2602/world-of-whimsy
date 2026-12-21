@@ -197,6 +197,14 @@ file = "config/alshanex_familiars-server.toml"
 hash = "be18d0f165cad7ab2b73ae4300120048f2ef4f8b37b96d95de9888aeb6e7e9d0"
 
 [[files]]
+file = "config/amendments-client.toml"
+hash = "0bd21fc6d069cc73875ebedde7081679d90d008c54438cd020f45282f86e238c"
+
+[[files]]
+file = "config/amendments-common.toml"
+hash = "d96d9e40a1edb824e4e94487196a31a1d0a0a3023a54c4eec8f1a06a42aaff94"
+
+[[files]]
 file = "config/antarchy/antarchy_misc.toml"
 hash = "640f2fb771696d20ae357f4349e4bc0e323d44b1c0c4330d6c18facae4e3d8ce"
 
@@ -5931,6 +5939,114 @@ file = "kubejs/data/croptopia/loot_modifiers/add_glowing_calamari_to_glowing_squ
 hash = "fe3307602528f7c8e4358cb725c2fa626afabdd06a62af29610d0c979a310bdd"
 
 [[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/almond.json"
+hash = "2fe06cbe06fb702d1513f2ab7b5e4c40f7ec70a8df9ed18e92e7458004b7c3c7"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/apple.json"
+hash = "8f5d7c023cee8a58f2532cdafd5c79efab9e6ca59e5b3646c5f2ba47d3bec285"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/apricot.json"
+hash = "a614085b3fe076d7f7a9479a90179b35fdde3a4e37097f2c8dd66ef7a1ca0253"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/avocado.json"
+hash = "6e2e3f4ee5e25c2a91f68d528a67760d3db55834dc582c4f016e67e529df1e76"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/banana.json"
+hash = "b383f93430386f183153c7ac68efd54970c63d3311d8eb17365cb125302d448b"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/cashew.json"
+hash = "717da3e803aaba3820698b2b3ed70a0e2cbabaa2fa79db7a6f2eb1f76aac2dfd"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/cherry.json"
+hash = "72d60dfde536976c556924fc8f7158ae52c9cb43fcbb567c150fb21cb842a715"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/cinnamon.json"
+hash = "c6043e554dcaa06d26fa7d3e5d985449d274466728f322959e4fa031de810c02"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/coconut.json"
+hash = "0e5e565afe3b5ff5075570b234af8dc360ef4606aac5fa78f572521ffec34e6e"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/date.json"
+hash = "76ff87cc82bfb4d54c54637658cb5bf7c1a4519776e019e65f7ca445cf41cd12"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/dragonfruit.json"
+hash = "630d8bb7a6cece49cda02021efd121ee6d0c7dea2444a75ba10734b8e9c59e58"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/fig.json"
+hash = "dcacec4fc44234af016b33c983e2755a6cdbf0a4665a6992d653f7bcd1f2c610"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/grapefruit.json"
+hash = "692bb3c6acd91a38bc17e4e1be3c0a8dc5dba9a428bfb445ce4ff11b32ed6b4f"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/kumquat.json"
+hash = "c77e8c97ee7eaba875a4ef3884b4f21ac90dd73ee80401189395e1e472e0b1ba"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/lemon.json"
+hash = "37a28732e8a222405deb91b39f9f45cbfc47a715d275d0b68e6b51dfa9a49113"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/lime.json"
+hash = "723c3f4a5295138ef19b517cd5aedb5cf5bacb61a0fd9e7923ac14799ad94aeb"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/mango.json"
+hash = "01afb384fe6046327590ae0d701a345d089ec6d03168ba5a0d35849b35953369"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/nectarine.json"
+hash = "ee7963d2d85ab454693e02e4bb0c97cfb876883850ad6f46207c54d287d9ea77"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/nutmeg.json"
+hash = "0ea99b219a3024fe0a1f67dd6fe955a1f48b3693c5f039b04ac90664bed2a9ca"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/orange.json"
+hash = "486ca78cdaa7c713476925d3cfac1d0ac8caa04ffbb6a075aac02ad655002946"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/peach.json"
+hash = "309a1644b0d6512b3f8832a7a271c8cd4f3573217a7ca9e1bc627caebe9456f4"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/pear.json"
+hash = "3ba602b8b3fef2541a43b4ff7da6e0e2a22fbe1d74ed7a5c88132dee1a55c7bb"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/pecan.json"
+hash = "885cbfcd69e8fd0d5f133b2e3b4d3868802d218aae873ff4fdddaa260654885a"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/persimmon.json"
+hash = "5fd6a6567776bc5987c76d2c97285cb447fb8f7771606e464dc0e168ef56f48d"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/plum.json"
+hash = "a6b64446e00ec4f5d3a688b2ec48fb97646254cbef6bc1a1afcc604274ef1b7c"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/starfruit.json"
+hash = "375d3ff88d1e18ec79121b6f9d341a66d4873620885984d5ab290fe4c637ab2c"
+
+[[files]]
+file = "kubejs/data/croptopia/loot_table/botanypots/tree/walnut.json"
+hash = "6dbedab1728e6e89957c5bff2b3494444c6a5e930af2f6b602d96bd7afac7fc1"
+
+[[files]]
 file = "kubejs/data/croptopia/loot_table/gameplay/fishing/fish.json"
 hash = "a088a75e22f5609a257ecf7599a2807179927824c10501dab8ab2e1e8514f3af"
 
@@ -6091,6 +6207,122 @@ file = "kubejs/data/croptopia/recipe/botanypots/coconut.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/artichoke.json"
+hash = "2add8fb6d595277cad31f812e1af66960e12698f2efcc8837290c109faa04dd4"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/basil.json"
+hash = "7d62c7390fcc469cf76e8c5285008adb9648451e5fe22dbb5b2b3e0f7a6d35f7"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/blackbean.json"
+hash = "6b9d20a51e15d649748eaadfb2e1fbd63c91ad449c89092c7c444022007ac3ca"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/blackberry.json"
+hash = "42011a80762d5bbc8cf1054c889c63740a2038a33d32e6c6b038b188630d7ee3"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/cantaloupe.json"
+hash = "43a1b78f9b58c64e1a17e93e6930f018248f73d083b53925b3ff87fc3850b5b8"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/celery.json"
+hash = "9d2de5c7e82ce1e7494a5edbe24d13da7d06771af318d233d0dee74f14e876af"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/currant.json"
+hash = "cb61f1638fbcae5f1bc77425b2165c01b0ceb27da82b2bc891ab878d6e51578b"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/eggplant.json"
+hash = "00ad74172df8a1b69be07ce312274f76a67475fbd87fc1caee137e2a6ee7818a"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/ginger.json"
+hash = "2665281fca2f1300684402927693ffb37c5ef5c8482ddcf788671cc86afb6f6b"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/greenonion.json"
+hash = "c4c9ee70fd83eec31a3233482ffe6352ad7e43f826af75740181d399fb2d981c"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/honeydew.json"
+hash = "7b9ef269b45ae9f4ee98a189b07c5eafd90ff56e5c23d8afbea66f7b7657a105"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/kale.json"
+hash = "dff2e504f8d2f14ad016c83728e4033700c1978f0a973adbf40148949198d601"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/kiwi.json"
+hash = "14c7785b4d126f86a7ab5d245c76b036372e28a17c90aa02d632251f34abb2e2"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/leek.json"
+hash = "0d68a68b613c0f8a346f3709f690f3f79152d9d7d20c86b3794d37708a4bf7aa"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/mustard.json"
+hash = "13348ff14d180b528c62b89fd5ea427f5865d0cd07aaf0e7014507a6bae32be8"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/pepper.json"
+hash = "6f7e939528ba2cbf3e3053b63d6fb7e36302b105d63c76f3aa30ea2e21004968"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/pineapple.json"
+hash = "94593fcdb041be63e0152600063102ef2c2266749f256ade24634b3e3807e886"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/radish.json"
+hash = "49527a07eadd93286131f2a2146ec54f2736d3bbed2013434c1ba351b6832919"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/raspberry.json"
+hash = "0fa94ad591fb567e2b47d64d458dd15c5f2a29a21681720218d2727b267f97ac"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/rhubarb.json"
+hash = "20d6168bc5e04898c25e067491fa43128ff0967aedd613d42591e8868ccfbadd"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/rutabaga.json"
+hash = "5614ea241869f89d5cab368e2812d29ec9ede75a0cd9b49ecfb615bb79912ffd"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/saguaro.json"
+hash = "80e5c64e94f6d09d3e074f46ec6372ecb0f45dcb3248356a171f777e83cdb726"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/soybean.json"
+hash = "13458d82462038b794e2c919a8b3caefea5e05ef3107e0754a5cdd3c5e774d43"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/spinach.json"
+hash = "e9df33d1aed500f0b6548095f4de449b8f9a522c8884e9e39753450cf5fc20dc"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/squash.json"
+hash = "dd329656ed729769bae2579892010e94427079a7f99df139e506b6c888c34f37"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/tomatillo.json"
+hash = "1bd5ddc989d661923babd8f2b152a6ff8fe08768c74ed76f26d522136bfbc7bf"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/turmeric.json"
+hash = "58f1d7f89abffba2090896a45649a034603112d79b0c12592fa827b0d5e1a713"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/vanilla.json"
+hash = "ed5cceed368ab9ef1da0e60bc4c543ac3017476f40f0fb1712b9c241de536694"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/crop/yam.json"
+hash = "938ad47f6248f566e591eab52de52fb83b9af3272bcebb1b6d9b7f01139cabc2"
+
+[[files]]
 file = "kubejs/data/croptopia/recipe/botanypots/date.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
@@ -6157,6 +6389,114 @@ hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 [[files]]
 file = "kubejs/data/croptopia/recipe/botanypots/starfruit.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/almond.json"
+hash = "a25dcc47c1cd83f8ea2b8cdb7e49c9d32247f831c70994d3c0c60a9e401fa968"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/apple.json"
+hash = "53e590be1bc5628f3b1e7a41683b0b1aa30d8b523544ba1161991110e1ea8b7d"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/apricot.json"
+hash = "c3cbce3b0eb9a74a1d422666e87da627bdc03c2615e96599b56791f0e076906d"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/avocado.json"
+hash = "613704992467e851f01cf8eeaec2ee3bc8c3878f47c9a3171b37e54e87621e53"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/banana.json"
+hash = "0f645e4a0f9c80383e35e17883f8c35d6b13f9d6d95fe6a47ed1e0b7f95e8dce"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/cashew.json"
+hash = "b55a8b1020410dba6d31c3c13fb4525cfe7e5f0522e7ee81c0badf263b2c2cf1"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/cherry.json"
+hash = "0ba815836312c89141982912501a67a5172bc18fdfa56b5de5c6526dd62193ff"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/cinnamon.json"
+hash = "1c5b41f3ea11a7d74fbfa68b3d9462a2a8d9eab37caae5eaeebbf1d00506cdcc"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/coconut.json"
+hash = "67b5e871f75b32d6f16353bf53f9004652b25b39fecb77c3a1b4f656d492d7f4"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/date.json"
+hash = "d2383706079ee63eab39f6f699662c9002f2d58e71d28098d775d58efc00f081"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/dragonfruit.json"
+hash = "788efa284f33450234219f5b8b9805f4aaa6c444c7bad1f61582117fa411ce95"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/fig.json"
+hash = "307dcd0f41d1bc4712ab13ce383b0832badb5070c9cd3f2a222130ac50da86f4"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/grapefruit.json"
+hash = "086b784cb45e2952254de29507d47ff2c0175a85a946f8d00bcf3261a3d50b60"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/kumquat.json"
+hash = "56bab1fd05159cf4683904e74fff615b030adcc2e81ca083761cfc0e8b4a07e9"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/lemon.json"
+hash = "c8e454b2d61a407ec63669adf6beb8feffebfdc50810ff21a702a17c2fb04f1d"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/lime.json"
+hash = "0eda8aab404557caaa30d9b4ae7dbe963119fc36e85f27203e53e088d5133989"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/mango.json"
+hash = "cd691990747812250c3a64ad8ceb3590c864dc887efedfafd32d50fa68d59ce6"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/nectarine.json"
+hash = "2ae0d2e0325df10286abe5b0e02e9c394a928448c6f7d07b3e7d3890ff47ff0c"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/nutmeg.json"
+hash = "a7bca83038c2bfa7d7f07c3111487249758fe122e14100417c162aa1f4b54def"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/orange.json"
+hash = "f2c0a638df69aa3e276145942ccf392837126860f8b9f930db342b16a2dc84c7"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/peach.json"
+hash = "069422b02f438d3cc6c4da507323cbdeb63f11557785c0dc77f2ccb3f1bff796"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/pear.json"
+hash = "3f920c8637480e916eaebb4692bfcc3187659366c1a7415b6f115493de423739"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/pecan.json"
+hash = "2f67c9a880215e05cfbd2fb92b1518c5230293d3ed3793f417f991acc67201dc"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/persimmon.json"
+hash = "e3f9856e9961a0ffd250ad7c01fdb77524e2c10f3475dd98a1fda5835f2135b4"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/plum.json"
+hash = "296014f46ed43a0d69a493c1c5aad80f234bcf70898691176340d4d4fadee838"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/starfruit.json"
+hash = "51d741e778740c344d326982083cc220a31e3bcdebe6a479671c16288a7b3470"
+
+[[files]]
+file = "kubejs/data/croptopia/recipe/botanypots/tree/walnut.json"
+hash = "46a0e133b74d8ea2aab67e758723f0c9a146b574184f9e0f5526e52bdcb2271a"
 
 [[files]]
 file = "kubejs/data/croptopia/recipe/botanypots/walnut.json"
@@ -6960,7 +7300,7 @@ hash = "1b2818878e62bdad3b2fa4d5a206a82e2c5c414aa490d6a798d507be48fb41a9"
 
 [[files]]
 file = "kubejs/server_scripts/croptopia_trims.js"
-hash = "c27aa999d7dadece67af02d66fd4da9c5cf09d1847569b173c9877e25b03c852"
+hash = "583bbde804749be0a6a68245ca5474399eba9710521f97a2ccdc6314bfa6a170"
 
 [[files]]
 file = "kubejs/server_scripts/farm_and_charm_troughs.js"
@@ -7072,6 +7412,11 @@ metafile = true
 [[files]]
 file = "mods/alshanexs-familiars.pw.toml"
 hash = "e4b1fbdd7e88dda5b637f52c3c42cf3f924893fc80d6ae5c862d71ffb76f1423"
+metafile = true
+
+[[files]]
+file = "mods/amendments.pw.toml"
+hash = "ebbd7930a1ffe2add75dfbec74c1482905362260c59701f9bcc1768c589d9a5a"
 metafile = true
 
 [[files]]
@@ -7831,7 +8176,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "709bfedec583aee1370ad11210b75a454b1e3f10c0a1da7fe25abd1c28a8681d"
+hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
 metafile = true
 
 [[files]]
@@ -8176,12 +8521,12 @@ metafile = true
 
 [[files]]
 file = "mods/whimsybuckaroo.pw.toml"
-hash = "74122210b444fa419aa6507026674a0c03999e8d0041b5cca4badc2ba6b39ca1"
+hash = "7add139b78b6db5d438276a30f5b864529ddd2fe70e5f6092b4f81bd40a8b829"
 metafile = true
 
 [[files]]
 file = "mods/whimsychristmas.pw.toml"
-hash = "0537a35c76c682a4396b35787847bae06f4e4b88d7ef64d405929b8820f45507"
+hash = "5c82c8c21c20eb9d233a1307c6187a251f10348b8e0c4e7150029db92bfa2402"
 metafile = true
 
 [[files]]
@@ -8191,7 +8536,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "9d4e8d3f80bd28a2c0517a8ce3a750d84596c80d396f3f39d27579dc9dcf8959"
+hash = "71ca6c20b52b2881e1faeef5790d63e929fb3935c49393bbd20b667a2348cd71"
 metafile = true
 
 [[files]]
@@ -8206,7 +8551,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsynature.pw.toml"
-hash = "ab95f41504307cff26b9655d1a7fe8a1e030d014a162f7442715b5945fbe8de6"
+hash = "7559fa003803fb92ed49dd580dd7d4851cde69f1d32f05368a992aa247bb289f"
 metafile = true
 
 [[files]]

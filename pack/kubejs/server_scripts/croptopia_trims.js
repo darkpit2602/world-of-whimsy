@@ -4,6 +4,8 @@
 // their items hidden in JEI (client_scripts/croptopia_trims_client.js). Its fruit trees stay on (2026-11-29, Juliet);
 // Productive Trees' matching fruit turns into Croptopia's (server_scripts/productivetrees_fruit_swap.js).
 // Croptopia's own dishes still work: each recipe tag they use (Croptopia's old flat tags like c:lemons) also takes what the pack grows instead.
+// Botany Pots: kubejs/data/croptopia/recipe/botanypots/crop and /tree hold the pots' recipes for the seeds and fruit trees the pack keeps
+// (Croptopia's own, one folder up, are in Botany Pots' old format and stay switched off; its seeds had none; 2026-12-21).
 // Delete this file, the client script and kubejs/data/croptopia to undo.
 
 // Croptopia recipe tag -> the pack's own crops (Farmer's Delight, Let's Do, Veggies/Expanded Delight, Productive Trees...)
