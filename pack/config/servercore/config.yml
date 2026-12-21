@@ -1,9 +1,15 @@
 # ServerCore 1.5.19 for World of Whimsy (server only).
 #
-# We use ServerCore for ONE thing: its dynamic distances. When the server lags it trims the simulation
-# distance, then the view distance, and puts them back when it's quiet, so players see a nearer fog line
-# and far farms pause instead of everyone rubber-banding. Everything else is off or at vanilla values.
+# We use ServerCore for its dynamic settings and, since 0.2.17, a monsters-only activation range. When the
+# server lags it trims the simulation distance, then the view distance, then the mob caps, and puts them
+# back when it's quiet. Hostile monsters far from every player tick only now and then. Everything else is
+# off or at vanilla values.
 # Plan: workspace/server-performance/PLAN.md, option S5. Start-up notes: docs/server/STARTUP.md.
+# Why the monster changes (2026-12-21): with 17 players on 0.2.16 the server ran at ~94 ms a tick. The main
+# thread spent ~60% ticking entities (2,700 of them, ~800 of those skeletons, zombies and creepers at
+# vanilla caps scaled by 17 spread-out players) and ~14% on player movement, which loops over every
+# tracked entity. Sable's native code was NOT the cause: its six physics worker threads are also called
+# "Server thread", so spark merged their idle time into the main thread's profile.
 #
 # Keys and defaults were read from ServerCore's source for 1.5.19 (branch ver/1.21.1, MainConfig and the
 # config/data interfaces). Most of this file reloads with /servercore reload; optimizations.yml needs a restart.
@@ -38,7 +44,8 @@ dynamic:
     CHUNK_TICK_DISTANCE: 10
     MOBCAP_PERCENTAGE: 100
   # What gets trimmed when it lags, in this order (and put back in reverse order).
-  # We took out ServerCore's default chunk-tick-distance and mob-cap steps: mob caps stay vanilla.
+  # We took out ServerCore's default chunk-tick-distance step. The mob-cap step comes last, so mob caps only
+  # drop once both distances are already at their minimum.
   #
   # IMPORTANT: each "max" must be the same number as the server's own setting (server.properties, or
   # SIMULATION_DISTANCE / VIEW_DISTANCE in jarvis's compose.yaml). ServerCore starts counting from "max",
@@ -59,6 +66,13 @@ dynamic:
       min: 6
       increment: 1
       interval: 60
+    # Then natural mob caps 100% -> 50%, 10% every 15 s (ServerCore's own default step). Fewer new spawns
+    # only: nothing already alive is removed, and spawners, breeding and 4H animals aren't affected.
+    - setting: MOBCAP_PERCENTAGE
+      max: 100
+      min: 50
+      increment: 10
+      interval: 15
 
 breeding-cap:
   # Off (default): no limit on breeding. Animal raising (Whimsy 4H, Buckaroo) needs normal breeding.
@@ -102,10 +116,11 @@ commands:
     tertiary: aqua
 
 activation-range:
-  # OFF. Activation range skips ticks for entities far from players. It can freeze Create contraptions,
-  # Sable airships and mod animals (Whimsy Nature, 4H, Buckaroo), so it stays off. Don't turn it on.
-  enabled: false
-  # The rest only matters when it's on. The custom types are emptied so nothing here can apply.
+  # ON, for hostile monsters only. Activation range skips ticks for entities far from players. Applied to
+  # everything it would freeze Create contraptions, Sable airships and mod animals (Whimsy Nature, 4H,
+  # Buckaroo), so the default type below has tick-interval 1, which ServerCore treats as "excluded": every
+  # entity that isn't matched by a custom type ticks normally. Only the "monster" type is limited.
+  enabled: true
   tick-new-entities: true
   use-vertical-range: false
   skip-non-immune: false
@@ -116,10 +131,23 @@ activation-range:
     - minecraft:hopper_minecart
     - minecraft:warden
     - minecraft:ghast
+  # tick-interval 1 = never limited (ServerCore's ActivationRange.isExcluded). Keep it at 1.
   default-activation-type:
     activation-range: 16
-    tick-interval: 20
+    tick-interval: 1
     wakeup-interval: -1
     extra-height-up: false
     extra-height-down: false
-  custom-activation-types: []
+  # Hostile monsters (anything implementing Enemy: vanilla, Whimsy Mobs, Iron's, ...) more than 32 blocks
+  # from every player tick once a second, wake for a moment every 20 s, and tick fully while they have a
+  # target, are falling, burning, in water or were just hurt. Values are ServerCore's own "monster" default.
+  # Mob farms: mobs falling or in water stay active, and the kill area is near the AFK player anyway.
+  custom-activation-types:
+    - name: monster
+      activation-range: 32
+      tick-interval: 20
+      wakeup-interval: 20
+      extra-height-up: true
+      extra-height-down: false
+      entity-matcher:
+        - typeof:monster

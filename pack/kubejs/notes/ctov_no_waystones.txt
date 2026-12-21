@@ -1,0 +1,7 @@
+Waystones came back on 2026-12-20, earned only through the Whimsy Museum (BL-20261220-waystones-from-the-museum):
+none in world generation. Waystones' own village and wild waystones are off in config/waystones-common.toml
+(spawnInVillages = "DISABLED", chunksBetweenWildWaystones = 0), but ChoiceTheorem's Overhauled Village (CTOV 3.6.4)
+adds a guaranteed waystone to every one of its villages whenever Waystones is installed, whatever Waystones' config
+says. The files in data/ctov/lithostitched/worldgen_modifier/waystone/ replace CTOV's 21 modifiers of that folder with
+Lithostitched's no_op, so CTOV villages get no waystone. A CTOV update that adds a new file there needs a matching one.
+Only newly made chunks are affected either way.

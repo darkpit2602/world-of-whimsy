@@ -14,6 +14,7 @@
   var $RL = Java.loadClass('net.minecraft.resources.ResourceLocation')
   var $Reg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
   var $ArrayList = Java.loadClass('java.util.ArrayList')
+  var $Components = Java.loadClass('net.minecraft.core.component.DataComponents')
 
   var GEAR = {
     "betternether:cincinnasite_helmet": {"m": [["minecraft:generic.armor", 2, "ADD_VALUE", "HEAD", "minecraft:armor.helmet"], ["minecraft:generic.armor_toughness", 0.5, "ADD_VALUE", "HEAD", "minecraft:armor.helmet"]]},
@@ -64,7 +65,8 @@
             var attr = $Reg.ATTRIBUTE.getHolder($RL.parse(m[0])).get()
             list.add(new $Entry(attr, new $Modifier($RL.parse(m[4]), m[1], $Op.valueOf(m[2])), $SlotGroup.valueOf(m[3])))
           })
-          item.setAttributeModifiers(list)
+          // as in whimsy_balance.js: the whole component with "show in tooltip" on, so the numbers show
+          item.set($Components.ATTRIBUTE_MODIFIERS, new $Mods(list, true))
           if (e.d) item.setMaxDamage(e.d)
         })
         ok++

@@ -154,7 +154,7 @@ hash = "1b4a6f9bb0a02047a813d1db43b61dadf79779a5cb60fdaf9d0e3982c9dc8a47"
 
 [[files]]
 file = "config/adorablehamsterpets/worldgen.toml"
-hash = "ba3531f51ce9e808ef0ca425a2032ef410053e48ef98e069c2e08315127cb7cf"
+hash = "08d23df324f562c98f77ca8e78b6fdac39d1914fdf02b533281c67e41fd81515"
 
 [[files]]
 file = "config/ae2-client.toml"
@@ -854,7 +854,7 @@ hash = "865a366143df5f4d92941058c823ea48deb8445f6444b45e870331b16a444f0f"
 
 [[files]]
 file = "config/carryon-common.toml"
-hash = "2ff3600c0e0b6e38c1d90888a83e0ebf28b87e141d83f03af6edf1e9b04537ef"
+hash = "e7703986584ead401aea5005387a435ddcae9e04bd7edce7c04b87f433d5c5ac"
 
 [[files]]
 file = "config/cataclysm-common.toml"
@@ -1459,11 +1459,11 @@ hash = "f9f68a1557cdfab8394d2f4b54a2756d96451dcdddea4f5e04cb912b516ffa05"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "c6dd079dbaec55c591b86fc619d525336e3ca563c9f2ce9088fa027b8c808934"
+hash = "d9577856c804bb67835b8113920bb458ed9904ef50e9be812eddefca8dc7a330"
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "fdafa20e9ce54ef1629f3ef24fca68078ff5409d2732bb7b0197d5071ae84f06"
+hash = "a38205ceff2b1b802786752b71f90b29d6bb6f509cebb3ea2ed2ca0fbd1964a4"
 
 [[files]]
 file = "config/jei/blacklist.json"
@@ -1487,7 +1487,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "4b0d222f0d382b82ee0b0aaa4db86cbf80bc3b6b3943dddb22435ec78577d4d4"
+hash = "0cd961a3b623c59edb6233d03c23deac6e367c7239324d3a950a1c39abe9db82"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -1867,7 +1867,7 @@ hash = "ae85d0e91ab0306f2d536cfb1bb6d114f94c385aa466d62de7ba20d2c4bdb8ea"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "e81d0dfbfb510e175e14a916a619bdf1261365d03b4167e73122bbb13aabf41d"
+hash = "ff9c7340449fd2bffad1c05ea65c5349675084a00cd45bac40d6a4b10e11c57a"
 
 [[files]]
 file = "config/servercore/optimizations.yml"
@@ -2013,6 +2013,10 @@ preserve = true
 [[files]]
 file = "config/wavify-client.toml"
 hash = "129b1e71f23e748dfca017121d00c4f97f7e049bdfcd105558746097bf304991"
+
+[[files]]
+file = "config/waystones-common.toml"
+hash = "762b37abd6ade6ec5399db2f29a7ea481e6512726fbd38f5978b40da47bd19eb"
 
 [[files]]
 file = "config/wover/client.json"
@@ -6159,6 +6163,90 @@ file = "kubejs/data/croptopia/recipe/botanypots/walnut.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/beach.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/christmas.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/dark_forest.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/desert.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/desert_oasis.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/jungle.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/jungle_tree.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/mesa.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/mesa_fortified.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/mountain.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/mountain_alpine.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/mushroom.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/plains.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/plains_fortified.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/savanna.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/savanna_na.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/snowy.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/swamp.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/swamp_fortified.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/taiga.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/waystone/taiga_fortified.json"
+hash = "dde16d3a50a88042f53059e2f2ce8477eaafc54fdb13d05a6e29df0cf9ba98ca"
+
+[[files]]
 file = "kubejs/data/ec_ad/recipe/lush_mace.json"
 hash = "e569a76d6e373fff85696988ab1f684ba74e29de95de161f35809bfed685ca0b"
 
@@ -6831,6 +6919,10 @@ file = "kubejs/notes/antarchy_balance.txt"
 hash = "553f1f40f88c873a97ee1117a0e186ce3c8f1a97ab159995a3b3f15adebadf18"
 
 [[files]]
+file = "kubejs/notes/ctov_no_waystones.txt"
+hash = "186947f4a8dc8cfadc35dbc26230673bf43504f7672735eb6cbf07481ca29b44"
+
+[[files]]
 file = "kubejs/notes/irons_artifice.txt"
 hash = "354562ae4e4727b057dc263a34f9e58291bde75cea5599e1556e7868e0f21977"
 
@@ -6924,7 +7016,7 @@ hash = "4c03c3db5b2f3efa6a2fb4d8d6ca979b30b535cd2f268ba4e30d2eb670efccd4"
 
 [[files]]
 file = "kubejs/startup_scripts/better_nether_balance.js"
-hash = "6e7cc92d678538774b4140a05a793785213bcf91d8efdec3ff8ff44e297ca840"
+hash = "9e4ba8991d0ef9744f9788c54a8291818abedee8a7371afdceff5a178c793a31"
 
 [[files]]
 file = "kubejs/startup_scripts/boss_eyes.js"
@@ -6940,7 +7032,7 @@ hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
 [[files]]
 file = "kubejs/startup_scripts/whimsy_balance.js"
-hash = "eef5969c305a2cf4903bb96b5ddf8933cc34fb0992dcfd74d25c2efa257a8d1c"
+hash = "864de8235dfdba7d23c10777c978fd41d16a2c21723cb88f76dac21b18590177"
 
 [[files]]
 file = "mods/accessories.pw.toml"
@@ -7773,6 +7865,11 @@ hash = "607da40a1b301721af35c07c3ee5eb06f82c2a13722037d0cd7d2584ab2dbe57"
 metafile = true
 
 [[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "35acdf433fe8f8599f59975e848efdb717663c2c471d3a5dc18743799795a736"
+metafile = true
+
+[[files]]
 file = "mods/notenoughrecipebook.pw.toml"
 hash = "6df80014ec12832c5627e60f7c916e0cb8a9d8dbb3f7c4ff863de3a6e39957aa"
 metafile = true
@@ -8063,6 +8160,11 @@ hash = "4fe81a4ca8d46652ef0e67f548cc7da700bfdc31234a30552b712c8c962dbfbc"
 metafile = true
 
 [[files]]
+file = "mods/waystones.pw.toml"
+hash = "13cf7527bae1c7fee5228544367577fb7fc56cb85d2e02dd0d2afc30857e91f7"
+metafile = true
+
+[[files]]
 file = "mods/whimsy4h.pw.toml"
 hash = "5e5ccf60d5161abe48cc551c6d9f05ca71b49e608b54aa164b1283af0cc8ee13"
 metafile = true
@@ -8089,7 +8191,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "342f9446b97eaff5b6a67d3931192deec2dd1b104e04d8f62364a90a9c7b6a35"
+hash = "9d4e8d3f80bd28a2c0517a8ce3a750d84596c80d396f3f39d27579dc9dcf8959"
 metafile = true
 
 [[files]]
@@ -8099,7 +8201,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsymuseum.pw.toml"
-hash = "d0a2e09856e10dde9d5c6012929a65d31c80489d639f4ca575d35914c4292b13"
+hash = "2b851c1f616786ac52a77e67e5748a23e5aef66c7c8e3da01c78c555e3676188"
 metafile = true
 
 [[files]]
