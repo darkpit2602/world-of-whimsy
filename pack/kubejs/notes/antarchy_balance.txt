@@ -33,3 +33,9 @@ Follow-up (2026-12-09, Juliet: "turn off the moon pull and block duplicator ores
 Armour paths (2026-12-10, Juliet: "raise those 4 so its a choice"): Ultimate armour 4/9/7/4 (24), toughness 16,
 KB 0.4 -> 4/9/7/6 (26), toughness 18, KB 0.5, the pack's Endgame tier, level with Awakened Supremium, Ignitium,
 Cursium and the Ars Elemental heavy sets. Weapons unchanged.
+
+Antarchy 2.6.1 (2026-12-22): every value above is still in force. Values we don't set moved with the mod's own
+defaults: Kraken health 1500 -> 2000 and attack 10 -> 28, Hercules Beetle health 500 -> 1000, attack 30 -> 45 and charge
+40 -> 60, Royal Guardian armour toughness 4 -> 3 a piece. The King's health is multiplied by 1.4 in the code (3400 ->
+4760). New boss Antzilla: health 3600, attack 45. The mod's own Brutalfly is now 900; we pin 300. Open for Juan.
+Fossils: data/antarchy/tags/entity_type/fossil_blacklist.json keeps bosses out of them.

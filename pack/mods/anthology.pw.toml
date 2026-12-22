@@ -1,13 +1,13 @@
 name = "Anthology: Time & Space API"
-filename = "anthology-1.0.10+1.21.1-neoforge.jar"
+filename = "anthology-1.2.1+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/L7cI8p0P/versions/QByMQmdb/anthology-1.0.10%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/L7cI8p0P/versions/ctCPLihZ/anthology-1.2.1%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "0cc30a91db19ce0d97bed742e0dc34752b57a88878a4359ddfc8e3a667857cc4278c3ccc95dd21d6bb57e127c85d47261b6bdd117d8103d6dfcae6451cb802a4"
+hash = "37089d451dc027dd154a627dded1f882c94f9ded8877bd1a5cb5073388233d3181cde9f398ec7557df60bb398c2c970dd0d1ddd632958ee9551810a1e9a4d43f"
 
 [update]
 [update.modrinth]
 mod-id = "L7cI8p0P"
-version = "QByMQmdb"
+version = "ctCPLihZ"

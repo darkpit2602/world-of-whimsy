@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "#c:bosses",
+    {
+      "id": "antarchy:antzilla",
+      "required": false
+    },
+    {
+      "id": "antarchy:prince",
+      "required": false
+    },
+    {
+      "id": "antarchy:princess",
+      "required": false
+    },
+    {
+      "id": "cataclysm_spellbooks:ancient_ancient_remnant",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:dead_king_corpse",
+      "required": false
+    }
+  ]
+}

@@ -210,7 +210,7 @@ hash = "640f2fb771696d20ae357f4349e4bc0e323d44b1c0c4330d6c18facae4e3d8ce"
 
 [[files]]
 file = "config/antarchy/antarchy_mobs.toml"
-hash = "1e5b586a6d9c5211b7d3820d498c6223eb4e9660aea609537d2dc0213df69213"
+hash = "5d147b911164cf71b44e38c7428a9927fafd988dc1f87e0f617e96211b2ab423"
 
 [[files]]
 file = "config/antarchy/antarchy_tools.toml"
@@ -1330,7 +1330,7 @@ hash = "d94dc3253c97bc842147894bec04f1a39cc195677ffe2ea10767121fc0c78547"
 
 [[files]]
 file = "config/horseman-common.toml"
-hash = "416edc95699d475b533e25ccd80d0a3e7587a0e30c7b8ca2b6ba1111afe83b8d"
+hash = "2e873067595cab75b5e509256969e211709c3c147d08bbc15c4c48305c0eb156"
 
 [[files]]
 file = "config/horseman-server.toml"
@@ -1468,6 +1468,10 @@ hash = "f9f68a1557cdfab8394d2f4b54a2756d96451dcdddea4f5e04cb912b516ffa05"
 [[files]]
 file = "config/jade/plugins.json"
 hash = "c6dd079dbaec55c591b86fc619d525336e3ca563c9f2ce9088fa027b8c808934"
+
+[[files]]
+file = "config/jade/server-plugin-overrides.json"
+hash = "fd5351f91711481a2475f3ec2530ea370f9d9a5e9e91ac76cb9235404f6cd6b4"
 
 [[files]]
 file = "config/jade/sort-order.json"
@@ -2441,6 +2445,10 @@ hash = "59216d13121ef4dd848a6bb91b3fc71143065a9fdcb7b997d2454746929237ff"
 [[files]]
 file = "kubejs/data/antarchy/tags/block/duplicator_tree_blacklist.json"
 hash = "f882f5762726cdcc5df385b01a25d78e5bd50c5e674850267936b1520cc6289b"
+
+[[files]]
+file = "kubejs/data/antarchy/tags/entity_type/fossil_blacklist.json"
+hash = "8fa4e9f2c9984e3c9a95c1d1f09485cd9bb4733480058a24304ca1cbf3fd0b3b"
 
 [[files]]
 file = "kubejs/data/betternether/loot_table/chests/city.json"
@@ -7180,7 +7188,7 @@ hash = "7f930b022d24b1c26620757498baa4ce0ebc68025916d643f552f44bdd042620"
 
 [[files]]
 file = "kubejs/notes/antarchy_balance.txt"
-hash = "553f1f40f88c873a97ee1117a0e186ce3c8f1a97ab159995a3b3f15adebadf18"
+hash = "7b05c209952bf2c38292ae3958842fa3afafd90243ab82635fabe6ebf116256d"
 
 [[files]]
 file = "kubejs/notes/irons_artifice.txt"
@@ -7324,8 +7332,23 @@ hash = "44791600b6d51fed024525689166334f8e3bc97cce2acef9190f244319ea6cf8"
 metafile = true
 
 [[files]]
+file = "mods/ae2-crafting-tree-refreshed.pw.toml"
+hash = "68c6960ae8f999a06c5d564dac73aa77fbad54a96f3d326c9caa51756fd7a86b"
+metafile = true
+
+[[files]]
+file = "mods/ae2-import-export-card.pw.toml"
+hash = "f1f8075f8429887c1aa182a4d3f1e8cf2b662d04b95260e48374f52ab05ae591"
+metafile = true
+
+[[files]]
 file = "mods/ae2-jei-integration.pw.toml"
 hash = "ca8c7d2232f0f667c25c22dd404aaa0c0b521278142aa15df550d79a1ca25f5b"
+metafile = true
+
+[[files]]
+file = "mods/ae2-network-analyser.pw.toml"
+hash = "d3f70105c53fea2eff787d2cd7c3adcfbc99019104a6ed1454a3ae715613730e"
 metafile = true
 
 [[files]]
@@ -7350,12 +7373,12 @@ metafile = true
 
 [[files]]
 file = "mods/antarchy.pw.toml"
-hash = "820a79bde9d2f89ff245a5027166196cee4178f2e0f2500fb933ebe8e6bdfea9"
+hash = "f2f0286457f9fabe6ab27fe662f4de3ca1e8c8585ddf0fba1fe5466d80e70ba7"
 metafile = true
 
 [[files]]
 file = "mods/anthology.pw.toml"
-hash = "720414112f0fa60623670bb800103cab5c923607cc81c2f3085241f25aec4d18"
+hash = "6578acf69a5139fbaa2d0a608edd68f3667ca78b1c06b263c1eba7da4660ccb8"
 metafile = true
 
 [[files]]
@@ -7729,6 +7752,11 @@ hash = "b9c7e06aaedf28d4f5fd4d002aa290b755bea76a9c2c0012a4a46efea1a3ef7d"
 metafile = true
 
 [[files]]
+file = "mods/extended-ae.pw.toml"
+hash = "730b3d902ab6820070125a617bd22811e38948758d2a0a01d14b0fec92696d9b"
+metafile = true
+
+[[files]]
 file = "mods/extreme-reactors.pw.toml"
 hash = "a0e98b12d824759f6b39eae1d428e7df6fe63a72b85d17dde4e3c002521e7261"
 metafile = true
@@ -8099,6 +8127,11 @@ hash = "d7ff27bf5e0c0bd5ede8303d5a41cec193f700292c78c86ad6812a5193f013d9"
 metafile = true
 
 [[files]]
+file = "mods/merequester.pw.toml"
+hash = "b93a8c2cb2ec7515207f9ad906cb9a500744f7d270c6409ddbf2dd1a02640daa"
+metafile = true
+
+[[files]]
 file = "mods/miners-delight.pw.toml"
 hash = "13481133d139f134bd3407983e29f86df835ff66bacb013d9d43e14f155241f4"
 metafile = true
@@ -8251,6 +8284,11 @@ metafile = true
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
+metafile = true
+
+[[files]]
+file = "mods/pylons.pw.toml"
+hash = "a503bf930c565cec29590565c5fb07a81d61e818d39a592042d484c37cacc42a"
 metafile = true
 
 [[files]]
@@ -8450,7 +8488,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsy4h.pw.toml"
-hash = "5e5ccf60d5161abe48cc551c6d9f05ca71b49e608b54aa164b1283af0cc8ee13"
+hash = "aa880081ffa8e81cb3db7e693df4f6f2d7067ba9e285acf1bc56babd1e4d5e00"
 metafile = true
 
 [[files]]
@@ -8460,12 +8498,12 @@ metafile = true
 
 [[files]]
 file = "mods/whimsybuckaroo.pw.toml"
-hash = "05b796415ee4cbdc3133f6daa476b9221932e34d0962bffc978876c64249371d"
+hash = "d29376589f4b2946c0d9f48d22ee71b8e08006a5cd329c98bf721b458ccbeaab"
 metafile = true
 
 [[files]]
 file = "mods/whimsychristmas.pw.toml"
-hash = "ce78bae7bdb35bba330e27f401f3bdf8855f3937ded457575d4e84c602cf471a"
+hash = "37832fd9d676e20158809457c6ebd313725d913b1b4058ced697a1ba1d7c76ae"
 metafile = true
 
 [[files]]
@@ -8475,7 +8513,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "7f9e4704d289c6962e6c53483f9d834054e3da18795113d060a01737a47f1463"
+hash = "a1eff728c46fba58df36a5ccd70b33b07d538042d878757783f283393b7604c8"
 metafile = true
 
 [[files]]

@@ -1,13 +1,13 @@
 name = "Antarchy"
-filename = "antarchy-2.5.2+1.21.1-neoforge.jar"
+filename = "antarchy-2.6.1+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/bnrJEOg5/versions/adGTUa6f/antarchy-2.5.2%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/bnrJEOg5/versions/SXUbzeWk/antarchy-2.6.1%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "f290845e2b66dd4e8afc5744e731f1c6f1f8ed85cdf4b5da5981c106011f8e05c5b74e735f7eec07bfdbbefa29e8820d617adf2f380f4fb3ff7645ef9ca15473"
+hash = "87a81a415bc8609f57c23f526f4a48dce72c512ec43872420f0aa39de7151e060ad88825311a864c3abaf649b59121a42b43676f54a254b81c59b08a67f463ff"
 
 [update]
 [update.modrinth]
 mod-id = "bnrJEOg5"
-version = "adGTUa6f"
+version = "SXUbzeWk"

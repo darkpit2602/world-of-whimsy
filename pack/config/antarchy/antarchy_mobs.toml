@@ -13,3 +13,8 @@
 [basilisk]
 	# 2026-12-18, netherite: 150 -> 300
 	health = 300.0
+
+[royalBosses]
+	# 2026-12-22, Juan: every boss gets half its health again per extra player from Whimsy Items (BossCrowd), the King
+	# and Queen included, so Antarchy's own scaling is off and the two do not add up.
+	multiplayerScalingEnabled = false
