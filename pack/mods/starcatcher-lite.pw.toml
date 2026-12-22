@@ -1,0 +1,13 @@
+name = "Starcatcher Lite"
+filename = "starcatcher_lite-2.0-NEOFORGE-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eqzLzQvb/versions/L6cNxoQy/starcatcher_lite-2.0-NEOFORGE-1.21.1.jar"
+hash-format = "sha512"
+hash = "523629f65093a9e2a75d2fbc02df3fa3dedbdca679ce5687688c6b7b45ee2d103239fea11d428358298f0464246d045ce38a9f7271a7edef149bc089d4028b1d"
+
+[update]
+[update.modrinth]
+mod-id = "eqzLzQvb"
+version = "L6cNxoQy"

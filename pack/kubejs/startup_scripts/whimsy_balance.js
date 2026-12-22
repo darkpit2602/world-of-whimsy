@@ -37,3 +37,18 @@ ItemEvents.modification(event => {
   })
   console.info('whimsy balance: changed ' + ok + ' items, ' + bad + ' failed')
 })
+
+// Iron's Crown is Iron's Spellbooks' developer item (20 armour, 20 toughness, 20 knockback resistance, 9900 mana, 90%
+// cooldown reduction). Juan, 2026-12-22: only for its look. An empty list would bring the item's own numbers back, so
+// it holds one armour line of 0, and the tooltip shows no stat lines.
+ItemEvents.modification(event => {
+  try {
+    event.modify('irons_spellbooks:gold_crown', item => {
+      var list = new $ArrayList()
+      list.add(new $Entry($Reg.ATTRIBUTE.getHolder($RL.parse('minecraft:generic.armor')).get(), new $Modifier($RL.parse('whimsy:cosmetic_crown'), 0, $Op.valueOf('ADD_VALUE')), $SlotGroup.valueOf('HEAD')))
+      item.set($Components.ATTRIBUTE_MODIFIERS, new $Mods(list, false))
+    })
+  } catch (err) {
+    console.error('whimsy balance: could not empty the crown: ' + err)
+  }
+})
