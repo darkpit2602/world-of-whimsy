@@ -7215,8 +7215,16 @@ file = "kubejs/server_scripts/apothic_enchanting.js"
 hash = "e3b40557edf675f866a497c293dd74929c8bb5612ae32fa131a75eb17428553c"
 
 [[files]]
+file = "kubejs/server_scripts/ars_lightning_credit.js"
+hash = "519939d0929f1ca56a7b0873ce2f34ac151719eb61b4b85367e99fda3272b02b"
+
+[[files]]
 file = "kubejs/server_scripts/better_nether.js"
 hash = "1c0d839f97dc95a56ac58700d936a4422d1fed7b2b8330f3eb1bd4e29d8e1641"
+
+[[files]]
+file = "kubejs/server_scripts/broom_xp.js"
+hash = "7b104a2311e3a06017f5d2c8bbe436cb4ce0cd3c917d1785e717e19ca9facdd1"
 
 [[files]]
 file = "kubejs/server_scripts/claim_fire.js"
@@ -7263,6 +7271,10 @@ file = "kubejs/server_scripts/lets_do_furniture.js"
 hash = "857b40a6956ea554723952faf40dcbe331342001e7e68de858fec575e759aa3f"
 
 [[files]]
+file = "kubejs/server_scripts/login_protection.js"
+hash = "ac60ae1eb7472ba1381a255d78e2c6ce97c27b476ff1fbf065a2d77cf4251d07"
+
+[[files]]
 file = "kubejs/server_scripts/magic_vibe_decorations.js"
 hash = "9b508d1756c9456c34741fdd4eb8a59c6f541418ab42b373e88c6cc53f48b328"
 
@@ -7275,12 +7287,28 @@ file = "kubejs/server_scripts/main.js"
 hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
 [[files]]
+file = "kubejs/server_scripts/mystical_crystal_quest.js"
+hash = "0f8a69a2edb71de868e88d362be72fcad3d587133ab1cb719a4b6ce02ac955ee"
+
+[[files]]
+file = "kubejs/server_scripts/pet_spell_safety.js"
+hash = "c796c251fae9a48972bf9082d576160801af42cb8c9c7f7db6a49b37960d11e3"
+
+[[files]]
 file = "kubejs/server_scripts/pharaoh_guard.js"
 hash = "bbc890da8fc614e2ae11bbc8a3242cc274612adb2c0071935c2943170432bd6a"
 
 [[files]]
 file = "kubejs/server_scripts/productivetrees_fruit_swap.js"
 hash = "7042280b55b7870a5788c57e06ed7b44023ac91bdc9f3a36cf3abd400218a3ce"
+
+[[files]]
+file = "kubejs/server_scripts/sculkraptor_tools.js"
+hash = "5f21d56ff3e415c8a9a2ffc979534d145ab932d3766972aee85a1cdc4fdad7d2"
+
+[[files]]
+file = "kubejs/server_scripts/tamed_sculkraptor.js"
+hash = "d07c90934d4f80b10b0a164f743946dc32a36d2dec2d161fdf230a054e82223f"
 
 [[files]]
 file = "kubejs/server_scripts/vanilla_delight.js"
@@ -8534,7 +8562,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "8086189c6ed16e6d11eef37d655ea46f57cc35a50b076e2c13ec1a09e6638e75"
+hash = "cbe2a52ed67ed9bcda11cd2339f751d5886229b72f7213074d347b91b3a19b4e"
 metafile = true
 
 [[files]]
