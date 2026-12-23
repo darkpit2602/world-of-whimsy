@@ -13,6 +13,8 @@
 	shovelAttackDamage = 9.0
 
 [ultimateBow]
+	# No free Flame: enchant it like any bow (Juliet, 2026-12-23)
+	comesEnchantedWithFlame = false
 	# 18 -> 9
 	attackDamage = 9.0
 
@@ -41,6 +43,12 @@
 	impactDamage = 20.0
 
 [royalGear]
+	# No free Protection/Fire/Projectile/Blast Protection X: enchant it like any armour (Juliet, 2026-12-23)
+	comesEnchanted = false
 	# 112 -> 77 tooltip (2026-12-18, Juan: melee at about 150 a second at tier 6, full-set ranged at 126 to 130; it was 207).
 	# Waited for the Royal ranged gear: docs/balance/ranged-trinkets-and-set-bonuses.md
 	guardianSwordAttackDamage = 76.0
+
+[krakensGrasp]
+	# No free Loyalty III: enchant it like any trident (Juliet, 2026-12-23)
+	innateLoyalty = false

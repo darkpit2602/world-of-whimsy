@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "antarchy:giant_frying_pan",
+      "required": false
+    }
+  ]
+}

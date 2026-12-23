@@ -214,7 +214,7 @@ hash = "5d147b911164cf71b44e38c7428a9927fafd988dc1f87e0f617e96211b2ab423"
 
 [[files]]
 file = "config/antarchy/antarchy_tools.toml"
-hash = "9883a259a9005f22d8f1fdfe9369a3768b5f629cfcbf99430a6c87f478533bcb"
+hash = "c944c08438f6d942f033b7222a6048186dd70048d98e60a83a1495965ee6e1de"
 
 [[files]]
 file = "config/apotheosis/apothic_attributes.cfg"
@@ -2423,6 +2423,10 @@ file = "kubejs/data/antarchy/neoforge/biome_modifier/ores_in_overworld.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
+file = "kubejs/data/antarchy/recipe/giant_frying_pan.json"
+hash = "6e9cf6e38cb0e4741781dc9332b7556b3db5ca4844791990f827345ac6431903"
+
+[[files]]
 file = "kubejs/data/antarchy/recipe/ultimate/ultimate_boots.json"
 hash = "d6494b640d4db01ad02e0f0be5190563efffb63ce2965216f8a26bb4e4b46420"
 
@@ -2449,6 +2453,10 @@ hash = "4949e667aed543f2353e7e2bbaf49b9d3f8951d0b4474b3946ea7aff75c8a95a"
 [[files]]
 file = "kubejs/data/antarchy/tags/entity_type/fossil_blacklist.json"
 hash = "8fa4e9f2c9984e3c9a95c1d1f09485cd9bb4733480058a24304ca1cbf3fd0b3b"
+
+[[files]]
+file = "kubejs/data/ars_nouveau/recipe/second_armor_upgrade.json"
+hash = "8b983395d566f43445786dcdc1d9bdb62408fbbf45a9b1e85cae6a561dd507b6"
 
 [[files]]
 file = "kubejs/data/betternether/loot_table/chests/city.json"
@@ -6767,6 +6775,10 @@ file = "kubejs/data/minecraft/tags/block/sand.json"
 hash = "4bca77f42618336b22c3cacb3b9859e9367fdfce9b24227d9f106519c2287b21"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/item/enchantable/fire_aspect.json"
+hash = "062da7648fa86481a3aa546305149c2bded3a64d440d976028a51b89b08e842c"
+
+[[files]]
 file = "kubejs/data/minecraft/tags/item/sand.json"
 hash = "4bca77f42618336b22c3cacb3b9859e9367fdfce9b24227d9f106519c2287b21"
 
@@ -7188,7 +7200,7 @@ hash = "7f930b022d24b1c26620757498baa4ce0ebc68025916d643f552f44bdd042620"
 
 [[files]]
 file = "kubejs/notes/antarchy_balance.txt"
-hash = "7b05c209952bf2c38292ae3958842fa3afafd90243ab82635fabe6ebf116256d"
+hash = "8f8e68db7f4fe57624d1dc969360e2fed1b1516898f49b7b60ff8efe22b012d3"
 
 [[files]]
 file = "kubejs/notes/irons_artifice.txt"
@@ -8562,7 +8574,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "cbe2a52ed67ed9bcda11cd2339f751d5886229b72f7213074d347b91b3a19b4e"
+hash = "79f77550a3b79552fe21eb790dc88c2e29561c7f240ada62200173e3772367c4"
 metafile = true
 
 [[files]]
@@ -8572,7 +8584,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsymuseum.pw.toml"
-hash = "2c4d0201f66191f08de9215f6fe449dd7915e082409c77e182a399228c379b01"
+hash = "92a3b03f877a89a84a62700e5736f3eedc55b19a3e98f457892b2fbd08ac1ca6"
 metafile = true
 
 [[files]]

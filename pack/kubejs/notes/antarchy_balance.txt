@@ -39,3 +39,11 @@ defaults: Kraken health 1500 -> 2000 and attack 10 -> 28, Hercules Beetle health
 40 -> 60, Royal Guardian armour toughness 4 -> 3 a piece. The King's health is multiplied by 1.4 in the code (3400 ->
 4760). New boss Antzilla: health 3600, attack 45. The mod's own Brutalfly is now 900; we pin 300. Open for Juan.
 Fossils: data/antarchy/tags/entity_type/fossil_blacklist.json keeps bosses out of them.
+
+Royal armour (2026-12-23, Juliet: "they should be enchanted by the player like any other armor"): royalGear.comesEnchanted
+true -> false. The mod gave every piece Protection, Fire, Projectile and Blast Protection X and put them back every tick.
+The rest of the mod's gear that enchanted itself comes plain too: the Ultimate Bow (Flame, ultimateBow.comesEnchantedWithFlame),
+Kraken's Grasp (Loyalty III, krakensGrasp.innateLoyalty), the Giant Frying Pan (Fire Aspect II, set every tick, so no grindstone
+took it off) and Feather Rising on the Blood Crystal and Assailant boots. The last two have no setting: Whimsy Items' mixins
+GiantFryingPanMixin and AntarchyFeatherRisingMixin, and the pan's recipe without the enchantment. A piece made before keeps
+its enchantments, and a grindstone now takes them off.
