@@ -1,8 +1,8 @@
 name = "Whimsy Museum"
-filename = "whimsymuseum-1.3.2.jar"
+filename = "whimsymuseum-1.3.3.jar"
 side = "both"
 
 [download]
-url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsymuseum-v1.3.2/whimsymuseum-1.3.2.jar"
+url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsymuseum-v1.3.3/whimsymuseum-1.3.3.jar"
 hash-format = "sha256"
-hash = "8b97ded675f837308a07dc6420a3994536abd77dbc7604c6d3d38aaa94893661"
+hash = "1fed83ce1c7772a5b9c2f8df948152355b0ae0b784ad38ef64bc0b52ca8909e5"

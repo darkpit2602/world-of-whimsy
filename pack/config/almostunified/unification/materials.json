@@ -29,7 +29,17 @@
     "c:wires/{material}"
   ],
   "ignored_tags": [],
-  "ignored_items": [],
+  "ignored_items": [
+    "antarchy:uranium_ore",
+    "antarchy:deepslate_uranium_ore",
+    "antarchy:broodstone_uranium_ore",
+    "antarchy:rockite_uranium_ore",
+    "antarchy:raw_uranium",
+    "antarchy:raw_uranium_block",
+    "antarchy:uranium_ingot",
+    "antarchy:uranium_nugget",
+    "antarchy:uranium_block"
+  ],
   "ignored_recipe_types": [
     "cucumber:shaped_tag"
   ],
