@@ -1318,31 +1318,6 @@
 			x: 1.5d
 			y: 10.75d
 		}
-		{
-			dependencies: [
-				"1CAE5E5D0D89C031"
-				"1722FC1E9A5EBC1D"
-			]
-			hide_dependency_lines: true
-			id: "16077EEFEA6010D0"
-			optional: true
-			rewards: [
-				{
-					id: "1965CEB252706F02"
-					type: "xp"
-					xp: 25
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "6DEB2E5C5A4896AB"
-					type: "checkmark"
-				}
-			]
-			x: 3.0d
-			y: 10.75d
-		}
 	]
 	progression_mode: "flexible"
 }

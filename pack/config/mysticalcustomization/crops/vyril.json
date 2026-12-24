@@ -1,0 +1,12 @@
+{
+  "name": "Vyril",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagradditions:6",
+  "ingredient": { "item": "whimsymuseum:vyril_shard" },
+  "color": "6f86f2",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_rock",
+    "essence": "mysticalagriculture:item/essence_gem",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  }
+}

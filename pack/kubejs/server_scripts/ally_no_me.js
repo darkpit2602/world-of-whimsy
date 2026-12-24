@@ -12,6 +12,8 @@
 //   network's security changes); new links need a right-click on the access point, which allies can't do any more.
 // - Hoppers, pipes and other automation aren't players and aren't touched; neither are fake players (deployers etc.).
 // - Players in FTB Chunks' admin bypass mode (/ftbchunks admin bypass_protection) are let through.
+// - Claims whose owner set FTB Chunks' block mode to "public" are open to everyone, AE2 included (rain, 2026-12-23):
+//   "block interact" decides right-clicks, "block edit" decides breaking.
 // Any error inside the check lets the action through (and logs it), so a broken API can never lock members out.
 const ANME_MODS = ['ae2', 'appflux', 'arseng', 'ae2wtlib', 'appmek', 'appex', 'applied_oritech', 'megacells',
   'advanced_ae']
@@ -21,10 +23,12 @@ const ANME_MSG_COOLDOWN_MS = 2000
 let anmeApi = null
 let anmeChunkDimPos = null
 let anmeFakePlayer = null
+let anmeProps = null
 try {
   anmeApi = Java.loadClass('dev.ftb.mods.ftbchunks.api.FTBChunksAPI')
   anmeChunkDimPos = Java.loadClass('dev.ftb.mods.ftblibrary.math.ChunkDimPos')
   anmeFakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer')
+  anmeProps = Java.loadClass('dev.ftb.mods.ftbchunks.api.FTBChunksProperties')
   console.info('[ally_no_me] ready: AE2 blocks in claims are for party members only')
 } catch (x) {
   anmeApi = null
@@ -41,13 +45,23 @@ function anmeIsMeBlock(block) {
 }
 
 // True when this player must be kept out of this AE2 block.
-function anmeBlocked(player, block) {
+function anmeBlocked(player, block, breaking) {
   if (anmeApi == null || player == null || !anmeIsMeBlock(block)) return false
-  return anmeOutsider(player, block)
+  return anmeOutsider(player, block, breaking)
 }
 
 // True when the block is in a player or party claim and the player isn't a member of that team.
-function anmeOutsider(player, block) {
+function anmePublic(team, breaking) {
+  try {
+    return String(team.getProperty(breaking ? anmeProps.BLOCK_EDIT_MODE : anmeProps.BLOCK_INTERACT_MODE))
+      .toLowerCase() == 'public'
+  } catch (x) {
+    console.warn('[ally_no_me] could not read the claim mode, treating it as not public: ' + x)
+    return false
+  }
+}
+
+function anmeOutsider(player, block, breaking) {
   if (player instanceof anmeFakePlayer) return false
   const api = anmeApi.api()
   if (!api.isManagerLoaded()) return false
@@ -58,7 +72,8 @@ function anmeOutsider(player, block) {
   if (chunk == null) return false
   const data = chunk.getTeamData()
   if (data == null || data.getTeam().isServerTeam()) return false
-  return !data.isTeamMember(uuid)
+  if (data.isTeamMember(uuid)) return false
+  return !anmePublic(data.getTeam(), breaking)
 }
 
 function anmeTell(player, what) {
@@ -72,7 +87,7 @@ function anmeTell(player, what) {
 
 BlockEvents.rightClicked(event => {
   try {
-    if (!anmeBlocked(event.player, event.block)) return
+    if (!anmeBlocked(event.player, event.block, false)) return
   } catch (x) {
     console.warn('[ally_no_me] check failed, allowing: ' + x)
     return
@@ -83,7 +98,7 @@ BlockEvents.rightClicked(event => {
 
 BlockEvents.broken(event => {
   try {
-    if (!anmeBlocked(event.player, event.block)) return
+    if (!anmeBlocked(event.player, event.block, true)) return
   } catch (x) {
     console.warn('[ally_no_me] check failed, allowing: ' + x)
     return

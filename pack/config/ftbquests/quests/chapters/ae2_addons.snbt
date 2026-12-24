@@ -514,15 +514,6 @@
 				}
 				{
 					count: 1L
-					id: "664309D3375DFE43"
-					item: {
-						count: 1
-						id: "appex:experience_p2p_tunnel"
-					}
-					type: "item"
-				}
-				{
-					count: 1L
 					id: "232A24C09136D10D"
 					item: {
 						count: 1

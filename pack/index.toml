@@ -1122,7 +1122,7 @@ hash = "93fc8519717fbe490c0698574273d5765f4da931122b10a7d037fc0639a133e1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae2_addons.snbt"
-hash = "d7d128aefbc3e302959aed186b14b3687909330c0edbbc75c96a139fd7c5ed25"
+hash = "4ef8dee0d338fdf94d0664659daed8f7d0418220e1654fa33d52e4c7178d8540"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/applied_energistics_2.snbt"
@@ -1186,7 +1186,7 @@ hash = "875917715c30f0bd1e3f673d82502fcd1acebeed5b725fdaa9e7022e6b9e92b6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/lets_do.snbt"
-hash = "ed82eaaf61b53e5aa97a87531a9c805a885279382b24f58da29af2399d34758c"
+hash = "9fead003e254f825678334a9a92fdf657973caa361d4d3de70d79e81513aa8a0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/lets_do_farm.snbt"
@@ -1202,7 +1202,7 @@ hash = "df7f9026c3783897b66c5cdbc0368d5f8dd0875cb7f11223d0d351bae0e237b4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mystical_agriculture.snbt"
-hash = "784cdd2f641227696531d0a2f6cbdcfe7699a3575f3113968d7da42dc1961536"
+hash = "1d4448a75eee2e2b124c5c035a306bde76f312fb0dbc84b9f454cd1a25004e0f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/novelties.snbt"
@@ -1234,7 +1234,7 @@ hash = "86ce7c11b48700a2df2f12aa6b19659044dced28bc446c4f5de4d9a2c58aeeed"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/productive_bees.snbt"
-hash = "a8238fead4ed409637ebf603083feacb69bbc2d84f4d3cada9460ff2b9117daa"
+hash = "241dd4f284181e16435c15a7eb70cb0d029770588e85472dfdbd9cec99639aba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/productive_trees.snbt"
@@ -1294,7 +1294,7 @@ hash = "29d47ae6d733546ee2443b53597cb260bc70327d34cc7ef8491e66d3cb5500e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "84b02eb4bbc5b3dba9c4c54eb52665e31ce260a03ea30ff89bcaf129b1a27efb"
+hash = "f51a245cd2850a8baca4de2c07180d8581cc365a23f55d5a234b81e266cb157e"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -1519,7 +1519,7 @@ hash = "1a16bebe5a1fb9f6e3a81fd00bbaf20cfe28b15de54be97caddf21b638c26f84"
 
 [[files]]
 file = "config/livingwind-common.toml"
-hash = "3026c5888ca164a35187a1fdedf72368d7e325fc8adb300cb722d1fdd145d318"
+hash = "ab701b37eb008d229948a086c960ae65df819c37f4f097aaff9bd47892e50f58"
 
 [[files]]
 file = "config/lodestone-client.toml"
@@ -1588,6 +1588,10 @@ hash = "f2e58b537a0fc500633555d19641cbd3746dcc62eb6e3b4461e4af8b451607bb"
 [[files]]
 file = "config/mysticalagriculture-common.toml"
 hash = "5f70c9de37c320ec97211d46d91117139466587a4fa7593a89686cbed11a4895"
+
+[[files]]
+file = "config/mysticalcustomization/crops/vyril.json"
+hash = "92bb501a076798ddbe50d2924103a66292f93aefcdb688e60ba44c1a1a458ba1"
 
 [[files]]
 file = "config/naturalist-server.toml"
@@ -2405,6 +2409,42 @@ hash = "6d226983b0b6efa1202e0d9a185b54c63a26025033ad232c5eb5ce19cd3dc386"
 [[files]]
 file = "kubejs/data/alshanex_familiars/tags/worldgen/biome/has_structure/graveyard.json"
 hash = "62fb8232040daaa685657fee6bca4f1c7eff7208abd14c31353aefccab679fd2"
+
+[[files]]
+file = "kubejs/data/antarchy/loot_table/chests/ultimate_dungeon/cage.json"
+hash = "6d5402003fac3c898a4810e2a29a835c728ccc93d198ed362698597fd27d38b3"
+
+[[files]]
+file = "kubejs/data/antarchy/loot_table/chests/ultimate_dungeon/ominous_vault.json"
+hash = "6e97544ab40c788cf340c39f420f0654fa943a1ad2405e5319180ffc524984ac"
+
+[[files]]
+file = "kubejs/data/antarchy/loot_table/chests/ultimate_dungeon/ominous_vault_1.json"
+hash = "21ff73cc169211959f691ace964549e0a442e9361772786b858ac4e94192a60b"
+
+[[files]]
+file = "kubejs/data/antarchy/loot_table/chests/ultimate_dungeon/ominous_vault_2.json"
+hash = "57ec3bbaa01b18cfe2b05fb8e65a2c5c351333baa843e9f2b1da8ad5ecf9828b"
+
+[[files]]
+file = "kubejs/data/antarchy/loot_table/chests/ultimate_dungeon/ominous_vault_3.json"
+hash = "772554b5a55c96ee9720020f47f57523ad0d5f2b88d4ea13b7dc81131630bb99"
+
+[[files]]
+file = "kubejs/data/antarchy/loot_table/chests/ultimate_dungeon/vault.json"
+hash = "08fcbef1de7635274d90f93e8f4a96920eb99d434ea3b92ba7d07815f92d709b"
+
+[[files]]
+file = "kubejs/data/antarchy/loot_table/chests/ultimate_dungeon/vault_1.json"
+hash = "0ce4f26b4a3236258a052346e8a53da5993c14936781bc5221e65ac14cda450d"
+
+[[files]]
+file = "kubejs/data/antarchy/loot_table/chests/ultimate_dungeon/vault_2.json"
+hash = "08376049b4d90a43b0137429aaf88d7b338626800a6038150d5010232f5e900d"
+
+[[files]]
+file = "kubejs/data/antarchy/loot_table/chests/ultimate_dungeon/vault_3.json"
+hash = "7936c04cd82dd834e5853bcb02a9e50a627610cc6bce91182347a60292f080fa"
 
 [[files]]
 file = "kubejs/data/antarchy/neoforge/biome_modifier/apple_cow_spawns.json"
@@ -6891,6 +6931,10 @@ file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/white_wool.json
 hash = "6d7a3d8df0019a894a63e2c6347f053f0c8892c70f6ffe178c4f6eb4007a4c7d"
 
 [[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/whimsymuseum/vyril_shard.json"
+hash = "c61a1a11bf44856c0465880c8e13de46ca123a3e6dfc3c7bbec3dc9f16047543"
+
+[[files]]
 file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
 hash = "59989bebebbb526b44ddcb5d912c1ee66dcbc046befa0ed3595ae539a54dc0ff"
 
@@ -6905,6 +6949,22 @@ hash = "44ab96a96279014b616253e0d56266fb9ccf4b471a658baa0b06ee2671443082"
 [[files]]
 file = "kubejs/data/oritech/worldgen/placed_feature/resource_node_rare.json"
 hash = "449c980a81f3e9a279b8e0a2bb940f3afa9d68521325d83d6902e223907c28df"
+
+[[files]]
+file = "kubejs/data/powah/recipe/energizing/energized_steel_block_from_blocks.json"
+hash = "50c072d7e10a9bfa480830955f20d4812135b269c87cea7b9338b1618719298b"
+
+[[files]]
+file = "kubejs/data/powah/recipe/energizing/niotic_crystal_block_from_diamond_block.json"
+hash = "d7892ee156ed2265053c799a32ae06146d064a692e452739540d3f1209d1ccfe"
+
+[[files]]
+file = "kubejs/data/powah/recipe/energizing/spirited_crystal_block_from_emerald_block.json"
+hash = "c1cf4ee0c2c5a2d8af69d5b7a96d490f432d44ce0eccc72735da9018799d3d17"
+
+[[files]]
+file = "kubejs/data/powah/recipe/energizing/uraninite_block_from_uranium_block.json"
+hash = "75b0622ed051ad552f50c5eb14807c5ef09248fd9077b0c354050e52d3af0d17"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/ars_nouveau/air_essence.json"
@@ -7216,7 +7276,7 @@ hash = "4b670721aff7bd173f1d97a132889384a33be22a612f4ba82a74d0b68eddacbc"
 
 [[files]]
 file = "kubejs/server_scripts/ally_no_me.js"
-hash = "fe271e60a2ad0e22d6a7f517ef38a94bddedc1617b46f791c8a5355c927d41a5"
+hash = "a6f069245b418cc86160f8edfcf8db1db74973d90c3ab3a7c8841fe992119c82"
 
 [[files]]
 file = "kubejs/server_scripts/antarchy_alpha_mantis_rarity.js"
@@ -7313,6 +7373,10 @@ hash = "bbc890da8fc614e2ae11bbc8a3242cc274612adb2c0071935c2943170432bd6a"
 [[files]]
 file = "kubejs/server_scripts/productivetrees_fruit_swap.js"
 hash = "7042280b55b7870a5788c57e06ed7b44023ac91bdc9f3a36cf3abd400218a3ce"
+
+[[files]]
+file = "kubejs/server_scripts/queen_grave.js"
+hash = "334e6b114a2affdc9c3bdeed8729045714ccd1be19c99f56ef434e3cdca5cd39"
 
 [[files]]
 file = "kubejs/server_scripts/sculkraptor_tools.js"
@@ -7660,6 +7724,11 @@ metafile = true
 [[files]]
 file = "mods/common-storage-lib.pw.toml"
 hash = "973d189eb0bb8a514bebc50e78bdbcc5f9e7b3d4869b3a9718ca63ca3afff215"
+metafile = true
+
+[[files]]
+file = "mods/construction-sticks.pw.toml"
+hash = "01234d366f292e438e1c0f30a91a5f514dc208a70755bfcd4e15959767ad0478"
 metafile = true
 
 [[files]]
@@ -8233,6 +8302,11 @@ hash = "27f1f04ff481189d2c1d725a07c791f2f19e10b5c68a0180a4e61a07e2d5a636"
 metafile = true
 
 [[files]]
+file = "mods/mystical-customization.pw.toml"
+hash = "219ff3a5001c0ec619f7cc8ef5eb3aa6a836e3738e734c384c6376efeacfbf21"
+metafile = true
+
+[[files]]
 file = "mods/naturalist.pw.toml"
 hash = "607da40a1b301721af35c07c3ee5eb06f82c2a13722037d0cd7d2584ab2dbe57"
 metafile = true
@@ -8549,7 +8623,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsy4h.pw.toml"
-hash = "aa880081ffa8e81cb3db7e693df4f6f2d7067ba9e285acf1bc56babd1e4d5e00"
+hash = "385687ab5041389e2530d3400a5a272c0c0297d4c484eeaf642b3eb8e1483aa0"
 metafile = true
 
 [[files]]
@@ -8584,7 +8658,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsymuseum.pw.toml"
-hash = "92a3b03f877a89a84a62700e5736f3eedc55b19a3e98f457892b2fbd08ac1ca6"
+hash = "6fd1c83508f64f14237d18889dbfdfede2505af4bf0a5c8bc8445ecb8d71c757"
 metafile = true
 
 [[files]]
@@ -8599,7 +8673,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsypost.pw.toml"
-hash = "8858d3b5ca594b2cb946299002983e57db10d12eed55690f655d7fe774dad83b"
+hash = "8f21cf50f9a048177833fb4521e1026d264600bfb6fbb5ae8e67fa6f9c1409a7"
 metafile = true
 
 [[files]]

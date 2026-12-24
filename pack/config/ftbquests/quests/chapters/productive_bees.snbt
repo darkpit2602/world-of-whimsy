@@ -983,34 +983,6 @@
 		}
 		{
 			dependencies: [
-				"18AFD4C2D71423D7"
-			]
-			id: "2C493CA4EED27BBB"
-			optional: true
-			rewards: [
-				{
-					id: "1C2D19F9A0C1FBB2"
-					type: "xp"
-					xp: 100
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					count: 1L
-					id: "153397768E1BE47B"
-					item: {
-						count: 1
-						id: "productivebees:cryo_stasis"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 8.75d
-		}
-		{
-			dependencies: [
 				"13684B1E985A6502"
 			]
 			id: "19A5A97D7B0607A5"

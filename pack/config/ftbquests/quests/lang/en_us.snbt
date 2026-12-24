@@ -743,7 +743,7 @@
 	"quest.12DF2D024FB2605D.quest_subtitle": "Craft a backpack"
 	"quest.12DF2D024FB2605D.title": "Pack Light"
 	"quest.12DFF2E3EE5B7255.quest_desc": [
-		"Grow any crop - mystical ones too - or sapling in a pot. Compact, tidy farms."
+		"Grow farm crops and saplings in a pot. Compact, tidy farms. Mystical seeds do not grow in pots - they need farmland."
 	]
 	"quest.12DFF2E3EE5B7255.title": "Botany Pots"
 	"quest.12E3A1E58354B3BA.quest_desc": [
@@ -1346,10 +1346,6 @@
 		"Fly on hydrogen. Fill it from your Electrolytic Separator."
 	]
 	"quest.160518F2CE96E1B3.title": "Jetpack"
-	"quest.16077EEFEA6010D0.quest_desc": [
-		"Grow a resource seed in a hopper pot and collect it automatically."
-	]
-	"quest.16077EEFEA6010D0.title": "Potted Essence"
 	"quest.1607A61425765FA8.quest_desc": [
 		"An antimatter pellet - and the Nucleosynthesizer, which uses it to transmute items. The peak of Mekanism."
 	]
@@ -3633,12 +3629,8 @@
 		"Mining, mason, carpenter, digger, nomad... the wild solitary bees are the building blocks for every resource bee. Catch a few different kinds."
 	]
 	"quest.2C43875699CAC730.title": "Solitary Bees"
-	"quest.2C493CA4EED27BBB.quest_desc": [
-		"Store bees safely in a frozen state."
-	]
-	"quest.2C493CA4EED27BBB.title": "Cryo Stasis"
 	"quest.2C49CBF929A6C8DA.quest_desc": [
-		"P2P tunnels for chemicals, experience, Source - and even spells."
+		"P2P tunnels for chemicals, Source - and even spells."
 	]
 	"quest.2C49CBF929A6C8DA.title": "Exotic Tunnels"
 	"quest.2C71D271A5710035.quest_desc": [

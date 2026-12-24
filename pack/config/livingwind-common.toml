@@ -2,13 +2,14 @@
 # Leaves: we keep Living Wind's own falling leaves (client default fallingLeavesSource = LIVING_WIND), Juliet's pick B.
 
 [mekanismWind]
-	# Mekanism wind generators follow Living Wind at half strength (default 1.0), so calm days don't starve a setup.
-	enabled = true
+	# Off since 2026-12-24 (set on the live server first): Mekanism wind generators make their own normal power.
+	# If this is switched on again, they follow the wind at half strength (default 1.0).
+	enabled = false
 	influence = 0.5
 
 [createWindmills]
-	# Create windmill bearings speed up and slow down with the wind, but never below half or above 1.5x speed
-	# (defaults 0.05 and 2.5: farms nearly stopped on calm days).
-	enabled = true
+	# Off since 2026-12-24 (set on the live server first): Create windmills turn at their own normal speed.
+	# If this is switched on again, the wind changes them, but never below half or above 1.5x speed (defaults 0.05, 2.5).
+	enabled = false
 	minimumMultiplier = 0.5
 	maximumMultiplier = 1.5
