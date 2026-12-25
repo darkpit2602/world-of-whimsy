@@ -106,7 +106,7 @@
 	#Makes photos in Photograph Frame render with alignment to 16 pixel grid (like paintings). Just for fun. Default: false
 	pixel_perfect_photograph_frame = false
 	#Photographs in Item Frame will be rendered as image instead of an item icon. Default: false
-	photograph_renders_in_item_frame = false
+	photograph_renders_in_item_frame = true
 	#Projected photographs (using Interplanar Projector) made by other players will be censored (pixelated). Default: false
 	censor_projected_photographs_made_by_others = false
 	#All photographs made by other players will will be censored (pixelated). Default: false

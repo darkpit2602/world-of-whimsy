@@ -1,0 +1,11 @@
+{
+  "name": "Entro",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:5",
+  "ingredient": { "item": "extendedae:entro_block" },
+  "textures": {
+    "flower": "mysticalagriculture:block/flower/entro_flower",
+    "essence": "mysticalagriculture:item/essence/entro_essence",
+    "seeds": "mysticalagriculture:item/seeds/entro_seeds"
+  }
+}

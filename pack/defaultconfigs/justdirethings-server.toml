@@ -1,0 +1,4 @@
+# World of Whimsy: Just Dire Things (2026-12-24).
+# The Time Wand speeds a block up 16 times at most (the mod allows 256), for the server and for the economy.
+[time_wand]
+	time_wand_max_multiplier = 16

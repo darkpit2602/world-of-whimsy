@@ -116,10 +116,9 @@ commands:
     tertiary: aqua
 
 activation-range:
-  # ON, for hostile monsters only. Activation range skips ticks for entities far from players. Applied to
-  # everything it would freeze Create contraptions, Sable airships and mod animals (Whimsy Nature, 4H,
-  # Buckaroo), so the default type below has tick-interval 1, which ServerCore treats as "excluded": every
-  # entity that isn't matched by a custom type ticks normally. Only the "monster" type is limited.
+  # ON, for hostile monsters and most animals only. Activation range skips ticks for entities far from players. Applied to
+  # everything it would freeze Create contraptions and Sable airships, so the default type below has tick-interval 1, which ServerCore treats as "excluded": every
+  # entity that isn't matched by a custom type ticks normally. Only the custom types below are limited.
   enabled: true
   tick-new-entities: true
   use-vertical-range: false
@@ -151,3 +150,31 @@ activation-range:
       extra-height-down: false
       entity-matcher:
         - typeof:monster
+    # The first type in this list that matches an entity is the one used, so this one keeps its entities out of the
+    # animals below: tick-interval 1 = never limited. ServerCore's "animal" is every AgeableMob, villagers and bees
+    # too. Villagers (and traders) keep farms and trades going, bees and birds fly between hive and flower
+    # (Productive Bees), and Envelope's pigeons carry the mail.
+    - name: stay awake
+      activation-range: 32
+      tick-interval: 1
+      wakeup-interval: -1
+      extra-height-up: false
+      extra-height-down: false
+      entity-matcher:
+        - typeof:villager
+        - typeof:flying_animal
+        - envelope:pigeon
+        - envelope:charred_pigeon
+    # All other animals (since 2026-12-25; hamsters and chickens alone were 10% of the live server's time). More than
+    # 32 blocks from every player they tick once a second and wake for 5 s every 20 s. ServerCore keeps growing up and
+    # egg laying at full speed; babies, animals in love, sheared sheep and leashed animals stay awake. Whimsy 4H's
+    # feeding check counts the animal's own ticks: about every 2 minutes out there instead of every 30 s, still
+    # some ten times a day. An animal gets its type when it loads: a reload only reaches animals loaded after it.
+    - name: animals
+      activation-range: 32
+      tick-interval: 20
+      wakeup-interval: 20
+      extra-height-up: false
+      extra-height-down: false
+      entity-matcher:
+        - typeof:animal

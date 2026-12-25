@@ -809,6 +809,10 @@ file = "config/beachparty-common.toml"
 hash = "48a77bd262a90c3aed23198c70d8b05905fb727180410516be4b6c26f2e9a090"
 
 [[files]]
+file = "config/beautify-server.toml"
+hash = "370ae7a0fa39b74f5f9e8c9dcaeb1bbaf6e883d54abc3549a3653894a8623255"
+
+[[files]]
 file = "config/better-advanced-tooltips-client.toml"
 hash = "5b0da765c45397402cffe340f632544a8e740a767937f353a3a8206b6cdde0fa"
 
@@ -862,7 +866,7 @@ hash = "865a366143df5f4d92941058c823ea48deb8445f6444b45e870331b16a444f0f"
 
 [[files]]
 file = "config/carryon-common.toml"
-hash = "2ff3600c0e0b6e38c1d90888a83e0ebf28b87e141d83f03af6edf1e9b04537ef"
+hash = "94751091455e6df29a949eecace2918c9bc5effe4152530c705a83f902400697"
 
 [[files]]
 file = "config/cataclysm-common.toml"
@@ -913,8 +917,16 @@ file = "config/create-server.toml"
 hash = "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270"
 
 [[files]]
+file = "config/create_enchantment_industry-server.toml"
+hash = "e1d7eec25346501be4ed2d790cb308e8c1640d04e3bd5077e51cb78545dc15f5"
+
+[[files]]
 file = "config/createaddition-common.toml"
 hash = "85e4609662ef31a8ef6208ae5cb0f384ae98f5700cd7ba9405dbb6a1143497a4"
+
+[[files]]
+file = "config/crittersandcompanions-common.json5"
+hash = "7ae0de85ae5a3fd0b2ee975b057100d35316e8bc6673201895292972be6574b5"
 
 [[files]]
 file = "config/cucumber-client.toml"
@@ -982,7 +994,7 @@ hash = "e49e9e593220f269e65ab5940a850b743356376cddb357e6f765b11fa571e6bd"
 
 [[files]]
 file = "config/exposure-client.toml"
-hash = "cdddca86c7baa2e2d0ae2caa681f5ad511072906c36733f6e9339dd7d73fc0a4"
+hash = "ed7a76b5c3d98dd36006c490fa28fd3dae0a7013ba5df04bc051061dcd56d0f3"
 
 [[files]]
 file = "config/exposure-common.toml"
@@ -1590,8 +1602,12 @@ file = "config/mysticalagriculture-common.toml"
 hash = "5f70c9de37c320ec97211d46d91117139466587a4fa7593a89686cbed11a4895"
 
 [[files]]
+file = "config/mysticalcustomization/crops/entro.json"
+hash = "6ce5b821b9d4db627e17573eda4c49f76bb12e1b3062f84bc2abd3f3b61c37a1"
+
+[[files]]
 file = "config/mysticalcustomization/crops/vyril.json"
-hash = "92bb501a076798ddbe50d2924103a66292f93aefcdb688e60ba44c1a1a458ba1"
+hash = "15081748d9f8f5d139f784a81d6da43ab5abeb1b5a41b28e4d12074f6e130395"
 
 [[files]]
 file = "config/naturalist-server.toml"
@@ -1883,7 +1899,7 @@ hash = "ae85d0e91ab0306f2d536cfb1bb6d114f94c385aa466d62de7ba20d2c4bdb8ea"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "ff9c7340449fd2bffad1c05ea65c5349675084a00cd45bac40d6a4b10e11c57a"
+hash = "2abe1aee71e707c4b83377bba8dc591bace60cc9dabcda0d28cba659d923fa52"
 
 [[files]]
 file = "config/servercore/optimizations.yml"
@@ -2115,6 +2131,10 @@ file = "defaultconfigs/irons_artifice-server.toml"
 hash = "dbaceab764154bc505f96521b9378f1aed691b3437831ec9c1a0682563d10c9b"
 
 [[files]]
+file = "defaultconfigs/justdirethings-server.toml"
+hash = "15fdee8f4aafc2b2d828196eeacdc734cccb29dfc9009281105ba81e58fb0d0d"
+
+[[files]]
 file = "defaultconfigs/naturalist-server.toml"
 hash = "e9e9e0ea51538715409e52ef1873778af34021fd48924e3786d4bf847609b78a"
 
@@ -2285,6 +2305,34 @@ hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/example_item.png"
 hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
+
+[[files]]
+file = "kubejs/assets/mysticalagriculture/blockstates/entro_crop.json"
+hash = "1e2ce412ff8ff0f3c4d68ee881ee16c8408a7fab641bc701f5cc8b9f88a40557"
+
+[[files]]
+file = "kubejs/assets/mysticalagriculture/models/block/entro_crop.json"
+hash = "263c0ec58451b5b9b82dd7f929368f7bf6dd5d71ce0c5abb0f0aa4c705d9914e"
+
+[[files]]
+file = "kubejs/assets/mysticalagriculture/models/item/entro_essence.json"
+hash = "2b7c555adf15489b5d31a6d4b3188635de01e4e47f27748aa36d8427cc677fe9"
+
+[[files]]
+file = "kubejs/assets/mysticalagriculture/models/item/entro_seeds.json"
+hash = "cd3f5b2462c83e50d73681901fd0b0fffe8e6446b7f8d9a3ee77c877353424b6"
+
+[[files]]
+file = "kubejs/assets/mysticalagriculture/textures/block/flower/entro_flower.png"
+hash = "f68e39527178d60c2403d66b9dd1309ab65aad2a593b3b1470432a9c140b6c00"
+
+[[files]]
+file = "kubejs/assets/mysticalagriculture/textures/item/essence/entro_essence.png"
+hash = "42fdf4882490fd737b82f618b3be74768cf4695b9a2e802dbf3d63d649627ddd"
+
+[[files]]
+file = "kubejs/assets/mysticalagriculture/textures/item/seeds/entro_seeds.png"
+hash = "d89669016bf236ada8b5160a4b0d73ac8f45b2c34450f3305950610caacecb9e"
 
 [[files]]
 file = "kubejs/assets/productivebees/lang/en_us.json"
@@ -2495,8 +2543,68 @@ file = "kubejs/data/antarchy/tags/entity_type/fossil_blacklist.json"
 hash = "8fa4e9f2c9984e3c9a95c1d1f09485cd9bb4733480058a24304ca1cbf3fd0b3b"
 
 [[files]]
+file = "kubejs/data/apothic_enchanting/enchantment/growth_serum.json"
+hash = "113c49cfb4ed6ac2b688a3382d8699247198163f1d400378fc0c2eec4b4278ab"
+
+[[files]]
+file = "kubejs/data/apothic_enchanting/enchantment/worker_exploitation.json"
+hash = "de63894d152096248b84b20c500208df9e7e0c9ff764e49af94b56e5106c083c"
+
+[[files]]
 file = "kubejs/data/ars_nouveau/recipe/second_armor_upgrade.json"
 hash = "8b983395d566f43445786dcdc1d9bdb62408fbbf45a9b1e85cae6a561dd507b6"
+
+[[files]]
+file = "kubejs/data/beautify/loot_table/blocks/acacia_picture_frame.json"
+hash = "988015ac8fb12e848010b3dbd132517cf7607b82f812e60a151b139badf8c535"
+
+[[files]]
+file = "kubejs/data/beautify/loot_table/blocks/acacia_trellis.json"
+hash = "ce8f7a149ab59a41bd3d8a44431741d8544ccc2ede8daead272c55bb69a54d79"
+
+[[files]]
+file = "kubejs/data/beautify/loot_table/blocks/birch_trellis.json"
+hash = "1779940e8bcb2d6ba4112c6a4827bbeebf99f41b7b04383f287ef837bb856eb9"
+
+[[files]]
+file = "kubejs/data/beautify/loot_table/blocks/crimson_trellis.json"
+hash = "0895b4ee4f16dd104949d44fd957db2f7cda64c9e6b1ed8173e3a3ceb0e85aeb"
+
+[[files]]
+file = "kubejs/data/beautify/loot_table/blocks/dark_oak_trellis.json"
+hash = "712b3ff95b41da15ebf36bd3b9568b50ed2d1a155ebd9953d656408bd16db9cd"
+
+[[files]]
+file = "kubejs/data/beautify/loot_table/blocks/hanging_pot.json"
+hash = "f890c680612ed44ad5885f36208851f8ca78c1ae167201961da6b3fffd6d6abe"
+
+[[files]]
+file = "kubejs/data/beautify/loot_table/blocks/jungle_trellis.json"
+hash = "b205062a76dc78333869c65e69a1a299f294b7542e952f5ae2ef3ab4c8a6afd2"
+
+[[files]]
+file = "kubejs/data/beautify/loot_table/blocks/lamp_jar.json"
+hash = "8063c09cfd207fcb253725a564a738e66930f4f8f304255dc568d569cf50f89d"
+
+[[files]]
+file = "kubejs/data/beautify/loot_table/blocks/mangrove_trellis.json"
+hash = "9254513097e03f1104624ea7c9c6bc51b909a18677f49f5c310e8554b4300679"
+
+[[files]]
+file = "kubejs/data/beautify/loot_table/blocks/oak_trellis.json"
+hash = "d1ce51ce2e4b4e494dc5ff1519c774ad596aae1363feb3284259b4a6bea60d1a"
+
+[[files]]
+file = "kubejs/data/beautify/loot_table/blocks/spruce_trellis.json"
+hash = "37e266fd7fffd9dc9f15f3f096ab7dfe5c1511da5e710c056005df7278d5922a"
+
+[[files]]
+file = "kubejs/data/beautify/loot_table/blocks/warped_picture_frame.json"
+hash = "21acbdf3cf9cbd55ad61a1b7d35b3392046c4293849d4e51918d1124c5eb7fd1"
+
+[[files]]
+file = "kubejs/data/beautify/loot_table/blocks/warped_trellis.json"
+hash = "e2058a3b573f7cbe6fad45539de108e70dfda2571d338701416f22709eb80913"
 
 [[files]]
 file = "kubejs/data/betternether/loot_table/chests/city.json"
@@ -5987,6 +6095,22 @@ file = "kubejs/data/cozycafe/tags/block/cleans_dishes.json"
 hash = "331ad6b92c955985437b8982f27b1b000989e06d3a302cc44cc2292e3d04d904"
 
 [[files]]
+file = "kubejs/data/create_enchantment_industry/tags/enchantment/blaze_enchanter/super_enchanting_exclusive.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/create_enchantment_industry/tags/enchantment/printer/deny.json"
+hash = "e75bf0ba0dfa248256b2a3796fd4cf0807793470d619898f7011d04096f593d3"
+
+[[files]]
+file = "kubejs/data/crittersandcompanions/tags/worldgen/biome/silk_cocoon_lush_spawns.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/crittersandcompanions/tags/worldgen/biome/silk_cocoon_spawns.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
 file = "kubejs/data/croptopia/loot_modifiers/add_calamari_to_squid.json"
 hash = "e70c9de77ea2ebff38683086f9e3b1885da4c2537849123bf49b5d6fc4de2379"
 
@@ -6563,6 +6687,90 @@ file = "kubejs/data/croptopia/recipe/botanypots/walnut.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/beach.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/christmas.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/dark_forest.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/desert.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/desert_oasis.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/jungle.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/jungle_tree.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/mesa.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/mesa_fortified.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/mountain.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/mountain_alpine.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/mushroom.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/plains.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/plains_fortified.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/savanna.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/savanna_na.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/snowy.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/swamp.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/swamp_fortified.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/taiga.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "kubejs/data/ctov/lithostitched/worldgen_modifier/beautify/taiga_fortified.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
 file = "kubejs/data/ec_ad/recipe/lush_mace.json"
 hash = "e569a76d6e373fff85696988ab1f684ba74e29de95de161f35809bfed685ca0b"
 
@@ -6807,6 +7015,26 @@ file = "kubejs/data/ftbultimine/tags/block/block_whitelist.json"
 hash = "ce4f694dabfba96a997771422240fc8d28a05e4297fbda7a7b0a0bf9607399f6"
 
 [[files]]
+file = "kubejs/data/justdirethings/tags/entity_type/creature_catcher_deny.json"
+hash = "a8042ba9db466183507acfdd3429f480b74a717a5adab27ae0fa5f09077449c5"
+
+[[files]]
+file = "kubejs/data/justdirethings/tags/entity_type/no_ai_deny.json"
+hash = "a8042ba9db466183507acfdd3429f480b74a717a5adab27ae0fa5f09077449c5"
+
+[[files]]
+file = "kubejs/data/justdirethings/tags/entity_type/no_earthquake.json"
+hash = "a8042ba9db466183507acfdd3429f480b74a717a5adab27ae0fa5f09077449c5"
+
+[[files]]
+file = "kubejs/data/justdirethings/tags/entity_type/paradox_deny.json"
+hash = "a8042ba9db466183507acfdd3429f480b74a717a5adab27ae0fa5f09077449c5"
+
+[[files]]
+file = "kubejs/data/justdirethings/tags/entity_type/polymorphic_target_deny.json"
+hash = "a8042ba9db466183507acfdd3429f480b74a717a5adab27ae0fa5f09077449c5"
+
+[[files]]
 file = "kubejs/data/meadow/tags/worldgen/biome/spawns_warped_cow.json"
 hash = "59e05d62b16c8169c3127f9625b5d3ad7503b456968d949115553402218bbe89"
 
@@ -6841,6 +7069,10 @@ hash = "5fd60eef8a56b3e27b82be8439cb1c43c950b5c3e5bbed53387a3a359648f76f"
 [[files]]
 file = "kubejs/data/mysticalagriculture/recipe/essence/appliedenergistics2/silicon_press.json"
 hash = "5fd60eef8a56b3e27b82be8439cb1c43c950b5c3e5bbed53387a3a359648f76f"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/extendedae/entro_crystal.json"
+hash = "b85af9067187722d43905b2911360187fd336fd85e3260257db03731ad746e58"
 
 [[files]]
 file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/apple.json"
@@ -6932,7 +7164,7 @@ hash = "6d7a3d8df0019a894a63e2c6347f053f0c8892c70f6ffe178c4f6eb4007a4c7d"
 
 [[files]]
 file = "kubejs/data/mysticalagriculture/recipe/essence/whimsymuseum/vyril_shard.json"
-hash = "c61a1a11bf44856c0465880c8e13de46ca123a3e6dfc3c7bbec3dc9f16047543"
+hash = "ad1a5ed02f3b519c34bd99ed5e307934af7d44ea5e714104a4d491d823fba25b"
 
 [[files]]
 file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
@@ -7315,12 +7547,20 @@ file = "kubejs/server_scripts/cozy_cafe.js"
 hash = "c06642a902cafacb6821f79274d11f0d740c1a749bb480d61ec8616d6bc91e42"
 
 [[files]]
+file = "kubejs/server_scripts/critters_ferrets.js"
+hash = "b6c1f3089bd141e51bb11ff87073fc112cce128f04c9df2e68404b58cb95d9f7"
+
+[[files]]
 file = "kubejs/server_scripts/croptopia_basics.js"
 hash = "1b2818878e62bdad3b2fa4d5a206a82e2c5c414aa490d6a798d507be48fb41a9"
 
 [[files]]
 file = "kubejs/server_scripts/croptopia_trims.js"
 hash = "583bbde804749be0a6a68245ca5474399eba9710521f97a2ccdc6314bfa6a170"
+
+[[files]]
+file = "kubejs/server_scripts/dino_same_owner.js"
+hash = "d7acec69e171a4a6ec425d8245a18834a917af2a303bf1ca7ee6cb3b0999126a"
 
 [[files]]
 file = "kubejs/server_scripts/farm_and_charm_troughs.js"
@@ -7383,12 +7623,20 @@ file = "kubejs/server_scripts/sculkraptor_tools.js"
 hash = "5f21d56ff3e415c8a9a2ffc979534d145ab932d3766972aee85a1cdc4fdad7d2"
 
 [[files]]
+file = "kubejs/server_scripts/shears_one_enchantment.js"
+hash = "e2c82634a77306e99629b7dca5f606e956a0fdde27c5fecdc2dc048533e5f843"
+
+[[files]]
 file = "kubejs/server_scripts/tamed_sculkraptor.js"
 hash = "d07c90934d4f80b10b0a164f743946dc32a36d2dec2d161fdf230a054e82223f"
 
 [[files]]
 file = "kubejs/server_scripts/vanilla_delight.js"
 hash = "956706985cd9675b9d1fc844653bd00811b6881d2b21050beefc28e7ad393864"
+
+[[files]]
+file = "kubejs/server_scripts/vyril_growth.js"
+hash = "a5310fc457892770acfb506c318784963e8dafac73787e40f3c1b3dbbc0150bd"
 
 [[files]]
 file = "kubejs/server_scripts/whimsy_balance_server.js"
@@ -7622,6 +7870,11 @@ hash = "90a8942ba6c0c633476be069ff1312d4858c75ec9d418ea833fa488e98b26175"
 metafile = true
 
 [[files]]
+file = "mods/beautify.pw.toml"
+hash = "5e3421b58c8c905e686ed7b63d2fe086fe3265009347ca01aba99f13cb8edca3"
+metafile = true
+
+[[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "d9f912d43efb74c5ed07a3a9ef1cb078cec2bcdf369e05637d698e84f1fb67d6"
 metafile = true
@@ -7767,6 +8020,16 @@ hash = "f13994485d9005720181e64c20c8b20204edea6749030877fdcbe0b6fd6de443"
 metafile = true
 
 [[files]]
+file = "mods/create-dragons-plus.pw.toml"
+hash = "dcbb37e828a2f915e64a2ef839a742761a553a2e3b923b000ffba95db7503ac3"
+metafile = true
+
+[[files]]
+file = "mods/create-enchantment-industry.pw.toml"
+hash = "5c62cf6185d743842bb264bc2b30730bd3090134038a2bcc32b82218e79229f1"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
@@ -7774,6 +8037,11 @@ metafile = true
 [[files]]
 file = "mods/createaddition.pw.toml"
 hash = "e5052e0fcba9af1e3c6c0734829b441bc5a23012108bf203ca01825ca12ff6b1"
+metafile = true
+
+[[files]]
+file = "mods/critters-and-companions.pw.toml"
+hash = "6510577a3f287e952ca1c3fde030cfbb8aac0dbfe0feaa24c6ef9b163fca8472"
 metafile = true
 
 [[files]]
@@ -8077,6 +8345,11 @@ hash = "2ffd0c6ed2e981835168a60cb3418482223ee02d22dd35d0bb541774fa89f81c"
 metafile = true
 
 [[files]]
+file = "mods/just-dire-things.pw.toml"
+hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
+metafile = true
+
+[[files]]
 file = "mods/konkrete.pw.toml"
 hash = "054a1887da4f14b791910660a2a7a2035ac1382461b881a65fe07b224c03735f"
 metafile = true
@@ -8377,6 +8650,11 @@ hash = "d7f360ebb9f009d6dc0b368cd8fa399bdff70c0f6ef931687b2a35137f72715d"
 metafile = true
 
 [[files]]
+file = "mods/ping-wheel.pw.toml"
+hash = "49241e42a00e8c3620b0c8ac6ad804b6233544cb6b6edb8e5bf166766eb39128"
+metafile = true
+
+[[files]]
 file = "mods/placebo.pw.toml"
 hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
@@ -8597,6 +8875,11 @@ hash = "8ed34e39844e8601642d9447e0754d81d6978c38e05048d0531753ebecb4aa13"
 metafile = true
 
 [[files]]
+file = "mods/universal-sawmill.pw.toml"
+hash = "374f727e655fba152a24f3904559b5bb5d4b24221e6556e54092fb64aaf1a8dc"
+metafile = true
+
+[[files]]
 file = "mods/vanilla-delights.pw.toml"
 hash = "d463850c893eab9fc815eef6b6e60fc239a88d8887ec3ca9a7e43a2fadddfd8a"
 metafile = true
@@ -8648,7 +8931,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "79f77550a3b79552fe21eb790dc88c2e29561c7f240ada62200173e3772367c4"
+hash = "77974e1a2519ad87a35583d1611ffe5d7a777ba8ec5a10f9f3f903b86d594184"
 metafile = true
 
 [[files]]
@@ -8709,6 +8992,11 @@ metafile = true
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
 hash = "3a8e91aecdb602039ba1f7445bbf6b64cc5a46344339a3ffaf3b2e3eb2f5bcbc"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
 metafile = true
 
 [[files]]

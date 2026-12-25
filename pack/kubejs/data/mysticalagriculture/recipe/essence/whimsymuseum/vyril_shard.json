@@ -2,5 +2,5 @@
   "type": "minecraft:crafting_shaped",
   "pattern": ["EEE", "EEE", "EEE"],
   "key": { "E": { "item": "mysticalagriculture:vyril_essence" } },
-  "result": { "id": "whimsymuseum:vyril_shard", "count": 1 }
+  "result": { "id": "whimsymuseum:vyril_shard", "count": 3 }
 }
