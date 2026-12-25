@@ -1,12 +1,12 @@
 name = "World of Whimsy"
 author = "World of Whimsy"
-version = "0.2.27"
+version = "0.2.28"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "689c13e21ca12e5223767acda73d8f52c6f8aaa2d72713f683cba0fa0e07f456"
+hash = "0b6ed2b22d13fd69f3512ea549da1485ee22a00d6f1d370f69ac209e658e75f8"
 
 [versions]
 minecraft = "1.21.1"

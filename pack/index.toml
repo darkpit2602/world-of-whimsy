@@ -1170,7 +1170,7 @@ hash = "f2b75934a66454a28655b3514b918332f013dc9044d0e00d95653ce6aab99866"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/extreme_reactors.snbt"
-hash = "65e71ddaf0e7d0f9f33b3cf0d3f64627edecc58f3d0e51b9d2cff6e3248cee05"
+hash = "12c86cee23c4fc907d9f26aa37d4b59bcc82d787886a11dbe4482cb444731bd9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/farmers_delight.snbt"
@@ -1306,7 +1306,7 @@ hash = "29d47ae6d733546ee2443b53597cb260bc70327d34cc7ef8491e66d3cb5500e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "f51a245cd2850a8baca4de2c07180d8581cc365a23f55d5a234b81e266cb157e"
+hash = "6222875c510f63ee426d81d23930d946584477c10bbf144787a6251bcb11cfdd"
 
 [[files]]
 file = "config/ftbteams-server.snbt"

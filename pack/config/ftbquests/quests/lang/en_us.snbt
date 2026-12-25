@@ -3564,7 +3564,7 @@
 	"quest.2852A52600005497.quest_subtitle": "Cook Red Coral Stew"
 	"quest.2852A52600005497.title": "Something Simmering"
 	"quest.290ACAA9A3D38063.quest_desc": [
-		"Assemble the reactor, fill it with yellorium, and turn it on. Watch the fuel and temperature readouts."
+		"Assemble the reactor, fill it with uranium ingots, and turn it on. Watch the fuel and temperature readouts."
 	]
 	"quest.290ACAA9A3D38063.title": "First Reaction"
 	"quest.29643282A4A3ACB6.quest_desc": [
@@ -5004,10 +5004,10 @@
 	"quest.761D20B6CAEC6E8C.quest_subtitle": "Recipes and tooltips"
 	"quest.761D20B6CAEC6E8C.title": "What Is That?"
 	"quest.76448F56D83E8ED7.quest_desc": [
-		"Yellorite ore is the fuel for Extreme Reactors. Mine it and smelt it into yellorium ingots to begin."
+		"Mine yellorite (or any uranium ore) and smelt it. You get uranium ingots, and the reactor burns them as its yellorium fuel."
 	]
 	"quest.76448F56D83E8ED7.quest_subtitle": "Build reactors and turbines, block by block"
-	"quest.76448F56D83E8ED7.title": "Yellorium"
+	"quest.76448F56D83E8ED7.title": "Uranium Fuel"
 	"quest.765825F2FFB9C158.quest_desc": [
 		"Bind the haversack to a chest, then click items onto it to send them home from anywhere."
 	]

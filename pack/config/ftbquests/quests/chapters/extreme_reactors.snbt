@@ -27,8 +27,11 @@
 					count: 16L
 					id: "1DBBD58CF4C0A19F"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:ingots/uranium)"
+						}
 						count: 1
-						id: "bigreactors:yellorium_ingot"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
