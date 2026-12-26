@@ -154,7 +154,7 @@ hash = "1b4a6f9bb0a02047a813d1db43b61dadf79779a5cb60fdaf9d0e3982c9dc8a47"
 
 [[files]]
 file = "config/adorablehamsterpets/worldgen.toml"
-hash = "08d23df324f562c98f77ca8e78b6fdac39d1914fdf02b533281c67e41fd81515"
+hash = "deddc41c864238d35749c6a478f9bfb34433d11aad92071de45adeb90df45340"
 
 [[files]]
 file = "config/ae2-client.toml"
@@ -6103,6 +6103,14 @@ file = "kubejs/data/create_enchantment_industry/tags/enchantment/printer/deny.js
 hash = "e75bf0ba0dfa248256b2a3796fd4cf0807793470d619898f7011d04096f593d3"
 
 [[files]]
+file = "kubejs/data/crittersandcompanions/recipe/pearl_from_clams.json"
+hash = "4833ca583fed89878b05507a3233d7114528b076faace7f758727af74f6f16bb"
+
+[[files]]
+file = "kubejs/data/crittersandcompanions/tags/item/jumping_spider_food.json"
+hash = "1167296c70fa1a1dadd3c1d4d2e23fbb899194ce9d34604b24c40201ff7169b3"
+
+[[files]]
 file = "kubejs/data/crittersandcompanions/tags/worldgen/biome/silk_cocoon_lush_spawns.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
@@ -7559,6 +7567,10 @@ file = "kubejs/server_scripts/croptopia_trims.js"
 hash = "583bbde804749be0a6a68245ca5474399eba9710521f97a2ccdc6314bfa6a170"
 
 [[files]]
+file = "kubejs/server_scripts/custom_crops_tag.js"
+hash = "89b4d3eaa831c00ddb82b009210ba072e88a90c722a8062beef2235911b172a5"
+
+[[files]]
 file = "kubejs/server_scripts/dino_same_owner.js"
 hash = "d7acec69e171a4a6ec425d8245a18834a917af2a303bf1ca7ee6cb3b0999126a"
 
@@ -7669,6 +7681,10 @@ hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 [[files]]
 file = "kubejs/startup_scripts/piglin_pickup.js"
 hash = "249c468b537577901915912ca634ea11c7a5b09a292ebf7d7c821f293cce3464"
+
+[[files]]
+file = "kubejs/startup_scripts/shears_iron_repair.js"
+hash = "c33ddc91ed554cbb9de741e6da4ac1dabddb456aaf7edd2f17e547768ae926c8"
 
 [[files]]
 file = "kubejs/startup_scripts/whimsy_balance.js"
@@ -8906,7 +8922,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsy4h.pw.toml"
-hash = "385687ab5041389e2530d3400a5a272c0c0297d4c484eeaf642b3eb8e1483aa0"
+hash = "e222925a362eeb3e96e3d2cb0cf0b6cbde34bb338a9fac1cbbd2ace422f6e757"
 metafile = true
 
 [[files]]
@@ -8931,7 +8947,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "77974e1a2519ad87a35583d1611ffe5d7a777ba8ec5a10f9f3f903b86d594184"
+hash = "9ea1530b1cd4bfd2a1572fd7ee2e751ffdb45744193f9c49777ed50c9130fbd6"
 metafile = true
 
 [[files]]
@@ -8941,22 +8957,22 @@ metafile = true
 
 [[files]]
 file = "mods/whimsymuseum.pw.toml"
-hash = "6fd1c83508f64f14237d18889dbfdfede2505af4bf0a5c8bc8445ecb8d71c757"
+hash = "0302aa3a54ebf718ab31364fd280d5355aabd24203f08d28cc2a91b419f7b815"
 metafile = true
 
 [[files]]
 file = "mods/whimsynature.pw.toml"
-hash = "7559fa003803fb92ed49dd580dd7d4851cde69f1d32f05368a992aa247bb289f"
+hash = "c4d791d1d94fbeb60b0daceb092edf55b9af105c9a0bb3d5567a385a499ff5db"
 metafile = true
 
 [[files]]
 file = "mods/whimsyplushies.pw.toml"
-hash = "8ff009929b10dcccde48f7122d71aba109b45452d09cdcf147001361c9c0a51d"
+hash = "4818862f6062f89d3f49a834764ab5acf0dcf1ce5744fa9d5ef32a3d78707adc"
 metafile = true
 
 [[files]]
 file = "mods/whimsypost.pw.toml"
-hash = "8f21cf50f9a048177833fb4521e1026d264600bfb6fbb5ae8e67fa6f9c1409a7"
+hash = "3ece36730ea2313efec7a7020590d4adff6f36410127b262c0286571b84869f6"
 metafile = true
 
 [[files]]
@@ -8966,7 +8982,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsytitles.pw.toml"
-hash = "ad725f3b294bf44d27f550ec3941f0d71d39ff4a5ddeb9c311c285d753737764"
+hash = "0fd21c854752d8492a239752f18b15404412e2399b87eac1e57e579f914ba4c5"
 metafile = true
 
 [[files]]

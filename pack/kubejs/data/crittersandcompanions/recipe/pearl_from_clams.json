@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "crittersandcompanions:clam" },
+    { "item": "crittersandcompanions:clam" },
+    { "item": "crittersandcompanions:clam" },
+    { "item": "crittersandcompanions:clam" }
+  ],
+  "result": {
+    "id": "crittersandcompanions:pearl",
+    "count": 1
+  }
+}
