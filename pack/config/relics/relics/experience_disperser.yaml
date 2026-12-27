@@ -9,40 +9,43 @@ abilitiesData:
             requiredPoints: 1
             stats:
                 distribution_ratio:
+                    # 2026-12-27 the disperser is removed: distribution_ratio is held at 0 by its limits. See docs/balance/experience-disperser-2026-12.md
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 0.15
                     # Maximum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
-                    maxThresholdValue: 1.7976931348623157E308
+                    maxThresholdValue: 0.0
                     # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
                     minInitialValue: 0.05
                     # Minimum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
-                    minThresholdValue: 4.9E-324
+                    minThresholdValue: 0.0
                     # Type of mathematical operation used to calculate the stat's value based on the ability level.
                     scalingModel: relics:multiplicative_base
                     # Value the stat reaches when both the stat quality and ability level are at their maximum.
                     targetValue: 0.99997
                 same_item_bonus:
+                    # 2026-12-27 the disperser is removed: same_item_bonus is held at 0 by its limits. See docs/balance/experience-disperser-2026-12.md
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 0.25
                     # Maximum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
-                    maxThresholdValue: 1.7976931348623157E308
+                    maxThresholdValue: 0.0
                     # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
                     minInitialValue: 0.15
                     # Minimum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
-                    minThresholdValue: 4.9E-324
+                    minThresholdValue: 0.0
                     # Type of mathematical operation used to calculate the stat's value based on the ability level.
                     scalingModel: relics:multiplicative_base
                     # Value the stat reaches when both the stat quality and ability level are at their maximum.
                     targetValue: 0.99988
                 player_xp_ratio:
+                    # 2026-12-27 the disperser is removed: player_xp_ratio is held at 0 by its limits. See docs/balance/experience-disperser-2026-12.md
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 0.05
                     # Maximum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
-                    maxThresholdValue: 1.7976931348623157E308
+                    maxThresholdValue: 0.0
                     # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
                     minInitialValue: 0.025
                     # Minimum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
-                    minThresholdValue: 4.9E-324
+                    minThresholdValue: 0.0
                     # Type of mathematical operation used to calculate the stat's value based on the ability level.
                     scalingModel: relics:multiplicative_base
                     # Value the stat reaches when both the stat quality and ability level are at their maximum.
@@ -54,11 +57,5 @@ levelingData:
     step: 150.0
 lootData:
     # List of conditions for obtaining the relic. Supports both direct ID specification and regular expressions.
-    entries:
-    -   biomes:
-        - .*
-        dimensions:
-        - minecraft:overworld
-        tables:
-        - '[\w]+:chests\/(?![\w_\/]*(village|shipwreck|fish|buried_treasure|ruined_portal|spawn_bonus|igloo|campsite|origin_island|wagon|cooker|sapling|wheat|mail_hub|pillage|graveyard|outpost|supply|storage|food|pot\b|cask|barrel))[\w_\/]*(dungeon|pyramid|temple|tomb|pharaoh|mansion|mineshaft|catacomb|crypt|trial_chambers\/reward|ancient_city|stronghold|vault|monument|treasure|library|tower|evoker_fort|prison|lab)[\w_\/]*'
-        weight: 100
+    # 2026-12-27: none, it is no longer in chests (was weight 100 in the chests of overworld structures)
+    entries: []

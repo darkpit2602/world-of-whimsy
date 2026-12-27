@@ -1,0 +1,4 @@
+{
+  "_comment": "World of Whimsy: off, because it spawns its comets from a background thread, which can crash the server (docs/balance/spell-damage-2026-12.md). Whimsy Items also stops casts of spells that are off.",
+  "irons_spellbooks:enabled": false
+}

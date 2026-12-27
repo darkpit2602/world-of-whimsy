@@ -70,7 +70,7 @@
 					id: "1F1DA6A8F777BCEF"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(relics:reflective_necklace)item(relics:jellyfish_necklace)item(relics:kinetic_belt)item(relics:springy_boot)item(relics:leafy_mantle)item(relics:roller_skate)item(relics:midnight_mantle)item(relics:chorus_staff)item(relics:piglin_mask)item(relics:cut_glass_boot)item(relics:ring_of_the_seven_deadly_sins)item(relics:sphere_of_self_sacrifice)item(relics:hunting_belt)item(relics:rider_flute)item(relics:clot_of_time)item(relics:chef_hat)item(relics:experience_disperser)item(relics:glitchy_mantle)item(relics:ghostly_mantle)item(relics:shield_of_retaliation)item(relics:golden_tooth)item(relics:pet_bone))"
+							"ftbfiltersystem:filter": "or(item(relics:reflective_necklace)item(relics:jellyfish_necklace)item(relics:kinetic_belt)item(relics:springy_boot)item(relics:leafy_mantle)item(relics:roller_skate)item(relics:midnight_mantle)item(relics:chorus_staff)item(relics:piglin_mask)item(relics:cut_glass_boot)item(relics:ring_of_the_seven_deadly_sins)item(relics:sphere_of_self_sacrifice)item(relics:hunting_belt)item(relics:rider_flute)item(relics:clot_of_time)item(relics:chef_hat)item(relics:glitchy_mantle)item(relics:ghostly_mantle)item(relics:shield_of_retaliation)item(relics:golden_tooth)item(relics:pet_bone))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
@@ -604,35 +604,6 @@
 				"17D913964F3A24CB"
 			]
 			hide_dependency_lines: true
-			id: "16473B967818CBB9"
-			optional: true
-			rewards: [
-				{
-					id: "1E21CDEE0A50D13B"
-					type: "xp"
-					xp: 50
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					count: 1L
-					id: "150F756A6AA37B1F"
-					item: {
-						count: 1
-						id: "relics:experience_disperser"
-					}
-					type: "item"
-				}
-			]
-			x: 12.5d
-			y: 3.75d
-		}
-		{
-			dependencies: [
-				"17D913964F3A24CB"
-			]
-			hide_dependency_lines: true
 			id: "1D08B028CCFF90B3"
 			optional: true
 			rewards: [
@@ -791,7 +762,6 @@
 				"32948EF122D595C7"
 				"48BA7B14E3BE2A76"
 				"5E86F09C70A91F54"
-				"16473B967818CBB9"
 				"1D08B028CCFF90B3"
 				"238CE88080744C1C"
 				"15C0966D903EA8B6"

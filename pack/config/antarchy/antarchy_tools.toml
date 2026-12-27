@@ -15,8 +15,8 @@
 [ultimateBow]
 	# No free Flame: enchant it like any bow (Juliet, 2026-12-23)
 	comesEnchantedWithFlame = false
-	# 18 -> 9
-	attackDamage = 9.0
+	# 18 -> 9 -> 13, ahead of the best farmed bow with its Archery III augment (Juan, 2026-12-27)
+	attackDamage = 13.0
 
 [ultimateArmor]
 	# No free Protection/Fire/Projectile/Blast Protection V: enchant it like any armour

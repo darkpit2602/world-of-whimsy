@@ -1412,10 +1412,6 @@
 		"Four kinds of seashell wash up on beaches: roseate, opaline, tangerine and bronzed. Find one of each."
 	]
 	"quest.16444BCD707403E2.title": "Seashells"
-	"quest.16473B967818CBB9.quest_desc": [
-		"When one of your relics gains experience, the others you're wearing get a share."
-	]
-	"quest.16473B967818CBB9.title": "Experience Disperser"
 	"quest.164CA97BAFC0F1E8.quest_desc": [
 		"Fire, the void and death itself - covered."
 	]
@@ -2058,7 +2054,7 @@
 	"quest.1969211F78DA3BEA.quest_subtitle": "Visit a village"
 	"quest.1969211F78DA3BEA.title": "Meet the Neighbours"
 	"quest.19735022053D68F5.quest_desc": [
-		"Only a horse born in your care can be shown: the foal of two horses you've tamed. Name your farm on the Horse Show Board, stand the foal nearby and register it. It costs an emerald, and you get its pedigree paper with a show name and number."
+		"Only a horse born in your care can be shown: the foal of two horses you've tamed. Name your farm on the Horse Show Board, stand the foal nearby and register it. It costs an emerald, and you get its pedigree paper with a show name and number. Register its tamed parents first and the paper shows their names."
 	]
 	"quest.19735022053D68F5.quest_subtitle": "Register a foal you bred"
 	"quest.19735022053D68F5.title": "On the Books"
@@ -3801,7 +3797,7 @@
 	]
 	"quest.355A3F32F342319B.title": "Flux Gate"
 	"quest.35ABF05EC33FAE7A.quest_desc": [
-		"A calf with a settled parent, born in your care, can be registered. Name your farm on the Cow Show Board, stand the calf nearby and register it for an emerald. It gets a show name, a number and a pedigree paper with its portrait."
+		"Cattle settled with you and calves born in your care can be registered. Name your farm on the Cow Show Board, stand one nearby and register it for an emerald. It gets a name, a number and a pedigree paper with its portrait. Only cattle born in your care can be shown."
 	]
 	"quest.35ABF05EC33FAE7A.quest_subtitle": "Register a calf you bred"
 	"quest.35ABF05EC33FAE7A.title": "Herd Book"

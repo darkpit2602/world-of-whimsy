@@ -1,0 +1,22 @@
+# World of Whimsy: Just Dire Things (2026-12-27, docs/balance/just-dire-things-safety-2026-12.md).
+# pack/config/ and pack/defaultconfigs/ hold the same file: change both.
+
+# The Time Wand speeds a block up 16 times at most (the mod allows 256), for the server and for the economy.
+[time_wand]
+	time_wand_max_multiplier = 16
+
+# Switched off, on items that already have the upgrade too.
+[abilities]
+	polymorph_random = false
+	polymorph_target = false
+	invulnerability = false
+	eclipsegate = false
+	noai = false
+	mindfog = false
+
+# The Paradox Machine never opens a paradox. A restored creature keeps only a short list of its data: no
+# inventory, saddle, armour or anything another mod attached to it, so nothing it carries is ever copied.
+[paradox_machine]
+	paradox_energy_per_block = 0.0
+	paradox_energy_per_entity = 0.0
+	paradox_restricted_mobs = true

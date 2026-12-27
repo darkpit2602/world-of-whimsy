@@ -156,6 +156,18 @@
     {
       "id": "whimsymuseum:great_moth",
       "required": false
+    },
+    {
+      "id": "minecraft:ender_dragon",
+      "required": false
+    },
+    {
+      "id": "minecraft:wither",
+      "required": false
+    },
+    {
+      "id": "minecraft:warden",
+      "required": false
     }
   ]
 }
