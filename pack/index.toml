@@ -1306,7 +1306,7 @@ hash = "29d47ae6d733546ee2443b53597cb260bc70327d34cc7ef8491e66d3cb5500e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6222875c510f63ee426d81d23930d946584477c10bbf144787a6251bcb11cfdd"
+hash = "6d4474d41eb74ef3ba86863e03faaa4679f43dd98554ae1400ef7527350ec70e"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -2493,6 +2493,10 @@ hash = "08376049b4d90a43b0137429aaf88d7b338626800a6038150d5010232f5e900d"
 [[files]]
 file = "kubejs/data/antarchy/loot_table/chests/ultimate_dungeon/vault_3.json"
 hash = "7936c04cd82dd834e5853bcb02a9e50a627610cc6bce91182347a60292f080fa"
+
+[[files]]
+file = "kubejs/data/antarchy/loot_table/spawners/undertrial.json"
+hash = "e0365c5580e7c5ade510070110752bef0b238d3ea1b7ac87cfd7db891fb2dee1"
 
 [[files]]
 file = "kubejs/data/antarchy/neoforge/biome_modifier/apple_cow_spawns.json"
@@ -8922,7 +8926,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsy4h.pw.toml"
-hash = "e222925a362eeb3e96e3d2cb0cf0b6cbde34bb338a9fac1cbbd2ace422f6e757"
+hash = "457785bea995435539922d52289e8c071384d91901cdcaf8d224404acb0f3057"
 metafile = true
 
 [[files]]
@@ -8932,7 +8936,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsybuckaroo.pw.toml"
-hash = "d29376589f4b2946c0d9f48d22ee71b8e08006a5cd329c98bf721b458ccbeaab"
+hash = "c36f70ef7e5f0c9f2626eedb6389deaaad3f72dad6bfa9daa2786421480ac476"
 metafile = true
 
 [[files]]
@@ -8947,7 +8951,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "9ea1530b1cd4bfd2a1572fd7ee2e751ffdb45744193f9c49777ed50c9130fbd6"
+hash = "ac28181275db8a7b88732f4bdca7586a1dbb3ec96c9a2f88d0289da11320b947"
 metafile = true
 
 [[files]]
@@ -8957,7 +8961,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsymuseum.pw.toml"
-hash = "0302aa3a54ebf718ab31364fd280d5355aabd24203f08d28cc2a91b419f7b815"
+hash = "9b6f241655e13229d68e8e3ed1485d4207fd1cdf1d8aa5ea0502b96cce8737a1"
 metafile = true
 
 [[files]]
@@ -8972,7 +8976,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsypost.pw.toml"
-hash = "3ece36730ea2313efec7a7020590d4adff6f36410127b262c0286571b84869f6"
+hash = "946754666ab62852b2838b6da5d7ee4c52f5aa172af263fd0df87746b7c588fb"
 metafile = true
 
 [[files]]
