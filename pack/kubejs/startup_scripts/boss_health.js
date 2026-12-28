@@ -12,7 +12,7 @@
   var HEALTH = {
     'cataclysm:coralssus': 260,        // 160
     'minecraft:wither': 450,           // 300
-    'minecraft:ender_dragon': 400      // 200
+    'minecraft:ender_dragon': 600      // 200, 400 until 2026-12-27
   }
 
   // How much the Wither heals while he is charging up, 10 health every half second.

@@ -70,7 +70,7 @@
 					id: "1F1DA6A8F777BCEF"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(relics:reflective_necklace)item(relics:jellyfish_necklace)item(relics:kinetic_belt)item(relics:springy_boot)item(relics:leafy_mantle)item(relics:roller_skate)item(relics:midnight_mantle)item(relics:chorus_staff)item(relics:piglin_mask)item(relics:cut_glass_boot)item(relics:ring_of_the_seven_deadly_sins)item(relics:sphere_of_self_sacrifice)item(relics:hunting_belt)item(relics:rider_flute)item(relics:clot_of_time)item(relics:chef_hat)item(relics:glitchy_mantle)item(relics:ghostly_mantle)item(relics:shield_of_retaliation)item(relics:golden_tooth)item(relics:pet_bone))"
+							"ftbfiltersystem:filter": "or(item(relics:reflective_necklace)item(relics:jellyfish_necklace)item(relics:kinetic_belt)item(relics:springy_boot)item(relics:leafy_mantle)item(relics:roller_skate)item(relics:chorus_staff)item(relics:piglin_mask)item(relics:cut_glass_boot)item(relics:ring_of_the_seven_deadly_sins)item(relics:sphere_of_self_sacrifice)item(relics:hunting_belt)item(relics:rider_flute)item(relics:clot_of_time)item(relics:chef_hat)item(relics:glitchy_mantle)item(relics:ghostly_mantle)item(relics:shield_of_retaliation)item(relics:golden_tooth)item(relics:pet_bone))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
@@ -307,35 +307,6 @@
 				}
 			]
 			x: 14.0d
-			y: 1.25d
-		}
-		{
-			dependencies: [
-				"17D913964F3A24CB"
-			]
-			hide_dependency_lines: true
-			id: "1616921D22268C2C"
-			optional: true
-			rewards: [
-				{
-					id: "1280AECA82F0B75C"
-					type: "xp"
-					xp: 50
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					count: 1L
-					id: "6900D8D0CE7D3BC2"
-					item: {
-						count: 1
-						id: "relics:midnight_mantle"
-					}
-					type: "item"
-				}
-			]
-			x: 15.5d
 			y: 1.25d
 		}
 		{
@@ -752,7 +723,6 @@
 				"1A20371E98BB78F9"
 				"14CEEE4ABC60DBAD"
 				"1AEDA54C547C7A1F"
-				"1616921D22268C2C"
 				"2BF5219142025CD6"
 				"1B733C3FA6520A87"
 				"7B876C27579BB8AA"

@@ -90,7 +90,7 @@ hash = "047feff0eb690392487a3e36adaced8849d50f3d5695deb87d8d1cfdf792a144"
 
 [[files]]
 file = "config/Mekanism/machine-storage.toml"
-hash = "029c07fbceff23b8545519a46d192f40cb18d28feea5fc91544e8f6e3e934420"
+hash = "6b4f040e28c085cf4471f4b645aa8b49c1fc3b69c51c4d2588ceb9cfcfdd5e99"
 
 [[files]]
 file = "config/Mekanism/machine-usage.toml"
@@ -210,7 +210,7 @@ hash = "640f2fb771696d20ae357f4349e4bc0e323d44b1c0c4330d6c18facae4e3d8ce"
 
 [[files]]
 file = "config/antarchy/antarchy_mobs.toml"
-hash = "5d147b911164cf71b44e38c7428a9927fafd988dc1f87e0f617e96211b2ab423"
+hash = "08f8b99331bdc736f0d71b72e73084b3445139bf45e3bf682ae5b81551aaafe9"
 
 [[files]]
 file = "config/antarchy/antarchy_tools.toml"
@@ -1258,7 +1258,7 @@ hash = "355212a2a9eed0eebc05a4da12a15b17691c13b3b81c41c9bfaf36283460278c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/relics_bosses.snbt"
-hash = "d26cc402ae897c754d2e610741247b52a3a2a5cdcd65f9cd5c862b7fcdc10353"
+hash = "419613fdc0a51a1ea5143a958cfabeef7d9d4ea31eab5283f8b8513a10dc896d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/seasons_greetings.snbt"
@@ -1306,7 +1306,7 @@ hash = "29d47ae6d733546ee2443b53597cb260bc70327d34cc7ef8491e66d3cb5500e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a31df7d52073e4d44be41e79a8c0812a9de6169c1472d10724f7d625344e0d5b"
+hash = "0283cd7899005a609a82336013db01d8f018cd57f61a06e43849acd52063bece"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -1342,7 +1342,7 @@ hash = "d94dc3253c97bc842147894bec04f1a39cc195677ffe2ea10767121fc0c78547"
 
 [[files]]
 file = "config/horseman-common.toml"
-hash = "2e873067595cab75b5e509256969e211709c3c147d08bbc15c4c48305c0eb156"
+hash = "416edc95699d475b533e25ccd80d0a3e7587a0e30c7b8ca2b6ba1111afe83b8d"
 
 [[files]]
 file = "config/horseman-server.toml"
@@ -1751,7 +1751,7 @@ hash = "b116c94a4fbc08b440dda7a22c6064e2d1753898e5787d734536d9ae33e54912"
 
 [[files]]
 file = "config/relics/relics/midnight_mantle.yaml"
-hash = "22ddc3f24c289ec48a3f949a80d1f98e0696e3ad3294382ea1cd7a0598ffa506"
+hash = "a512139bf6b32a830f421ee2760aa30d49379ed4da3b7f9876fb9f6f44742d84"
 
 [[files]]
 file = "config/relics/relics/piglin_mask.yaml"
@@ -2439,6 +2439,10 @@ file = "kubejs/client_scripts/map_key.js"
 hash = "bc108280aa69bb289269196d99dafc32b622c61ec288cd8dbe5817f25ec4bc10"
 
 [[files]]
+file = "kubejs/client_scripts/midnight_mantle_hidden.js"
+hash = "42502aeef1e3b1ba7cf95fab2bab6d58ebe4e2c76b53600bc8ef1ad655e9852d"
+
+[[files]]
 file = "kubejs/client_scripts/mystical_balance.js"
 hash = "0585aaeb94e5b032bdf95147d4176145e7a24ed21afc1423b85a094c6fa8c86c"
 
@@ -2660,11 +2664,11 @@ hash = "b39c477d7f9ab97f887dc5f67642a28a499b69a36e04dca0a381f2931f32c161"
 
 [[files]]
 file = "kubejs/data/c/tags/entity_type/bosses.json"
-hash = "3cdd64a9b94b46298270084cc44bdde5ef594af038625419f70f82ecf3061cea"
+hash = "d94372af561b81d7f1c7c225d39944d132c9036d9af1c632011660427e3f46e4"
 
 [[files]]
 file = "kubejs/data/c/tags/entity_type/capturing_not_supported.json"
-hash = "585025e0e818d92f0b32c5021a0c1ea0d0dd7138d2feb62c9e0bdb14938fccbf"
+hash = "44d1b0af8dfc5e255c773cd96de062a5cd7cc64da869a76586f33f13693b7e9d"
 
 [[files]]
 file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/burning_arena_biomes.json"
@@ -7048,23 +7052,31 @@ hash = "ce4f694dabfba96a997771422240fc8d28a05e4297fbda7a7b0a0bf9607399f6"
 
 [[files]]
 file = "kubejs/data/justdirethings/tags/entity_type/creature_catcher_deny.json"
-hash = "f3eb3cdbc8ec0e886458acd40fd294754cd1642927e8d986def895debe82dc9a"
+hash = "888b1284ac761cdf148cf11ae22c745f4dbe926ba687e912639968243425aacd"
 
 [[files]]
 file = "kubejs/data/justdirethings/tags/entity_type/no_ai_deny.json"
-hash = "f3eb3cdbc8ec0e886458acd40fd294754cd1642927e8d986def895debe82dc9a"
+hash = "888b1284ac761cdf148cf11ae22c745f4dbe926ba687e912639968243425aacd"
 
 [[files]]
 file = "kubejs/data/justdirethings/tags/entity_type/no_earthquake.json"
-hash = "f3eb3cdbc8ec0e886458acd40fd294754cd1642927e8d986def895debe82dc9a"
+hash = "888b1284ac761cdf148cf11ae22c745f4dbe926ba687e912639968243425aacd"
 
 [[files]]
 file = "kubejs/data/justdirethings/tags/entity_type/paradox_deny.json"
-hash = "f3eb3cdbc8ec0e886458acd40fd294754cd1642927e8d986def895debe82dc9a"
+hash = "888b1284ac761cdf148cf11ae22c745f4dbe926ba687e912639968243425aacd"
 
 [[files]]
 file = "kubejs/data/justdirethings/tags/entity_type/polymorphic_target_deny.json"
-hash = "f3eb3cdbc8ec0e886458acd40fd294754cd1642927e8d986def895debe82dc9a"
+hash = "888b1284ac761cdf148cf11ae22c745f4dbe926ba687e912639968243425aacd"
+
+[[files]]
+file = "kubejs/data/lilis_pottery/recipe/black_clay_ball_from_dye.json"
+hash = "e7ce11df73ce9a1059f04da5789df5a8627d26a86e63fb1c16a7e0b151f55a18"
+
+[[files]]
+file = "kubejs/data/lilis_pottery/recipe/black_clay_from_dye.json"
+hash = "73d0b253546828052d428b741caaffc75660a977dc9ba286501c17187a75981a"
 
 [[files]]
 file = "kubejs/data/meadow/tags/worldgen/biome/spawns_warped_cow.json"
@@ -7524,7 +7536,7 @@ hash = "7f930b022d24b1c26620757498baa4ce0ebc68025916d643f552f44bdd042620"
 
 [[files]]
 file = "kubejs/notes/antarchy_balance.txt"
-hash = "8f8e68db7f4fe57624d1dc969360e2fed1b1516898f49b7b60ff8efe22b012d3"
+hash = "14c248c22f64b627fae6aebaa0b3f540b844f018409b77b335f990e5122bdc30"
 
 [[files]]
 file = "kubejs/notes/irons_artifice.txt"
@@ -7643,6 +7655,10 @@ file = "kubejs/server_scripts/mystical_crystal_quest.js"
 hash = "0f8a69a2edb71de868e88d362be72fcad3d587133ab1cb719a4b6ce02ac955ee"
 
 [[files]]
+file = "kubejs/server_scripts/no_midnight_mantle.js"
+hash = "cb907e4373e546aa8b1d8903cca1bfe06f0344a15a0dbf176a2504195f28092e"
+
+[[files]]
 file = "kubejs/server_scripts/pet_spell_safety.js"
 hash = "c796c251fae9a48972bf9082d576160801af42cb8c9c7f7db6a49b37960d11e3"
 
@@ -7700,7 +7716,7 @@ hash = "0a7e93dda89b0975d9dbc820383c4621a40cc94055e1dd6c277d7e020f307494"
 
 [[files]]
 file = "kubejs/startup_scripts/boss_health.js"
-hash = "1454c53d63f3636b2f15e149d65037e8c5d4cbd5f350e60c3e0942c89301e9d5"
+hash = "46d82ce41156046ed9ddef7eed304253c894781f4fec93a03cf11e4cbcfd5371"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
@@ -8975,7 +8991,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsychristmas.pw.toml"
-hash = "37832fd9d676e20158809457c6ebd313725d913b1b4058ced697a1ba1d7c76ae"
+hash = "1e391b3db7dbbec75ee5aee86dd18b5490543e68121a1dd87b263455ce67ddf3"
 metafile = true
 
 [[files]]
@@ -8985,7 +9001,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "af02030c2c41ec926ab511ebeb266c25ee1059c4fc0bbeec1d92fc285748e323"
+hash = "e9db757329b87bf25e8a0a5df85cd68ecb48f2995545e48ea3c4a17af0110d4b"
 metafile = true
 
 [[files]]
@@ -8995,12 +9011,12 @@ metafile = true
 
 [[files]]
 file = "mods/whimsymuseum.pw.toml"
-hash = "03d2f2d5e3f4ab5cd0af3d7ca0b75b11541f1f43948c6223ab52284136b1e405"
+hash = "c45fb6475f18df310b9cdccbd5d229262f3b719eb0461cafb5dcbe9e5453a11f"
 metafile = true
 
 [[files]]
 file = "mods/whimsynature.pw.toml"
-hash = "c4d791d1d94fbeb60b0daceb092edf55b9af105c9a0bb3d5567a385a499ff5db"
+hash = "78769b6da527414b1e6457e620ab4ca0ca65698358d58dd3fbb662a4ce6d36f6"
 metafile = true
 
 [[files]]

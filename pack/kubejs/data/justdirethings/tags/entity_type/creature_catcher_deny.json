@@ -42,6 +42,10 @@
       "required": false
     },
     {
+      "id": "antarchy:antzilla",
+      "required": false
+    },
+    {
       "id": "antarchy:toreterror",
       "required": false
     },

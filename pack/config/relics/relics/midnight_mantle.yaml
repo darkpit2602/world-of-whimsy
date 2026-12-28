@@ -326,11 +326,4 @@ levelingData:
     step: 100.0
 lootData:
     # List of conditions for obtaining the relic. Supports both direct ID specification and regular expressions.
-    entries:
-    -   biomes:
-        - .*
-        dimensions:
-        - minecraft:the_end
-        tables:
-        - '[\w]+:chests\/[\w_\/]*[\w]+[\w_\/]*'
-        weight: 100
+    entries: []

@@ -1,20 +1,29 @@
 # World of Whimsy boss health (2026-12-18, Juan): "lets only change health for now", so short fights last a little longer.
-# Only the health of these three is changed. Antarchy fills in every other key with its default on first launch.
-# Measured fights: docs/balance/boss-health-2026-12.md (repo).
+# Changed: the health of the bosses below and the Alpha Mantis's attack. Antarchy fills in every other key with its default on first launch.
+# Measured fights: docs/balance/boss-health-2026-12.md (repo). 2026-12-27 (Juan): no damage nerfs, so every other attack is the mod's own.
 
 [nightmare]
 	# 2026-12-18, netherite: 180 -> 230
 	health = 230.0
 
 [brutalfly]
-	# 2026-12-18, netherite: 200 -> 300
-	health = 300.0
+	# 2026-12-18, netherite: 200 -> 300. 2026-12-27: 300 -> 600, as the mod's own redesigned Brutalfly has 900
+	health = 600.0
 
 [basilisk]
 	# 2026-12-18, netherite: 150 -> 300
 	health = 300.0
 
+[alphaMantis]
+	# 2026-12-27, netherite: 420 -> 600
+	health = 600.0
+	# 2026-12-27: 18 -> 30, she hit like a boss of the stage before hers
+	attackDamage = 30.0
+
 [royalBosses]
+	# 2026-12-27: 3400 -> 4500 (the King's code makes it 1.4 times this) and 4300 -> 6500, for groups in Royal gear
+	kingHealth = 4500.0
+	queenHealth = 6500.0
 	# 2026-12-22, Juan: every boss gets half its health again per extra player from Whimsy Items (BossCrowd), the King
 	# and Queen included, so Antarchy's own scaling is off and the two do not add up.
 	multiplayerScalingEnabled = false

@@ -54,7 +54,7 @@
       "required": false
     },
     {
-      "id": "cataclysm:ancient_ancient_remnant",
+      "id": "cataclysm_spellbooks:ancient_ancient_remnant",
       "required": false
     },
     {
@@ -119,6 +119,10 @@
     },
     {
       "id": "antarchy:queen",
+      "required": false
+    },
+    {
+      "id": "antarchy:antzilla",
       "required": false
     }
   ]
