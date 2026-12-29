@@ -1,5 +1,5 @@
 // Fire protection in FTB claims (by levi for rain, 2026-12-23).
-// Puts out minecraft:fire in every claimed chunk within about 1 second, before its first burn tick (1.5 s).
+// Puts out minecraft:fire in every claimed chunk within about 5 seconds (1 second until 2026-12-29). Safe because doFireTick is false, so fire never burns blocks.
 // Fire on netherrack or magma stays lit, so fireplaces work.
 // It looks at each loaded claimed chunk's scheduled block ticks, because fire always has one. It loads no chunks.
 // It also turns on FTB Chunks fire_spread_protection (fire from outside a claim).
@@ -10,7 +10,7 @@
 const CF_API = Java.loadClass('dev.ftb.mods.ftbchunks.api.FTBChunksAPI')
 const CF_Config = Java.loadClass('dev.ftb.mods.ftbchunks.FTBChunksWorldConfig')
 const CF_TEST = { dim: 'minecraft:overworld', x: 970, z: 970 }
-const CF_CYCLE = 20
+const CF_CYCLE = 100
 const CF_FIRE = 'Block{minecraft:fire}'
 const CF_KEEP = ['Block{minecraft:netherrack}', 'Block{minecraft:magma_block}']
 

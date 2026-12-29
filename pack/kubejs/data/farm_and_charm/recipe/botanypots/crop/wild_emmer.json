@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farm_and_charm"
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "farm_and_charm:wild_emmer",
+  "input": {
+    "item": "farm_and_charm:wild_emmer"
+  },
+  "drops": [
+    {
+      "type": "botanypots:loot_table",
+      "table_id": "farm_and_charm:botanypots/crop/wild_emmer"
+    }
+  ]
+}

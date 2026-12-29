@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewery"
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "brewery:wild_hops",
+  "input": {
+    "item": "brewery:wild_hops"
+  },
+  "drops": [
+    {
+      "type": "botanypots:loot_table",
+      "table_id": "brewery:botanypots/crop/wild_hops"
+    }
+  ]
+}

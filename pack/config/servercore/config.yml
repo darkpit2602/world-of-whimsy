@@ -165,6 +165,16 @@ activation-range:
         - typeof:flying_animal
         - envelope:pigeon
         - envelope:charred_pigeon
+        - ars_elemental:summon_dolphin
+    # Hamsters (since 2026-12-29): same as the animals below, but they wake for 5 s every 60 s instead of every 20 s.
+    - name: hamsters
+      activation-range: 32
+      tick-interval: 20
+      wakeup-interval: 60
+      extra-height-up: false
+      extra-height-down: false
+      entity-matcher:
+        - adorablehamsterpets:hamster
     # All other animals (since 2026-12-25; hamsters and chickens alone were 10% of the live server's time). More than
     # 32 blocks from every player they tick once a second and wake for 5 s every 20 s. ServerCore keeps growing up and
     # egg laying at full speed; babies, animals in love, sheared sheep and leashed animals stay awake. Whimsy 4H's
@@ -178,3 +188,13 @@ activation-range:
       extra-height-down: false
       entity-matcher:
         - typeof:animal
+    # Fish, squid, dolphins and bats (since 2026-12-29).
+    - name: water and bats
+      activation-range: 32
+      tick-interval: 20
+      wakeup-interval: 20
+      extra-height-up: false
+      extra-height-down: false
+      entity-matcher:
+        - typeof:water_animal
+        - typeof:ambient

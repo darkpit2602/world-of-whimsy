@@ -1,0 +1,8 @@
+name = "Whimsy Perf"
+filename = "whimsyperf-1.0.0.jar"
+side = "server"
+
+[download]
+url = "https://github.com/darkpit2602/world-of-whimsy/releases/download/whimsyperf-v1.0.0/whimsyperf-1.0.0.jar"
+hash-format = "sha256"
+hash = "e4ab11ab2cb3891ca4dc566540f95ce325eef055f9f98a2d724f2116988a9036"

@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vinery"
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "vinery:taiga_grape_bush_white",
+  "input": {
+    "item": "vinery:taiga_grape_seeds_white"
+  },
+  "drops": [
+    {
+      "type": "botanypots:loot_table",
+      "table_id": "vinery:botanypots/crop/taiga_grape_white"
+    }
+  ]
+}

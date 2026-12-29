@@ -1,0 +1,4 @@
+{
+  "enchantment.antarchy.chronosphere.tooltip": "Slows time for monsters around you.",
+  "guide.antarchy.entry.temporal_fields.description2": "A worn Chronosphere creates a permanent field around you at 67.5 percent speed. Field radius is 1.5 blocks at level 1, 2.5 at level 2, and 3.5 at level 3+; entities are affected out to twice that radius. Players, their pets, summons and mounts, and what they shoot are not affected."
+}

@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "meadow"
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "meadow:tall_eriophorum",
+  "input": {
+    "item": "meadow:tall_eriophorum"
+  }
+}

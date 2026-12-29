@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vinery"
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "vinery:red_grape_bush",
+  "input": {
+    "item": "vinery:red_grape_seeds"
+  },
+  "drops": [
+    {
+      "type": "botanypots:loot_table",
+      "table_id": "vinery:botanypots/crop/red_grape"
+    }
+  ]
+}

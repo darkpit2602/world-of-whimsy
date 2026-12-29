@@ -1258,7 +1258,7 @@ hash = "355212a2a9eed0eebc05a4da12a15b17691c13b3b81c41c9bfaf36283460278c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/relics_bosses.snbt"
-hash = "419613fdc0a51a1ea5143a958cfabeef7d9d4ea31eab5283f8b8513a10dc896d"
+hash = "d26cc402ae897c754d2e610741247b52a3a2a5cdcd65f9cd5c862b7fcdc10353"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/seasons_greetings.snbt"
@@ -1306,7 +1306,7 @@ hash = "29d47ae6d733546ee2443b53597cb260bc70327d34cc7ef8491e66d3cb5500e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "0283cd7899005a609a82336013db01d8f018cd57f61a06e43849acd52063bece"
+hash = "a31df7d52073e4d44be41e79a8c0812a9de6169c1472d10724f7d625344e0d5b"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -1751,7 +1751,7 @@ hash = "b116c94a4fbc08b440dda7a22c6064e2d1753898e5787d734536d9ae33e54912"
 
 [[files]]
 file = "config/relics/relics/midnight_mantle.yaml"
-hash = "a512139bf6b32a830f421ee2760aa30d49379ed4da3b7f9876fb9f6f44742d84"
+hash = "22ddc3f24c289ec48a3f949a80d1f98e0696e3ad3294382ea1cd7a0598ffa506"
 
 [[files]]
 file = "config/relics/relics/piglin_mask.yaml"
@@ -1907,11 +1907,11 @@ hash = "ae85d0e91ab0306f2d536cfb1bb6d114f94c385aa466d62de7ba20d2c4bdb8ea"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "2abe1aee71e707c4b83377bba8dc591bace60cc9dabcda0d28cba659d923fa52"
+hash = "c1f1326921da5ebce2c53ce55d3207d78aa283026dae32cd5aa4a91a06f701cb"
 
 [[files]]
 file = "config/servercore/optimizations.yml"
-hash = "8fe759d856feec239a37b9e255c42278ed72556f860ca3f1ee0672335908d702"
+hash = "64fd3a8f6d2e64c955073dfade6798697bef6583d88fde9d86a447480ac9b759"
 
 [[files]]
 file = "config/simplehats.json"
@@ -2151,6 +2151,10 @@ file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
+file = "kubejs/assets/antarchy/lang/en_us.json"
+hash = "775df1e430a5a11419ab3b77b3b4f3dcdfcb6dbd9fbecd01a2e3e9cb6b3cfbb7"
+
+[[files]]
 file = "kubejs/assets/endrem/lang/en_us.json"
 hash = "a0604ad95699dfe994dbc6d19442d8b7c8fe9373116f3f0346e6cff8c656196e"
 
@@ -2379,10 +2383,6 @@ file = "kubejs/client_scripts/cluttered.js"
 hash = "d27afd2768be75a12f86f9ed2757694996707131c3f86d06e1897b6aa61635f7"
 
 [[files]]
-file = "kubejs/client_scripts/cooking_for_blockheads.js"
-hash = "726da1d31dca7491f7deb73eb1c06c1421db1fca85d737ce39d4eed66aa403dc"
-
-[[files]]
 file = "kubejs/client_scripts/cozy_cafe.js"
 hash = "666128170381bf2cf61d63aba24bc8e81cac4769e20cef21adc54150b3144e79"
 
@@ -2407,24 +2407,12 @@ file = "kubejs/client_scripts/experience_disperser_hidden.js"
 hash = "adb69c5bdc03b4fa2b3f70a593e8cac87724030f52b383e8f4488887d2b63ddd"
 
 [[files]]
-file = "kubejs/client_scripts/farm_and_charm_troughs.js"
-hash = "2d0062424f66f1bc0679aa17d0c74252ac633263d5c71327b9717d31a032a1bc"
-
-[[files]]
 file = "kubejs/client_scripts/handcrafted_hidden.js"
 hash = "79dbcf1249193253f05317abd82db56095e6cf82edf542f564fd6ac3e3201908"
 
 [[files]]
 file = "kubejs/client_scripts/just_dire_things_client.js"
 hash = "49d015b7aeaaa8fc3beed62215d9f4092b1982ff4c78aa0eb230854462c6f34e"
-
-[[files]]
-file = "kubejs/client_scripts/lets_do_bakery.js"
-hash = "b7f8310054756c6bdd90aa1bb8dbfdde30216fe624d67d3f64368e85a07ed668"
-
-[[files]]
-file = "kubejs/client_scripts/lets_do_furniture.js"
-hash = "939bf221555a069289c2481f467954ac0907c6a600798b34c4a2c42cb69a8b21"
 
 [[files]]
 file = "kubejs/client_scripts/magic_vibe_decorations.js"
@@ -2437,10 +2425,6 @@ hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 [[files]]
 file = "kubejs/client_scripts/map_key.js"
 hash = "bc108280aa69bb289269196d99dafc32b622c61ec288cd8dbe5817f25ec4bc10"
-
-[[files]]
-file = "kubejs/client_scripts/midnight_mantle_hidden.js"
-hash = "42502aeef1e3b1ba7cf95fab2bab6d58ebe4e2c76b53600bc8ef1ad655e9852d"
 
 [[files]]
 file = "kubejs/client_scripts/mystical_balance.js"
@@ -2456,7 +2440,7 @@ hash = "967623ba2605ac0492ae26137cc444858820e948999bfaa3c0d0c7813aae3007"
 
 [[files]]
 file = "kubejs/client_scripts/vanilla_delight.js"
-hash = "99f8f0bbad0ab0826f69748ccfb86c0eed90d9109b430a52b77abea62715fb39"
+hash = "a8b5afbad96acb0f4bd25a07b323f1cb5cee39930da3a4127b69bc374e38b52f"
 
 [[files]]
 file = "kubejs/client_scripts/whimsy_balance_client.js"
@@ -2663,12 +2647,28 @@ file = "kubejs/data/betternether/tags/worldgen/structure/city_avoids.json"
 hash = "b39c477d7f9ab97f887dc5f67642a28a499b69a36e04dca0a381f2931f32c161"
 
 [[files]]
+file = "kubejs/data/brewery/loot_table/botanypots/crop/wild_hops.json"
+hash = "08329526f0e48dd260ec63b456d8b9d53ea0cd58de77cf8879a1039a6c5c3a75"
+
+[[files]]
+file = "kubejs/data/brewery/recipe/botanypots/crop/hops.json"
+hash = "f3b8d0be13da9a7b2002bb0fa12d78dc0021c62fb317c67b80df373571470da6"
+
+[[files]]
+file = "kubejs/data/brewery/recipe/botanypots/crop/wild_hops.json"
+hash = "d2913af0947eb8b0447f91982868d6108f2187e35aa592dd520377facdb54f14"
+
+[[files]]
 file = "kubejs/data/c/tags/entity_type/bosses.json"
 hash = "d94372af561b81d7f1c7c225d39944d132c9036d9af1c632011660427e3f46e4"
 
 [[files]]
 file = "kubejs/data/c/tags/entity_type/capturing_not_supported.json"
 hash = "44d1b0af8dfc5e255c773cd96de062a5cd7cc64da869a76586f33f13693b7e9d"
+
+[[files]]
+file = "kubejs/data/candlelight/recipe/botanypots/crop/rose.json"
+hash = "fd4c8801e52917e74397270433d1e0a0e10ca27698a7be988d87b30edd387d6a"
 
 [[files]]
 file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/burning_arena_biomes.json"
@@ -7047,8 +7047,168 @@ file = "kubejs/data/envelope/tags/worldgen/biome/allows_charred_pigeon_spawns.js
 hash = "1f33c36af5ca61287a476865e6307d864790286dee6e56e41fe6698158142669"
 
 [[files]]
+file = "kubejs/data/farm_and_charm/loot_table/botanypots/crop/wild_barley.json"
+hash = "35e6594f1be0ea929b99c2641d65a132b858087831f8790a21a8e5bd7a21e131"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/loot_table/botanypots/crop/wild_beetroots.json"
+hash = "4b427f4bf5472d44afb448b8901c86906d2db5a7e137bd56e3c09706f118fa44"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/loot_table/botanypots/crop/wild_carrots.json"
+hash = "1d14d5c919ec22527f90e43405bb46a3b7781b5883151e5722320e65d3fcc1e6"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/loot_table/botanypots/crop/wild_corn.json"
+hash = "ec39454766043f33e4509339a40d8cb88483af3d312707a78b04e322fb544349"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/loot_table/botanypots/crop/wild_emmer.json"
+hash = "27374016529e1ea2faa7e96947b0d6f17c1c25ba12e8cf4e5bc2d464a38377a4"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/loot_table/botanypots/crop/wild_lettuce.json"
+hash = "323b5820d6edfd27e0d6e6348dda365172637aa5208fcce418573b582da0ec09"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/loot_table/botanypots/crop/wild_oat.json"
+hash = "ba77b686fefac6127ac5a66bdbd78f17631c2c38362a8b2dd016984fca1bc0ca"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/loot_table/botanypots/crop/wild_onions.json"
+hash = "00ed587dc6909d286970b4bf802323a0b9f3fb42b09223f6f8040d613f9146f0"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/loot_table/botanypots/crop/wild_potatoes.json"
+hash = "79be24163c0354c99832289521c05dab8e92a2265815dde3a56c45546b42404e"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/loot_table/botanypots/crop/wild_strawberries.json"
+hash = "ac275b451a5f7587408ecd7e1dce9895fd93de6564c4139419a4ba41c6d4a142"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/loot_table/botanypots/crop/wild_tomatoes.json"
+hash = "d4d290700a1607abc71ac3f74508d98e791285dd028819327b235e0a0a52d362"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/barley.json"
+hash = "1f3a19f0dd43de1b4e0524d069b11d506c9aaf94a69ca28f656e8bd2ab7945a7"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/corn.json"
+hash = "1abdfac4c791991eab54860ddb982b3ea21c2385df7575e0161bd785f11ddcbe"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/lettuce.json"
+hash = "101d1032bffcecbbffa8927b3ba4566f1427e5bc7e209979a044f747a06a2773"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/oat.json"
+hash = "26ef876ee2da4ec0242af8454db8cdd472fe7e215869d02f253c7b1b97d46d3a"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/onion.json"
+hash = "1dfd3f8fca70c265dc7ae74b157fddbd9c4df8697a7f63caf6d1fb5560c0b768"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/strawberry.json"
+hash = "2ebe3c01a39e2879e25f40777e7d813b3e6a76bef1e9e54e46cbe51f3b861b75"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/tomato.json"
+hash = "ee7d90764d0c704df2937e28d1188b5afcff5141319e6b76a3e6590d6ec73082"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/wild_barley.json"
+hash = "a29ea68009dec01041f337fc01971439339d9de30783c0036f76155aaafbce0c"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/wild_beetroots.json"
+hash = "4b5b832a45b2b665d1d5bd2b61fb7ad13fb42ecb1e454b5f1da6e53fce5ba7a8"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/wild_carrots.json"
+hash = "439b8625a9b551bc91b39296e43d3f484088ebcacf7c49d1d87481810959bec2"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/wild_corn.json"
+hash = "f077f9490fc071dad8a53b51321ca758d63c0ce195efb34e65e3e3d6e336cd9e"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/wild_emmer.json"
+hash = "a185741874fc88d4cbf925d4875f7ca415cd9524cca0401b0bbb19ead363c5f6"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/wild_lettuce.json"
+hash = "5e4fce64563c5bcc133831723aef442ea3195e771c6d3217131889e95857b6b3"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/wild_nettle.json"
+hash = "17c9be7805867d595217a4cae9379f8934f9f0aa4b38e9037aa4514e921f7ddf"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/wild_oat.json"
+hash = "673148305e4baddef64ce344880ed7207cf8933bbd3cb14a960865026d24f500"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/wild_onions.json"
+hash = "193f9477bbe922fdc45554e4879f190734e85f16916a21e5deab183b9018535f"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/wild_potatoes.json"
+hash = "af0010018c4f462a6e65bac23547262f5c64b565927276b277f650dae37a8066"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/wild_ribwort.json"
+hash = "c9d7b876c4f8c30d6426d3ac40b2c859c985786f2934a984a913675f3edce05f"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/wild_strawberries.json"
+hash = "26060699646125652f4c12cb3d227c8698b06410e0da223c6d85d729e80cbeea"
+
+[[files]]
+file = "kubejs/data/farm_and_charm/recipe/botanypots/crop/wild_tomatoes.json"
+hash = "91f08dfb2813005964392281caaba8fe92db49d6b6bf5574a574c0009b80e7c5"
+
+[[files]]
 file = "kubejs/data/ftbultimine/tags/block/block_whitelist.json"
 hash = "ce4f694dabfba96a997771422240fc8d28a05e4297fbda7a7b0a0bf9607399f6"
+
+[[files]]
+file = "kubejs/data/herbalbrews/recipe/botanypots/crop/coffee.json"
+hash = "d8598caf54a7085eef4f889a807f04c335c3a3d85f28e2662b623aa37ffe3b6c"
+
+[[files]]
+file = "kubejs/data/herbalbrews/recipe/botanypots/crop/hibiscus.json"
+hash = "2862a9d16aff71f6eabf42410e71a44959318c6144dacbe990d7f774058fb08c"
+
+[[files]]
+file = "kubejs/data/herbalbrews/recipe/botanypots/crop/lavender.json"
+hash = "fa206df427515402d9824fcf0b36f48775d48b4f0fb516b19b8f32867ac05a87"
+
+[[files]]
+file = "kubejs/data/herbalbrews/recipe/botanypots/crop/rooibos.json"
+hash = "67138a6ad47094ebed308eb0f2c87fc44df35163a64ab86c45aeea2cd9be4d78"
+
+[[files]]
+file = "kubejs/data/herbalbrews/recipe/botanypots/crop/tea.json"
+hash = "35bc5aeee088dad5984a9ed099ffa9ffd1a90c7391ec80e941e1ae50127d34c1"
+
+[[files]]
+file = "kubejs/data/herbalbrews/recipe/botanypots/crop/wild_coffee_plant.json"
+hash = "24ef95af68eecfa095b831d514f0782bf5ee9c9beeb2ef0f85785fd261c875c7"
+
+[[files]]
+file = "kubejs/data/herbalbrews/recipe/botanypots/crop/wild_rooibos_plant.json"
+hash = "85f1e50effb098382fa2dd39ee29055ed3cdb893d08349155fb7a0f804e6c078"
+
+[[files]]
+file = "kubejs/data/herbalbrews/recipe/botanypots/crop/wild_yerba_mate_plant.json"
+hash = "0762f61d95af9aa958499388cec2ca8fe595a82bf3ae65b5b33654243ae49032"
+
+[[files]]
+file = "kubejs/data/herbalbrews/recipe/botanypots/crop/yerba_mate.json"
+hash = "bd3691565e27faf19f7a8f16a6761aab4593b83917491425399abacf4a0fecce"
 
 [[files]]
 file = "kubejs/data/justdirethings/tags/entity_type/creature_catcher_deny.json"
@@ -7077,6 +7237,38 @@ hash = "e7ce11df73ce9a1059f04da5789df5a8627d26a86e63fb1c16a7e0b151f55a18"
 [[files]]
 file = "kubejs/data/lilis_pottery/recipe/black_clay_from_dye.json"
 hash = "73d0b253546828052d428b741caaffc75660a977dc9ba286501c17187a75981a"
+
+[[files]]
+file = "kubejs/data/meadow/recipe/botanypots/crop/alpine_poppy.json"
+hash = "83bbfc85291c6dc02f36db0bc220e6cbb8e3cbe86ba989ed29db30f3ee7472b9"
+
+[[files]]
+file = "kubejs/data/meadow/recipe/botanypots/crop/delphinium.json"
+hash = "0fecb876cc14edeba0dd71ab65daba0209f41c5e7bbe975ede8f2e5e26d7abe4"
+
+[[files]]
+file = "kubejs/data/meadow/recipe/botanypots/crop/enzian.json"
+hash = "e0c1e946d5810293baf1a1f3e18506af90d8e6afe1e86e7e1d964256eead6f93"
+
+[[files]]
+file = "kubejs/data/meadow/recipe/botanypots/crop/eriophorum.json"
+hash = "42838f3508656d2079d034f1aa657be109bdbfcaebdfff4fae57390190bcd732"
+
+[[files]]
+file = "kubejs/data/meadow/recipe/botanypots/crop/fire_lily.json"
+hash = "e31d9c016725a556972f041858ec40a0f1c1c1e3b9aab0277c5b16de1f0540ee"
+
+[[files]]
+file = "kubejs/data/meadow/recipe/botanypots/crop/saxifrage.json"
+hash = "415f5ec0fbeadb3c9b4dbacb103760465b08c4b573313c087abf26a7edd1b6e3"
+
+[[files]]
+file = "kubejs/data/meadow/recipe/botanypots/crop/small_fir.json"
+hash = "93224ed66727a9c1841b2c169cb0893d3df391c2860e708da4bc72da4e5d4f3c"
+
+[[files]]
+file = "kubejs/data/meadow/recipe/botanypots/crop/tall_eriophorum.json"
+hash = "a891d3cf2ad0927f24a5648b172ed45015192d0c6744698c584b8600c3c70784"
 
 [[files]]
 file = "kubejs/data/meadow/tags/worldgen/biome/spawns_warped_cow.json"
@@ -7459,6 +7651,70 @@ file = "kubejs/data/vanilladelight/recipe/furniture/modular_cutting_board.json"
 hash = "ea815e09b17cf2da4bc96de86925929b9a22ea183a83f1fb659c60a0215e5f9c"
 
 [[files]]
+file = "kubejs/data/vinery/loot_table/botanypots/crop/jungle_grape_red.json"
+hash = "9dc1d54d999e8661dc552842d6ef71980258fc1baca2acea8bf939f6a4d606f0"
+
+[[files]]
+file = "kubejs/data/vinery/loot_table/botanypots/crop/jungle_grape_white.json"
+hash = "464b4088585a84e2e2ebfbb9f91902d5493214822aed89b2227a4a45340249c5"
+
+[[files]]
+file = "kubejs/data/vinery/loot_table/botanypots/crop/red_grape.json"
+hash = "4196a2ba160df3d36f9616d22293a003805d45699e15fbc9a60ed78ddcf4a3f9"
+
+[[files]]
+file = "kubejs/data/vinery/loot_table/botanypots/crop/savanna_grape_red.json"
+hash = "bdc1e49ef8764d804ca99eabd2ec4eb88e3151912a6bbee84243ba4d9552ceed"
+
+[[files]]
+file = "kubejs/data/vinery/loot_table/botanypots/crop/savanna_grape_white.json"
+hash = "76fc69ce9b962ccc5a59b03277ccfa89dcbc75343eb3e08a4c65ac759a55a3be"
+
+[[files]]
+file = "kubejs/data/vinery/loot_table/botanypots/crop/taiga_grape_red.json"
+hash = "6cc1841d58b7b35c61af56a8b468f8e080601a8e7756d0cf377a1d129938275e"
+
+[[files]]
+file = "kubejs/data/vinery/loot_table/botanypots/crop/taiga_grape_white.json"
+hash = "f442532ce7ff25f5d529fad46d92336d7ca7e2db662331e35b0dfa42f432effb"
+
+[[files]]
+file = "kubejs/data/vinery/loot_table/botanypots/crop/white_grape.json"
+hash = "8e5833117fb819c56902b3e85921bead4f86dbb7d10cc94d84ecda41c4286d2a"
+
+[[files]]
+file = "kubejs/data/vinery/recipe/botanypots/crop/jungle_grape_red.json"
+hash = "1165c71f21d520c5e1e85b14b4dae592d10f638e6302dba6155e222ba99eb337"
+
+[[files]]
+file = "kubejs/data/vinery/recipe/botanypots/crop/jungle_grape_white.json"
+hash = "005a52b369ca6f2ca685bff5f7fefeef00ff3598c695855dffbeb1b51ca75c66"
+
+[[files]]
+file = "kubejs/data/vinery/recipe/botanypots/crop/red_grape.json"
+hash = "db7e23525c51255120a3956c35e61c2604f812e20dc8edfd517f2fdc2ea474db"
+
+[[files]]
+file = "kubejs/data/vinery/recipe/botanypots/crop/savanna_grape_red.json"
+hash = "c50c659f9f605412536d9799acf00f5e48ba96f3f5d0a2b951f27f69ab69064b"
+
+[[files]]
+file = "kubejs/data/vinery/recipe/botanypots/crop/savanna_grape_white.json"
+hash = "750c2a0af1e5203cb4c157ff332d057d2194ca58c73bb4550dacb6e35c62b199"
+
+[[files]]
+file = "kubejs/data/vinery/recipe/botanypots/crop/taiga_grape_red.json"
+hash = "707e8503e91aa039a97bbee4eec56ef81f2084a900aeedabc02b8c8528a04889"
+
+[[files]]
+file = "kubejs/data/vinery/recipe/botanypots/crop/taiga_grape_white.json"
+hash = "e22b925323e14f513ee52114bc8924178cc58b7a92ee67d95156aac8304bedf5"
+
+[[files]]
+file = "kubejs/data/vinery/recipe/botanypots/crop/white_grape.json"
+hash = "a321f38c59c5a6ea489e292032369515b552ed49bb497cec4077e23fb9362984"
+
+[[files]]
 file = "kubejs/data/whimsy/curios/slots/curio.json"
 hash = "637160e6436c9d1f0d8a6ddaee750598703f1916b91bddcfbf45e40cc3f73fdc"
 
@@ -7576,15 +7832,11 @@ hash = "7b104a2311e3a06017f5d2c8bbe436cb4ce0cd3c917d1785e717e19ca9facdd1"
 
 [[files]]
 file = "kubejs/server_scripts/claim_fire.js"
-hash = "4bfaf8dcd2accd40f04f6d6f7147c0894c9886366668eb1af64d7fac7878d7a0"
+hash = "8a940d753550dcbb4079b9a8dca6bd3d22ca5b3db2236c235f0c44117fe82af3"
 
 [[files]]
 file = "kubejs/server_scripts/cluttered.js"
 hash = "cfbfa57bb12e6a8cd695c3921df4276db84f4a243073756d5d9aa472a9221653"
-
-[[files]]
-file = "kubejs/server_scripts/cooking_for_blockheads.js"
-hash = "a0b8fcea47cc741c34d2295e42ef09a163c04a4594251aabd4d349babe297742"
 
 [[files]]
 file = "kubejs/server_scripts/cozy_cafe.js"
@@ -7611,10 +7863,6 @@ file = "kubejs/server_scripts/dino_same_owner.js"
 hash = "d7acec69e171a4a6ec425d8245a18834a917af2a303bf1ca7ee6cb3b0999126a"
 
 [[files]]
-file = "kubejs/server_scripts/farm_and_charm_troughs.js"
-hash = "6f1686a3b10e50d4dbdaacfd90d346c4686ba35dd928d9527c33b3365c308868"
-
-[[files]]
 file = "kubejs/server_scripts/handcrafted.js"
 hash = "6479415da9f44b2659e9b2ee82d0c5e8c211f794f7f96d10b3dac8bf70edbd6b"
 
@@ -7625,14 +7873,6 @@ hash = "44cf177bde3a323c02fae88f64ba2b5aebf77ad7ef2e37bb3f0dbad55f366443"
 [[files]]
 file = "kubejs/server_scripts/just_dire_things.js"
 hash = "038016d1190608a82c8318e65eefa9c02847fafed09b6f211f5526a7102c2556"
-
-[[files]]
-file = "kubejs/server_scripts/lets_do_bakery.js"
-hash = "8fcaa9e79e34a79f228076cb1182eb2a11f7940c388a7aa3c65d9656a0438787"
-
-[[files]]
-file = "kubejs/server_scripts/lets_do_furniture.js"
-hash = "857b40a6956ea554723952faf40dcbe331342001e7e68de858fec575e759aa3f"
 
 [[files]]
 file = "kubejs/server_scripts/login_protection.js"
@@ -7655,10 +7895,6 @@ file = "kubejs/server_scripts/mystical_crystal_quest.js"
 hash = "0f8a69a2edb71de868e88d362be72fcad3d587133ab1cb719a4b6ce02ac955ee"
 
 [[files]]
-file = "kubejs/server_scripts/no_midnight_mantle.js"
-hash = "cb907e4373e546aa8b1d8903cca1bfe06f0344a15a0dbf176a2504195f28092e"
-
-[[files]]
 file = "kubejs/server_scripts/pet_spell_safety.js"
 hash = "c796c251fae9a48972bf9082d576160801af42cb8c9c7f7db6a49b37960d11e3"
 
@@ -7675,6 +7911,10 @@ file = "kubejs/server_scripts/queen_grave.js"
 hash = "334e6b114a2affdc9c3bdeed8729045714ccd1be19c99f56ef434e3cdca5cd39"
 
 [[files]]
+file = "kubejs/server_scripts/sable_pause.js"
+hash = "9c85a3667bf286a583ca5b63e6ad02cee703a8502c53fd22666810f6e37d1c0f"
+
+[[files]]
 file = "kubejs/server_scripts/sculkraptor_tools.js"
 hash = "5f21d56ff3e415c8a9a2ffc979534d145ab932d3766972aee85a1cdc4fdad7d2"
 
@@ -7688,7 +7928,7 @@ hash = "d07c90934d4f80b10b0a164f743946dc32a36d2dec2d161fdf230a054e82223f"
 
 [[files]]
 file = "kubejs/server_scripts/vanilla_delight.js"
-hash = "956706985cd9675b9d1fc844653bd00811b6881d2b21050beefc28e7ad393864"
+hash = "06555a020eb3948adc06dbc300fee0b14e9d6df276b3ef75c4c1ec58bae74ec4"
 
 [[files]]
 file = "kubejs/server_scripts/vyril_growth.js"
@@ -8267,6 +8507,11 @@ metafile = true
 [[files]]
 file = "mods/flux-networks.pw.toml"
 hash = "ad8209e472d463c9fcd19ca708fcd9c1a4a1bc69c9f0ca22efeacb414e9ab7a8"
+metafile = true
+
+[[files]]
+file = "mods/framedblocks.pw.toml"
+hash = "6d937e4bbf525c3d446fb1fc37cc9909a5a5cbecbd4f4451872bf94dbc06d986"
 metafile = true
 
 [[files]]
@@ -8991,7 +9236,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsychristmas.pw.toml"
-hash = "1e391b3db7dbbec75ee5aee86dd18b5490543e68121a1dd87b263455ce67ddf3"
+hash = "7e5729ce5af86fefdba3d3348433dfba0052ddb8d84abebfa961954d90a3abba"
 metafile = true
 
 [[files]]
@@ -9001,7 +9246,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "e9db757329b87bf25e8a0a5df85cd68ecb48f2995545e48ea3c4a17af0110d4b"
+hash = "ea887fc58883ce589278f7e12202707d3f9c876e7ecbd4e492a34126e80616e6"
 metafile = true
 
 [[files]]
@@ -9011,12 +9256,17 @@ metafile = true
 
 [[files]]
 file = "mods/whimsymuseum.pw.toml"
-hash = "c45fb6475f18df310b9cdccbd5d229262f3b719eb0461cafb5dcbe9e5453a11f"
+hash = "ff3023148fb6f709640a30506da012730ef02a990410fba7e7772628e555fbff"
 metafile = true
 
 [[files]]
 file = "mods/whimsynature.pw.toml"
-hash = "78769b6da527414b1e6457e620ab4ca0ca65698358d58dd3fbb662a4ce6d36f6"
+hash = "a8386bc3e8aea8c405c7a3db95f5896b1c6b1e6ea46e070d563e90779bd06b45"
+metafile = true
+
+[[files]]
+file = "mods/whimsyperf.pw.toml"
+hash = "ba3961071cc14530562b3dca5003310ddcfa29fcc868368406c2b5f472c66b45"
 metafile = true
 
 [[files]]
