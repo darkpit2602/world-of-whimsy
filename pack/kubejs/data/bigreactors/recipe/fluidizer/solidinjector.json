@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "1": {
+      "item": "minecraft:sticky_piston"
+    },
+    "2": {
+      "tag": "c:ingots/uranium"
+    },
+    "3": {
+      "tag": "c:dusts/redstone"
+    },
+    "C": {
+      "item": "bigreactors:fluidizercasing"
+    }
+  },
+  "pattern": [
+    "C2C",
+    "313",
+    "C2C"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bigreactors:fluidizersolidinjector"
+  }
+}

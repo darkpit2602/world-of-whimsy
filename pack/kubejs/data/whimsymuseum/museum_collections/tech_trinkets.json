@@ -1,0 +1,31 @@
+{
+  "site": "whimsymuseum:tech_house",
+  "chapter": "whimsymuseum:tech",
+  "cases": "kept",
+  "booster_chance": 1.0,
+  "pieces": [
+    "mekanismgenerators:solar_panel",
+    "create:precision_mechanism",
+    "mekanism:ultimate_control_circuit",
+    "ironjetpacks:elite_coil",
+    "ae2wtlib:wireless_universal_terminal",
+    "ae2:item_storage_cell_1k",
+    "oritech:enderic_lens",
+    "sophisticatedbackpacks:backpack",
+    "minecraft:beacon",
+    "minecraft:calibrated_sculk_sensor",
+    "mekanismadditions:walkie_talkie",
+    "powah:crystal_nitro",
+    "appflux:charged_redstone",
+    "mekanism:ingot_uranium",
+    "oritechthings:advanced_target_designator",
+    "createaddition:capacitor",
+    "everythingcopper:copper_lantern",
+    "sophisticatedstorage:packing_tape",
+    "minecraft:conduit",
+    "minecraft:respawn_anchor"
+  ],
+  "milestones": [
+    {"name": "all", "all": true, "hands_out": "whimsymuseum:tinkerers_trousers"}
+  ]
+}

@@ -1,8 +1,20 @@
 # World of Whimsy boss health (2026-12-18, Juan): "lets only change health for now", so short fights last a little longer.
-# Only health_multiplier is changed, for these nine bosses. Damage, armour, damage limits and range stay the mod's own.
+# Only health_multiplier is changed, for these nine bosses. Damage, armour, damage limits and range stay the mod's own
+# (but for the four Basement bosses since 2026-12-30, below).
 # Cataclysm fills in every other key with its default on first launch. Coralssus has no settings here: its health is in
 # kubejs/startup_scripts/boss_health.js. Measured fights: docs/balance/boss-health-2026-12.md (repo).
 # The multiplier is new health / the mod's own health, 1.0 being the mod's own boss.
+#
+# 2026-12-30, the owner of balance: "test option D I think adding a lot of health will help because players want to feel their
+# damage actually matter". The four Basement bosses (Leviathan, Ignis, Maledictus, Scylla) were held by the mod's limits: 13 to 15
+# damage a second from the whole group, 20 from one hit, so two players took about two minutes whatever they carried, and six
+# took five. Now their health sets the fight, about a minute of hitting for two players in the gear of that stage, and the
+# limits are set out of reach. docs/balance/boss-and-damage-review-2026-12-30.md (repo).
+#
+# Later that day: "make them do more damage based on our current gear of protection 5 or 6", "them being a bit overtuned is better
+# than undertuned". Players at this stage wear Protection V or VI on every piece, which is as far as Protection goes (80% off), so
+# these four did 1 to 5 a blow. attack_multiplier: Ignis 2, Maledictus 2, Scylla 2.5, the Leviathan 3.5, and the Leviathan's beam,
+# rift and orbs doubled, which have settings of their own. Measured after: docs/balance/boss-tiers-2026-12.md (repo).
 
 [mobs]
 
@@ -37,25 +49,61 @@
 			health_multiplier = 1.5625
 
 	[mobs.leviathan]
+		# 2026-12-30: its beam, rift and orbs do not follow attack_multiplier, so they are doubled here (the mod's own: 10, 10 and 4)
+		abyss_blast_damage = 20.0
+		dimensional_rift_damage = 20.0
+		abyss_orb_damage = 8.0
 
 		[mobs.leviathan.combat_config]
-			# 2026-12-18, boss tier: health 400 -> 550
-			health_multiplier = 1.375
+			# 2026-12-18, boss tier: health 400 -> 550. 2026-12-30: 2500, 5000 with its tier (see the top of the file)
+			health_multiplier = 6.25
+			# 2026-12-30, attack: its blows are 3.5 times the mod's own (see the top of the file)
+			attack_multiplier = 3.5
+
+		[mobs.leviathan.cap_config]
+			# 2026-12-30: the mod's limits (20 a hit, 13 to 15 a second) are out of the way; our guard against sudden death
+			# (entity tag whimsyitems:burst_guarded_bosses) takes their place. The range limit is the mod's own.
+			damage_cap = 1000000.0
+			dps_cap = 1000000.0
 
 	[mobs.ignis]
 
 		[mobs.ignis.combat_config]
-			# 2026-12-18, boss tier: health 450 -> 600
-			health_multiplier = 1.3333333333
+			# 2026-12-18, boss tier: health 450 -> 600. 2026-12-30: 2750, 5500 with its tier (see the top of the file)
+			health_multiplier = 6.1111111111
+			# 2026-12-30, attack: its blows are 2 times the mod's own (see the top of the file)
+			attack_multiplier = 2.0
+
+		[mobs.ignis.cap_config]
+			# 2026-12-30: the mod's limits (20 a hit, 13 to 15 a second) are out of the way; our guard against sudden death
+			# (entity tag whimsyitems:burst_guarded_bosses) takes their place. The range limit is the mod's own.
+			damage_cap = 1000000.0
+			dps_cap = 1000000.0
 
 	[mobs.maledictus]
 
 		[mobs.maledictus.combat_config]
-			# 2026-12-18, boss tier: health 420 -> 500
-			health_multiplier = 1.1904761905
+			# 2026-12-18, boss tier: health 420 -> 500. 2026-12-30: 2500, 5000 with its tier (see the top of the file)
+			health_multiplier = 5.9523809524
+			# 2026-12-30, attack: its blows are 2 times the mod's own (see the top of the file)
+			attack_multiplier = 2.0
+
+		[mobs.maledictus.cap_config]
+			# 2026-12-30: the mod's limits (20 a hit, 13 to 15 a second) are out of the way; our guard against sudden death
+			# (entity tag whimsyitems:burst_guarded_bosses) takes their place. The range limit is the mod's own.
+			damage_cap = 1000000.0
+			dps_cap = 1000000.0
 
 	[mobs.scylla]
 
 		[mobs.scylla.combat_config]
-			# 2026-12-18, boss tier: health 390 -> 460
-			health_multiplier = 1.1794871795
+			# 2026-12-18, boss tier: health 390 -> 460. 2026-12-30: 2250, 4500 with its tier (see the top of the file)
+			health_multiplier = 5.7692307692
+			# 2026-12-30, attack: its blows are 2.5 times the mod's own (see the top of the file)
+			attack_multiplier = 2.5
+
+		[mobs.scylla.cap_config]
+			# 2026-12-30: the mod's limits (20 a hit, 13 to 15 a second) are out of the way; our guard against sudden death
+			# (entity tag whimsyitems:burst_guarded_bosses) takes their place. The range limit is the mod's own.
+			damage_cap = 1000000.0
+			dps_cap = 1000000.0

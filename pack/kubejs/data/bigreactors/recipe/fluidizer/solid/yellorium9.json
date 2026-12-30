@@ -1,0 +1,13 @@
+{
+  "type": "bigreactors:fluidizersolid",
+  "ingredient": {
+    "count": 1,
+    "ingredient": {
+      "tag": "c:storage_blocks/uranium"
+    }
+  },
+  "result": {
+    "amount": 9000,
+    "id": "bigreactors:yellorium"
+  }
+}

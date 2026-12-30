@@ -15,6 +15,12 @@
     'minecraft:ender_dragon': 600      // 200, 400 until 2026-12-27
   }
 
+  // Armour, for a boss with no armour setting in any config. 2026-12-30, the owner of balance: "maybe add a little armor to the
+  // bosses and reduce the health by a bit". The Echo of Tyros has 15 of his own.
+  var ARMOUR = {
+    'irons_spellbooks:fire_boss': 20
+  }
+
   // How much the Wither heals while he is charging up, 10 health every half second.
   var WITHER_CHARGE_HEALING = 220
 
@@ -29,6 +35,15 @@
         changed++
       } catch (err) {
         console.error('boss health: could not set ' + boss + ': ' + err)
+      }
+    })
+    var armour = $Reg.ATTRIBUTE.getHolder($RL.parse('minecraft:generic.armor')).get()
+    Object.keys(ARMOUR).forEach(boss => {
+      try {
+        var id = $RL.parse(boss)
+        if ($Reg.ENTITY_TYPE.containsKey(id)) event.add($Reg.ENTITY_TYPE.get(id), armour, ARMOUR[boss])
+      } catch (err) {
+        console.error('boss armour: could not set ' + boss + ': ' + err)
       }
     })
     console.info('boss health: set ' + changed + ' of ' + Object.keys(HEALTH).length + ' bosses')

@@ -19,7 +19,7 @@ var CROPTOPIA_REPLACED_INPUTS = [["croptopia:popcorn_from_corn", "croptopia:corn
 
 // Village farms (CTOV) still grow the switched-off Croptopia crops, and those had no seeds at all (Juliet, 2026-12-20:
 // "i cant get bell papper seeds from the croptopia bell pepper"). One of them now crafts into what the pack plants for
-// that crop. Olives and elderberries stay out: here they grow on Productive Trees' trees, whose saplings are bred.
+// that crop. Olives and elderberries grow on Productive Trees' trees here: see CROPTOPIA_TREE_SWAPS.
 var CROPTOPIA_SEED_SWAPS = {
   'croptopia:tomato': 'farmersdelight:tomato_seeds',
   'croptopia:onion': 'farmersdelight:onion',
@@ -50,6 +50,14 @@ var CROPTOPIA_SEED_SWAPS = {
   'croptopia:tea_leaves': 'herbalbrews:tea_blossom'
 }
 
+// The two crops that are trees here. A village's Croptopia olive could neither be planted nor become the tree's olive
+// (Juliet, 2026-12-30). It now crafts into that olive, and two olives of either kind with any sapling craft into the tree's
+// sapling, as Croptopia's own fruit trees do with their fruit.
+var CROPTOPIA_TREE_SWAPS = {
+  'olive': '#c:olives',
+  'elderberry': '#c:elderberries'
+}
+
 ServerEvents.tags('item', event => {
   Object.keys(CROPTOPIA_BRIDGES).forEach(tag => {
     CROPTOPIA_BRIDGES[tag].forEach(entry => { try { event.add(tag, entry) } catch (err) { console.warn('croptopia trims: ' + tag + ' <- ' + entry + ': ' + err) } })
@@ -61,5 +69,10 @@ ServerEvents.recipes(event => {
   CROPTOPIA_REPLACED_INPUTS.forEach(r => event.replaceInput({ id: r[0] }, r[1], r[2]))
   Object.keys(CROPTOPIA_SEED_SWAPS).forEach(id => {
     event.shapeless(CROPTOPIA_SEED_SWAPS[id], [id]).id('kubejs:croptopia_seeds/' + id.split(':')[1])
+  })
+  Object.keys(CROPTOPIA_TREE_SWAPS).forEach(name => {
+    var fruit = CROPTOPIA_TREE_SWAPS[name]
+    event.shapeless('productivetrees:' + name, ['croptopia:' + name]).id('kubejs:croptopia_trees/' + name)
+    event.shapeless('productivetrees:' + name + '_sapling', [fruit, fruit, '#minecraft:saplings']).id('kubejs:croptopia_trees/' + name + '_sapling')
   })
 })

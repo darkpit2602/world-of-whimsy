@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "type": "neoforge:components",
+      "items": "bigreactors:yellorium_ingot",
+      "components": {
+        "minecraft:max_stack_size": 64
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:ingot_uranium"
+  }
+}
