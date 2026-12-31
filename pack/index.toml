@@ -238,7 +238,7 @@ hash = "7127a276c7305371397053cd8d0833e6825c828850626e4067b9fed1430ed217"
 
 [[files]]
 file = "config/aquaculture-common.toml"
-hash = "034c15b2d41226eee0703026e9975528f42c327145690fdb26690a16be7cf499"
+hash = "e8d9fdd5fe9b62b1dc3019fdb9489406654f0336d05bc23f217a1152ad0efe24"
 
 [[files]]
 file = "config/ars_additions-common.toml"
@@ -438,7 +438,7 @@ hash = "027bdab2329e2e71cc2546871f3eca724cd97a0667a623c9de7fc7c4e9dfd9b4"
 
 [[files]]
 file = "config/ars_nouveau-server.toml"
-hash = "50d87126cc3863dba54f9cbf1fa7161c4293ce4dc056275a23510a4a846df9e1"
+hash = "ff6a1c66dfecdca9351b8240b992d0e36a267d853106e8fbe9b43d2f2332cb5f"
 
 [[files]]
 file = "config/ars_nouveau-startup.toml"
@@ -2671,6 +2671,10 @@ file = "kubejs/data/bigreactors/recipe/crafting/yellorium_storage_to_component.j
 hash = "f602ee442052ae7bcb21d101174bbfa60e639aa56f7749e546e5e9b7890f3f77"
 
 [[files]]
+file = "kubejs/data/bigreactors/recipe/enriching/benitoite_from_ore.json"
+hash = "641993922c8b9d22509b83c6f54091a123e8d72c21f5a86cac7b375a068c0de5"
+
+[[files]]
 file = "kubejs/data/bigreactors/recipe/fluidizer/casing.json"
 hash = "b3d064991868bb7339d73ef84ef7a47b025e0d9e8d82efb6b5b8ae0f186c4b22"
 
@@ -2725,6 +2729,18 @@ hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 [[files]]
 file = "kubejs/data/bigreactors/recipe/reactor/reinforced/fuelrod_ingots_yellorium.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/botanytrees/loot_table/tree_drops/beachparty/palm_sprout.json"
+hash = "0e0b260a533b82d6831ac0cddee5b37c549f137f58216611b70bc00df464a086"
+
+[[files]]
+file = "kubejs/data/botanytrees/loot_table/tree_drops/vinery/apple_tree.json"
+hash = "df46abfac4794dce956723563c4f72a9028b565b132f1a6499a45f18100c30b9"
+
+[[files]]
+file = "kubejs/data/botanytrees/loot_table/tree_drops/vinery/dark_cherry.json"
+hash = "325452b3ac3a56b142dc4425e98312bbf4ece742b18865c21ba8a8c63bcd6c3b"
 
 [[files]]
 file = "kubejs/data/brewery/loot_table/botanypots/crop/wild_hops.json"
@@ -8076,7 +8092,7 @@ hash = "c33ddc91ed554cbb9de741e6da4ac1dabddb456aaf7edd2f17e547768ae926c8"
 
 [[files]]
 file = "kubejs/startup_scripts/whimsy_balance.js"
-hash = "ae6863c424fbf02f43c39c941e0812d5a3ae37277f6d82ffd984c7a631e260e1"
+hash = "8c75057f6c0603e33f0ed365395d5bcb1324aed8ab018b02de4300ce85e59f0d"
 
 [[files]]
 file = "mods/accessories.pw.toml"
@@ -9330,7 +9346,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsy4h.pw.toml"
-hash = "8e12bfd97ef6b16b0b4a409efa2e1cef6cbe7be49231234f0a0e85bc6cdb1eef"
+hash = "0e0efce6502edafbdf07d7f42653ce5b817c4d999cc8b904b85686125d47b8e6"
 metafile = true
 
 [[files]]
@@ -9340,12 +9356,12 @@ metafile = true
 
 [[files]]
 file = "mods/whimsybuckaroo.pw.toml"
-hash = "c36f70ef7e5f0c9f2626eedb6389deaaad3f72dad6bfa9daa2786421480ac476"
+hash = "1933a9e108a880a7c9c4344baa9b5259f5ccf62fb439afbf141cf7591e17eb40"
 metafile = true
 
 [[files]]
 file = "mods/whimsychristmas.pw.toml"
-hash = "03602116ccd1d0f5cdce6604d1a9faef12c97634de4cbb59d3ddffcad7b3245d"
+hash = "27d096bc7b2b12e373174fc86457890aeae172b2e1f6848e1889e1fa9e457608"
 metafile = true
 
 [[files]]
@@ -9355,7 +9371,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "609b39a923eacdb336a2478e432b5dc3a836edd7c15338349a9c33098e4ba453"
+hash = "8754d4f56be1e4aac0ff9a3e7e8a392a87dbaa57728117eae6646b02d3a0381a"
 metafile = true
 
 [[files]]
@@ -9365,12 +9381,12 @@ metafile = true
 
 [[files]]
 file = "mods/whimsymuseum.pw.toml"
-hash = "9871b408903682e720172caed9bf93ec6b4622c9ed93c4b1975118f15f1a6e1b"
+hash = "5f83d66e2bdfbd00df4b87f31d17d6d0469bd52802e23e4c8e3dded932b2fce9"
 metafile = true
 
 [[files]]
 file = "mods/whimsynature.pw.toml"
-hash = "331f0a4cb524fa34097da15c20a80690ed826887be90a4c67cef365915d56893"
+hash = "402dd9bff88e6bb09030bd4a4df61351de8da2554e460e6ca134ae51045d2319"
 metafile = true
 
 [[files]]
