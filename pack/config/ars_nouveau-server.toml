@@ -26,7 +26,7 @@
 	#Max mana bonus per glyph
 	# Default: 15
 	# Range: > 0
-	glyphmax = 5
+	glyphmax = 8
 	#Max mana bonus for tier of book
 	# Default: 50
 	# Range: > 0
@@ -46,7 +46,7 @@
 	#Regen bonus per glyph
 	# Default: 0.33
 	# Range: 0.0 ~ 2.147483647E9
-	glyphRegen = 0.1
+	glyphRegen = 0.17
 
 [spell_casting]
 	#Enforce augment cap on casting? Turn this off if you are a pack maker and want to create more powerful items than players.

@@ -21,12 +21,12 @@ element {
   element_type = image
   instance_identifier = whimsy_title_logo
   custom_element_layer_name = World of Whimsy title
-  source = [source:local]/config/fancymenu/assets/world_of_whimsy_title_candy_cane.png
+  source = [source:local]/config/fancymenu/assets/world_of_whimsy_title_midnight.png
   anchor_point = top-centered
   x = -88
   y = 12
   width = 176
-  height = 67
+  height = 63
   stay_on_screen = true
 }
 
@@ -48,22 +48,22 @@ decoration_overlay {
 }
 
 menu_background {
-  instance_identifier = whimsy_christmas_panorama
+  instance_identifier = whimsy_winter_panorama
   background_type = panorama
   show_background = true
-  panorama_name = whimsy_christmas_market
+  panorama_name = whimsy_winter_icebreaker
 }
 
 element {
   element_type = audio_v2
   instance_identifier = whimsy_menu_music
-  custom_element_layer_name = Christmas market jazz
-  audio_instance_0 = [source:local]/config/fancymenu/assets/christmas_market_jazz.ogg
+  custom_element_layer_name = Snow Sprites (winter music)
+  audio_instance_0 = [source:local]/config/fancymenu/assets/winter_snow_sprites.ogg
   audio_instance_weight_0 = 1.0
   play_mode = normal
   looping = true
   sound_source = music
-  volume = 0.35
+  volume = 0.4
   anchor_point = top-left
   x = 0
   y = 0

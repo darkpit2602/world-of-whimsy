@@ -1,0 +1,13 @@
+name = "Not Enough Trials"
+filename = "NotEnoughTrials-1.21-v7.1-Neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1W5PhsYU/versions/YXrXQ5N9/NotEnoughTrials-1.21-v7.1-Neoforge.jar"
+hash-format = "sha512"
+hash = "b631c35c035f41a397dac67f0a1446965f69608280c976a2e2638f4acf9edd6612d6ed1f56b9827f1964ace6dcdae3c7bf2227b675127c5db4fe44beed5284fb"
+
+[update]
+[update.modrinth]
+mod-id = "1W5PhsYU"
+version = "YXrXQ5N9"

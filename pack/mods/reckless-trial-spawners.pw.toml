@@ -1,0 +1,13 @@
+name = "Reckless Trial Spawners"
+filename = "recklesstrialchambers-1.21.1-NeoForge-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wt6P3nZ7/versions/51wxrRzf/recklesstrialchambers-1.21.1-NeoForge-1.0.1.jar"
+hash-format = "sha512"
+hash = "c561f81d9fd852dbfe68fbaec097b719887b13a47031331b35ba3a53c5c6dcd749c24bfe2ebc43b52933b2eb4848c29f473eadd719858ae807523083f3191e00"
+
+[update]
+[update.modrinth]
+mod-id = "wt6P3nZ7"
+version = "51wxrRzf"

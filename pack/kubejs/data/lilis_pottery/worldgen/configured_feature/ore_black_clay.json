@@ -1,0 +1,54 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "discard_chance_on_air_exposure": 0.0,
+    "size": 16,
+    "targets": [
+      {
+        "state": {
+          "Name": "lilis_pottery:black_clay"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:clay"
+        }
+      },
+      {
+        "state": {
+          "Name": "lilis_pottery:black_clay"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:gravel"
+        }
+      },
+      {
+        "state": {
+          "Name": "lilis_pottery:black_clay"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:sand"
+        }
+      },
+      {
+        "state": {
+          "Name": "lilis_pottery:black_clay"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:dirt"
+        }
+      },
+      {
+        "state": {
+          "Name": "lilis_pottery:black_clay"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:mud"
+        }
+      }
+    ]
+  }
+}

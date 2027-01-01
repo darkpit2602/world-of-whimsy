@@ -1,0 +1,94 @@
+{
+  "_whimsy": "Streams Reflowing 2.17.5 style with far less mud (Juliet, 2026-12-30). Same file name replaces the shipped one.",
+  "biomes": [
+    "minecraft:mangrove_swamp"
+  ],
+  "cohesion": 1.0,
+  "wander_across": 1.5,
+  "wander_along": 3,
+  "shore_reach": 0.5,
+  "bed": {
+    "block": [
+      "minecraft:clay",
+      "lilis_pottery:black_clay",
+      "minecraft:dirt",
+      "minecraft:gravel",
+      "minecraft:mud"
+    ],
+    "pattern": "blobs"
+  },
+  "waterline": {
+    "reach": 15,
+    "block": [
+      "minecraft:dirt",
+      "minecraft:coarse_dirt",
+      "minecraft:clay",
+      "minecraft:mud"
+    ],
+    "pattern": "blobs"
+  },
+  "bank": {
+    "reach": 43.75,
+    "block": [
+      "streamsreflowing:chameleon",
+      "streamsreflowing:chameleon",
+      "streamsreflowing:chameleon",
+      "minecraft:coarse_dirt",
+      "minecraft:rooted_dirt"
+    ],
+    "pattern": "blobs",
+    "overrides": [
+      {
+        "when": {
+          "steepness": "> 45"
+        },
+        "fade": 0.1,
+        "block": [
+          "minecraft:mossy_cobblestone",
+          "minecraft:stone"
+        ],
+        "pattern": "blobs"
+      }
+    ]
+  },
+  "top_bank": {
+    "reach": 35,
+    "block": "streamsreflowing:chameleon",
+    "pattern": "clumps",
+    "blob_size": 2,
+    "overrides": [
+      {
+        "when": {
+          "steepness": "> 45"
+        },
+        "fade": 0.1,
+        "block": [
+          "minecraft:mossy_cobblestone",
+          "minecraft:stone"
+        ],
+        "pattern": "blobs"
+      }
+    ]
+  },
+  "rings": [
+    {
+      "reach": 218.75,
+      "block": "streamsreflowing:chameleon",
+      "pattern": "clumps",
+      "blob_size": 2,
+      "overrides": [
+        {
+          "when": {
+            "steepness": "> 45"
+          },
+          "fade": 0.1,
+          "block": [
+            "minecraft:mossy_cobblestone",
+            "minecraft:stone"
+          ],
+          "pattern": "blobs"
+        }
+      ]
+    }
+  ]
+}

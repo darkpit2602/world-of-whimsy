@@ -1,0 +1,90 @@
+{
+  "type": "ohthetreesyoullgrow:tree_from_nbt_v1",
+  "config": {
+    "base_location": "biomeswevegone:features/trees/cypress/cypress_trunk1",
+    "can_grow_on_filter": {
+      "type": "minecraft:any_of",
+      "predicates": [
+        {
+          "type": "minecraft:matching_block_tag",
+          "tag": "minecraft:dirt"
+        },
+        {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:clay",
+            "lilis_pottery:black_clay",
+            "minecraft:gravel",
+            "minecraft:sand"
+          ]
+        }
+      ]
+    },
+    "can_leaves_place_filter": {
+      "type": "minecraft:replaceable"
+    },
+    "can_logs_place_filter": {
+      "type": "minecraft:true"
+    },
+    "canopy_location": "biomeswevegone:features/trees/cypress/cypress_canopy1",
+    "decorators": [
+      {
+        "type": "minecraft:leave_vine",
+        "probability": 1.0
+      },
+      {
+        "type": "minecraft:trunk_vine"
+      },
+      {
+        "type": "ohthetreesyoullgrow:attached_to_logs",
+        "block_provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "minecraft:moss_carpet"
+          }
+        },
+        "directions": [
+          "up"
+        ],
+        "exclusion_radius_xz": 0,
+        "exclusion_radius_y": 0,
+        "probability": 0.9,
+        "required_empty_blocks": 1
+      }
+    ],
+    "height": {
+      "type": "minecraft:biased_to_bottom",
+      "max_inclusive": 16,
+      "min_inclusive": 14
+    },
+    "leaves_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "biomeswevegone:cypress_leaves",
+        "Properties": {
+          "distance": "7",
+          "persistent": "false",
+          "waterlogged": "false"
+        }
+      }
+    },
+    "leaves_target": [
+      "minecraft:oak_leaves"
+    ],
+    "log_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "biomeswevegone:cypress_log",
+        "Properties": {
+          "axis": "y"
+        }
+      }
+    },
+    "log_target": [
+      "minecraft:oak_log"
+    ],
+    "max_log_depth": 14,
+    "place_from_nbt": [],
+    "tree_filter_behavior": "PIERCE"
+  }
+}

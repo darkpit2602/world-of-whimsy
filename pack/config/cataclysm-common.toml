@@ -107,3 +107,25 @@
 			# (entity tag whimsyitems:burst_guarded_bosses) takes their place. The range limit is the mod's own.
 			damage_cap = 1000000.0
 			dps_cap = 1000000.0
+
+	# 2027-01-01, the owner of balance: "I want the ender guardian fight to be long, and his hits to hit hard". He is a boss of the
+	# End now (whimsyitems: boss_tier/end, and combat/EnderGuardian for his armour and what his blows do to a player).
+	# docs/balance/ender-guardian-2027-01-01.md (repo).
+	[mobs.ender_guardian]
+		# The share of a player's health each move takes is in our own rule, which counts golden hearts too; the mod's own
+		# (5% to 10%) would come on top of it and through the armour, so it is off
+		gravity_punch_hp_damage = 0.0
+		teleport_attack_hp_damage = 0.0
+		knockback_hp_damage = 0.0
+		uppercut_hp_damage = 0.0
+		rocket_punch_hp_damage = 0.0
+		area_attack_hp_damage = 0.0
+
+		[mobs.ender_guardian.combat_config]
+			# health 333 -> 7326, 18315 with his tier
+			health_multiplier = 22.0
+
+		[mobs.ender_guardian.cap_config]
+			# the mod's limits (22 a hit, 13 a second) are out of the way; the range limit is the mod's own
+			damage_cap = 1000000.0
+			dps_cap = 1000000.0

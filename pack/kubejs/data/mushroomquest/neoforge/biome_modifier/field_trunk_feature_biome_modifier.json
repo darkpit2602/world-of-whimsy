@@ -1,0 +1,32 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:dark_forest",
+    "minecraft:flower_forest",
+    "minecraft:forest",
+    "minecraft:plains",
+    "minecraft:savanna",
+    "minecraft:sparse_jungle",
+    "minecraft:sunflower_plains",
+    "minecraft:swamp",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_hills",
+    "minecraft:wooded_badlands",
+    "biomeswevegone:ebony_woods",
+    "biomeswevegone:enchanted_tangle",
+    "biomeswevegone:forgotten_forest",
+    "biomeswevegone:ironwood_gour",
+    "biomeswevegone:orchard",
+    "biomeswevegone:overgrowth_woodlands",
+    "biomeswevegone:temperate_grove",
+    "biomeswevegone:weeping_witch_forest",
+    "biomeswevegone:zelkova_forest",
+    "biomeswevegone:bayou",
+    "biomeswevegone:cypress_swamplands",
+    "biomeswevegone:cypress_wetlands",
+    "biomeswevegone:pale_bog",
+    "biomeswevegone:white_mangrove_marshes"
+  ],
+  "features": "mushroomquest:field_trunk_feature",
+  "step": "surface_structures"
+}

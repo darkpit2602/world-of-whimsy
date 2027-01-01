@@ -1,0 +1,19 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spread_type": "linear",
+    "salt": 94251327,
+    "separation": 16,
+    "spacing": 34,
+    "exclusion_zone": {
+      "other_set": "minecraft:trial_chambers",
+      "chunk_count": 6
+    }
+  },
+  "structures": [
+    {
+      "structure": "notenoughtrials:trial_safehouse",
+      "weight": 1
+    }
+  ]
+}

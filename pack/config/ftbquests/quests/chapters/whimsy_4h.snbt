@@ -441,7 +441,7 @@
 					id: "44898DAA665C404D"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(whimsy4h:ribbon_blue)item(whimsy4h:ribbon_red)item(whimsy4h:ribbon_white)item(whimsy4h:ribbon_pink)item(whimsy4h:ribbon_yellow)item(whimsy4h:ribbon_green))"
+							"ftbfiltersystem:filter": "or(item(whimsy4h:ribbon_blue)item(whimsy4h:ribbon_red)item(whimsy4h:ribbon_white)item(whimsy4h:ribbon_pink)item(whimsy4h:ribbon_yellow)item(whimsy4h:ribbon_green)item(whimsy4h:ribbon_winter_1)item(whimsy4h:ribbon_winter_2)item(whimsy4h:ribbon_winter_3)item(whimsy4h:ribbon_winter_4)item(whimsy4h:ribbon_winter_5)item(whimsy4h:ribbon_winter_6))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
@@ -470,8 +470,11 @@
 					count: 1L
 					id: "10178BE460400DCC"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsy4h:ribbon_blue)item(whimsy4h:ribbon_winter_1))"
+						}
 						count: 1
-						id: "whimsy4h:ribbon_blue"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -780,7 +783,7 @@
 					id: "1DD1EDC7C498FD4D"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(whimsy4h:cow_ribbon_blue)item(whimsy4h:cow_ribbon_red)item(whimsy4h:cow_ribbon_white)item(whimsy4h:cow_ribbon_pink)item(whimsy4h:cow_ribbon_yellow)item(whimsy4h:cow_ribbon_green)item(whimsy4h:cow_ribbon_orange)item(whimsy4h:cow_ribbon_purple))"
+							"ftbfiltersystem:filter": "or(item(whimsy4h:cow_ribbon_blue)item(whimsy4h:cow_ribbon_red)item(whimsy4h:cow_ribbon_white)item(whimsy4h:cow_ribbon_pink)item(whimsy4h:cow_ribbon_yellow)item(whimsy4h:cow_ribbon_green)item(whimsy4h:cow_ribbon_orange)item(whimsy4h:cow_ribbon_purple)item(whimsy4h:cow_ribbon_winter_1)item(whimsy4h:cow_ribbon_winter_2)item(whimsy4h:cow_ribbon_winter_3)item(whimsy4h:cow_ribbon_winter_4)item(whimsy4h:cow_ribbon_winter_5)item(whimsy4h:cow_ribbon_winter_6)item(whimsy4h:cow_ribbon_winter_merit)item(whimsy4h:cow_ribbon_winter_champion))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
@@ -808,8 +811,11 @@
 					count: 1L
 					id: "7976C083704CB256"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsy4h:cow_ribbon_purple)item(whimsy4h:cow_ribbon_winter_champion))"
+						}
 						count: 1
-						id: "whimsy4h:cow_ribbon_purple"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}

@@ -21,9 +21,23 @@
 	attackDamage = 30.0
 
 [royalBosses]
-	# 2026-12-27: 3400 -> 4500 (the King's code makes it 1.4 times this) and 4300 -> 6500, for groups in Royal gear
-	kingHealth = 4500.0
-	queenHealth = 6500.0
+	# 2027-01-01: the hardest fights of the pack (docs/balance/royal-bosses-2027-01-01.md). Health 4500 -> 12000 (the King's code
+	# makes it 1.4 times this) and 6500 -> 26000. Armour: King 30 as before, Queen 20 -> 22. Toughness is in Whimsy Items (RoyalBosses).
+	kingHealth = 12000.0
+	queenHealth = 26000.0
+	kingArmor = 30.0
+	armor = 22.0
 	# 2026-12-22, Juan: every boss gets half its health again per extra player from Whimsy Items (BossCrowd), the King
 	# and Queen included, so Antarchy's own scaling is off and the two do not add up.
 	multiplayerScalingEnabled = false
+
+[antzilla]
+	# 2027-01-01: 3600 -> 6400 and armour 10 -> 22. Outside an opening he takes 30% of a blow by his own code.
+	health = 6400.0
+	armor = 22.0
+
+[kraken]
+	# 2027-01-01 (the owner of balance: more health than Ignis and the others of the Basement): health 2000 -> 6400, 16000 with its tier for one
+	# player and 28000 for two; armour 8 -> 12. docs/balance/echo-and-kraken-2027-01-01.md (repo).
+	health = 6400.0
+	armor = 12.0

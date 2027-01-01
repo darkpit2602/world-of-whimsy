@@ -84,7 +84,9 @@
 		#World of Whimsy, 2026-12-30 (the owner of balance: "Echo of Tyros is way too weak", bosses "can be beefy"): 2000 more, so 3000
 		#of his own, 7500 with his tier for one player and 11250 for two (3000 more at first; then "add a little armor to the bosses
 		#and reduce the health by a bit": his armour is 20 in kubejs/startup_scripts/boss_health.js). Two players at the Descent did his 3750 in about 25 seconds.
-		additionalHealth = 2000.0
+		#2027-01-01 (the owner of balance: "they should have more health than them", Ignis and the others of the Basement): 5400 more, so 6400 of
+		#his own, 16000 with his tier for one player and 28000 for two. docs/balance/echo-and-kraken-2027-01-01.md (repo).
+		additionalHealth = 5400.0
 		#Additional Melee Attack Damage
 		additionalAttackDamage = 0.0
 		#Additional Spell Power (additive percent)

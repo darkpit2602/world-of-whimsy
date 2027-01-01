@@ -765,7 +765,7 @@
 					id: "1BB80400C362A88E"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(whimsy4h:horse_ribbon_blue)item(whimsy4h:horse_ribbon_red)item(whimsy4h:horse_ribbon_yellow)item(whimsy4h:horse_ribbon_white)item(whimsy4h:horse_ribbon_pink)item(whimsy4h:horse_ribbon_green)item(whimsy4h:horse_ribbon_purple)item(whimsy4h:horse_ribbon_brown))"
+							"ftbfiltersystem:filter": "or(item(whimsy4h:horse_ribbon_blue)item(whimsy4h:horse_ribbon_red)item(whimsy4h:horse_ribbon_yellow)item(whimsy4h:horse_ribbon_white)item(whimsy4h:horse_ribbon_pink)item(whimsy4h:horse_ribbon_green)item(whimsy4h:horse_ribbon_purple)item(whimsy4h:horse_ribbon_brown)item(whimsy4h:horse_ribbon_winter_1)item(whimsy4h:horse_ribbon_winter_2)item(whimsy4h:horse_ribbon_winter_3)item(whimsy4h:horse_ribbon_winter_4)item(whimsy4h:horse_ribbon_winter_5)item(whimsy4h:horse_ribbon_winter_6)item(whimsy4h:horse_ribbon_winter_7)item(whimsy4h:horse_ribbon_winter_8))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
@@ -793,8 +793,11 @@
 					count: 1L
 					id: "14F89F9DFE05BB33"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(whimsy4h:horse_ribbon_blue)item(whimsy4h:horse_ribbon_winter_1))"
+						}
 						count: 1
-						id: "whimsy4h:horse_ribbon_blue"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}

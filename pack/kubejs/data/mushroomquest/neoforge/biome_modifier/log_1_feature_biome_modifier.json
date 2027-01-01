@@ -1,0 +1,22 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:old_growth_pine_taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:snowy_taiga",
+    "minecraft:snowy_plains",
+    "minecraft:taiga",
+    "minecraft:windswept_forest",
+    "biomeswevegone:black_forest",
+    "biomeswevegone:canadian_shield",
+    "biomeswevegone:cika_woods",
+    "biomeswevegone:coniferous_forest",
+    "biomeswevegone:dacite_ridges",
+    "biomeswevegone:frosted_coniferous_forest",
+    "biomeswevegone:frosted_taiga",
+    "biomeswevegone:maple_taiga",
+    "biomeswevegone:redwood_thicket"
+  ],
+  "features": "mushroomquest:log_1_feature",
+  "step": "surface_structures"
+}

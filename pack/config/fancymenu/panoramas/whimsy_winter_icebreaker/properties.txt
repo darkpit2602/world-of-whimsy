@@ -1,0 +1,9 @@
+type = panorama
+
+panorama-meta {
+  name = whimsy_winter_icebreaker
+  speed = 1.0
+  fov = 50.0
+  angle = 0.0
+  start_rotation = 305
+}

@@ -1,5 +1,6 @@
 // Boss health (2026-12-18, Juan): "lets only change health for now", so short fights last a little longer.
-// These three bosses have no health setting in any config. The others are in config/cataclysm-common.toml and
+// The Ender Dragon was here (400, then 600) until 2026-12-30: Bosslike Ender Dragon sets her strength now.
+// These two bosses have no health setting in any config. The others are in config/cataclysm-common.toml and
 // config/antarchy/antarchy_mobs.toml. Damage and armour are the originals.
 // Measured fights: docs/balance/boss-health-2026-12.md (repo).
 // Delete this file and restart to undo it. A boss already in the world keeps the health it spawned with.
@@ -11,8 +12,7 @@
 
   var HEALTH = {
     'cataclysm:coralssus': 260,        // 160
-    'minecraft:wither': 450,           // 300
-    'minecraft:ender_dragon': 600      // 200, 400 until 2026-12-27
+    'minecraft:wither': 450            // 300
   }
 
   // Armour, for a boss with no armour setting in any config. 2026-12-30, the owner of balance: "maybe add a little armor to the

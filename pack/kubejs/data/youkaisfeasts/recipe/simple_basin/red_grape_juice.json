@@ -1,0 +1,18 @@
+{
+  "type": "youkaisfeasts:simple_basin",
+  "input": {
+    "type": "neoforge:compound",
+    "children": [
+      {
+        "item": "vinery:red_grape"
+      },
+      {
+        "item": "youkaisfeasts:red_grape"
+      }
+    ]
+  },
+  "output": {
+    "amount": 50,
+    "id": "youkaisfeasts:red_grape_juice"
+  }
+}

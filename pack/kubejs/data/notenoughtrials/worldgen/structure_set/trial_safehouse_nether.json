@@ -1,0 +1,19 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spread_type": "linear",
+    "salt": 94251327,
+    "separation": 18,
+    "spacing": 40,
+    "exclusion_zone": {
+      "other_set": "minecraft:nether_complexes",
+      "chunk_count": 3
+    }
+  },
+  "structures": [
+    {
+      "structure": "notenoughtrials:trial_safehouse_nether",
+      "weight": 1
+    }
+  ]
+}

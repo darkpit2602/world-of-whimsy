@@ -1,0 +1,13 @@
+name = "Bosslike Ender Dragon"
+filename = "bosslike-ender-dragon-1.7.0-1.21.1-neoforge.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "aadf6b88b0b560a5aa49ac39fefa3356b06311a2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10267508
+project-id = 1697590
