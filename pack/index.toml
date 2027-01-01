@@ -9879,7 +9879,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsy4h.pw.toml"
-hash = "b24f811702e7d9e93768551d710dcc9ad7b2b70432553d8764fd7642430ab091"
+hash = "7d2d562764cfaa20b7f1974b997554c7dbba5bb08bb5eb7a74c537d5dcf86a6f"
 metafile = true
 
 [[files]]
@@ -9889,12 +9889,12 @@ metafile = true
 
 [[files]]
 file = "mods/whimsybuckaroo.pw.toml"
-hash = "9e4d4c190ef93222fe90580b4819116554bb619cb4205796921ce6cefa144822"
+hash = "e83990be8fbef5ad241ec3d30c50a1c90695e7b3d7efe99af0fabca1089f065d"
 metafile = true
 
 [[files]]
 file = "mods/whimsychristmas.pw.toml"
-hash = "3da801089e3e003bb2b55de57f8d9eb25c555456474354e100e7c6de3eb9a6cb"
+hash = "42efdded6ec4c8e6d3f56d8056cb17728dd37e26c7223650453d4ffa098957c5"
 metafile = true
 
 [[files]]
@@ -9904,7 +9904,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsyitems.pw.toml"
-hash = "51b6327face0daa41ef710762e9a6287e45a996f894c4d648de4f0931f35ee56"
+hash = "ac09008fac5670ec7d41c53f3132d08235577d3aa4b3fb33869299d9759e0e0d"
 metafile = true
 
 [[files]]
@@ -9914,7 +9914,7 @@ metafile = true
 
 [[files]]
 file = "mods/whimsymuseum.pw.toml"
-hash = "76992690a33385f5ae424050f3b901e56db7474e82790e3054636439e0e97a1c"
+hash = "d4e399508ddd1470f1d24888dd0b8f87c8c1b9548ff9b093dcae8625a49bf803"
 metafile = true
 
 [[files]]
